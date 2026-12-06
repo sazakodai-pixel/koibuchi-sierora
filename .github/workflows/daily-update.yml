@@ -1,0 +1,83 @@
+# 毎朝7時（日本時間）にニュースを集めて data/news.json を更新し、コミットする。
+# push をきっかけに Vercel が再デプロイする（確実にするため Deploy Hook も呼べる）。
+name: daily-update
+
+on:
+  schedule:
+    - cron: "0 22 * * *" # 毎日 22:00 UTC = 翌朝 7:00 JST（GitHub の混雑で数分〜数十分遅れることがあります）
+  workflow_dispatch:
+    inputs:
+      post_to_x:
+        description: "更新後に X へ投稿する"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: ニュースを取得・要約
+        run: npm run fetch-news
+        env:
+          # 未設定でも動く（RSS本文からの簡易抽出になる）
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+
+      - name: ビルドできることを確認
+        run: npm run build
+
+      - name: 変更をコミットして push
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news.json
+          if git diff --cached --quiet; then
+            echo "記事に変更がありませんでした"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "news: $(TZ=Asia/Tokyo date +%Y-%m-%d) 朝刊"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Vercel に再デプロイを依頼（VERCEL_DEPLOY_HOOK があれば）
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -n "$VERCEL_DEPLOY_HOOK" ]; then
+            curl -fsS -X POST "$VERCEL_DEPLOY_HOOK" > /dev/null && echo "Deploy Hook を呼びました"
+          else
+            echo "VERCEL_DEPLOY_HOOK が未設定のため、Vercel の Git 連携による自動デプロイに任せます"
+          fi
+
+      - name: X に投稿（任意）
+        # 定期実行：リポジトリ変数 X_AUTO_POST が true で、記事が更新されたときだけ
+        # 手動実行：「更新後に X へ投稿する」にチェックしたとき
+        if: >-
+          (github.event_name == 'schedule' && vars.X_AUTO_POST == 'true' && steps.commit.outputs.changed == 'true') ||
+          (github.event_name == 'workflow_dispatch' && inputs.post_to_x)
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+        run: npm run post-x -- --wait
