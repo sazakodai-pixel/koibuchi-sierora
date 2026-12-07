@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-06",
-  "generatedAt": "2026-12-06T13:19:48.725Z",
+  "editionDate": "2026-12-07",
+  "generatedAt": "2026-12-07T03:04:07.341Z",
   "sources": [
     {
       "name": "ITmedia NEWS",
@@ -49,40 +49,166 @@
   ],
   "articles": [
     {
-      "id": "a9w7zlo",
-      "title": "NTTデータ漏えい、8金融機関のローン申込停止",
-      "originalTitle": "NTTデータ漏えいで8金融機関がローン申し込みシステム停止 京都銀行はローン申込者情報1万人分漏えい",
-      "category": "industry",
-      "publishedAt": "2026-12-04T06:59:52.000Z",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003730/",
+      "id": "a1w22p4k",
+      "title": "クラウドの深刻な脆弱性が「9カ月で4倍」に AWSやAzureを襲う3つのリスク",
+      "originalTitle": "クラウドの深刻な脆弱性が「9カ月で4倍」に AWSやAzureを襲う3つのリスク",
+      "category": "infra",
+      "publishedAt": "2026-12-07T02:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news027.html",
       "summary": [
-        "京都銀行の顧客情報が漏えいしたローン申し込みシステムで、8つの金融機関のサービスが止まっている。",
-        "NTTデータが取材に答えた。京都銀行では申込者約1万人分の情報が漏えいした。",
-        "10月と11月に起きた別の不正アクセスとの関連はないとしている。"
+        "Datadogの年次調査「2026 State of Cloud Security」によると、クラウド環境における重大な脆弱性の数は9カ月で4倍に増加した。",
+        "同社はAI推論サービスにおける長期間有効な認証情報への依存や、サプライチェーン攻撃のリスクなど、クラウドセキュリティを巡る3つの課題と対策を紹介した。",
+        ""
       ],
-      "salesAngle": "1つのシステムの事故が複数の金融機関に一度に及んだ。地銀・信金の顧客には、委託先で事故が起きたときの連絡体制や代わりの受付手段を確認してもらう機会にしたい。",
-      "talkLine": "「1つのシステムの事故で8行が同時に止まりました。委託先で何か起きたときの手順、決まっていますか」",
+      "salesAngle": "「AWS」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「クラウドの深刻な脆弱性が「9カ月で4倍」に AWSやAzureを襲う3つのリスクというニュース、ご覧になりましたか」",
       "importance": 5,
-      "summarizedBy": "editor"
+      "summarizedBy": "extract"
     },
     {
-      "id": "aqqw6an",
-      "title": "自社DCでClaude稼働、運用はAWS",
-      "originalTitle": "Claudeを自社データセンターで稼働、運用はAWS 顧客とAWSが決める「条件」とは",
-      "category": "infra",
-      "publishedAt": "2026-12-03T22:00:00.000Z",
-      "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news037.html",
+      "id": "a1uda675",
+      "title": "家事代行のベアーズ、基幹システムに不正アクセス 18万人超の個人情報漏えい 口座や鍵管理情報も",
+      "originalTitle": "家事代行のベアーズ、基幹システムに不正アクセス 18万人超の個人情報漏えい 口座や鍵管理情報も",
+      "category": "security",
+      "publishedAt": "2026-12-07T01:26:54.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003761/",
       "summary": [
-        "Anthropicは、AWS AI Factoriesを通じて顧客のデータセンター内でClaudeを動かせる提供形態を発表した。",
-        "専用のインフラはAWSが構築・運用し、入出力のデータはオンプレミスにとどめられる。",
-        "データを社外に出せずにクラウドの生成AIを見送ってきた企業にも選択肢ができる。"
+        "漏えいした情報は氏名、住所、電話番号、メールアドレス、生年月日、口座情報、鍵管理情報、同社スタッフ用ログイン情報。",
+        "",
+        ""
       ],
-      "salesAngle": "データを社外に出せないことを理由に生成AIを見送ってきた金融・製造・公共の顧客に、改めて活用を持ちかける材料になる。設置場所や電力など、データセンター側の条件もあわせて聞きたい。",
-      "talkLine": "「Claudeを御社のデータセンターの中で動かせるようになります。データを外に出さずに使えます」",
+      "salesAngle": "「不正アクセス」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「家事代行のベアーズ、基幹システムに不正アクセス 18万人超の個人情報漏えい 口座…というニュース、ご覧になりましたか」",
       "importance": 5,
-      "summarizedBy": "editor"
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1lx0zpy",
+      "title": "「Azure API Management」「PingIDM」の脆弱性悪用に注意 - 米当局",
+      "originalTitle": "「Azure API Management」「PingIDM」の脆弱性悪用に注意 - 米当局",
+      "category": "security",
+      "publishedAt": "2026-12-07T00:08:00.000Z",
+      "source": "Security NEXT",
+      "url": "https://www.security-next.com/193818",
+      "summary": [
+        "米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は、マイクロソフトのAPI管理サービスやPing IdentityのID管理製品に関する脆弱性3件について、悪用…",
+        "侵害状況も確認するよう求めている。",
+        ""
+      ],
+      "salesAngle": "「脆弱性」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「「Azure API Management」「PingIDM」の脆弱性悪用に注意…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "aewevlu",
+      "title": "AIエージェントの従量課金、大手3社で“裏目”に出た理由は？ Forresterが2027年予測",
+      "originalTitle": "AIエージェントの従量課金、大手3社で“裏目”に出た理由は？ Forresterが2027年予測",
+      "category": "ai",
+      "publishedAt": "2026-12-06T23:00:00.000Z",
+      "source": "ITmedia エンタープライズ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news078.html",
+      "summary": [
+        "業務アプリへのAIエージェントの組み込みが進む一方、複数のアプリをまたいで自律型エージェントを使う企業は10％未満にとどまり、アプリベンダーのAI従量課金は一部で裏目に出る――。",
+        "米Forresterは2027年の予測で、アプリ単位の管理から成果の管理へ軸足を移すよう企業に促している。",
+        ""
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「AIエージェントの従量課金、大手3社で“裏目”に出た理由は？ Forrester…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1ybshpd",
+      "title": "AIエージェントの全社展開とガバナンスをどう両立させる？ 伊藤忠が明かす安全な実装法",
+      "originalTitle": "AIエージェントの全社展開とガバナンスをどう両立させる？ 伊藤忠が明かす安全な実装法",
+      "category": "ai",
+      "publishedAt": "2026-12-06T22:00:00.000Z",
+      "source": "ITmedia エンタープライズ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news032.html",
+      "summary": [
+        "大企業がAIエージェントを全社に広げようとすると、厳しいセキュリティ要件が開発スピードの壁になる。",
+        "伊藤忠商事はグループの専門企業と組み、この壁をどう乗り越えたのか。",
+        "AIガバナンスに関する調査の結果と併せて読み解く。"
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「AIエージェントの全社展開とガバナンスをどう両立させる？ 伊藤忠が明かす安全な実…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "ar7l1uw",
+      "title": "AIエージェントの成果を分けるのは「モデル性能」ではない IDCがAWSの発表を分析",
+      "originalTitle": "AIエージェントの成果を分けるのは「モデル性能」ではない IDCがAWSの発表を分析",
+      "category": "ai",
+      "publishedAt": "2026-12-06T22:00:00.000Z",
+      "source": "ITmedia エンタープライズ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news083.html",
+      "summary": [
+        "AWSが「AWS re:Invent」で行った63件の発表を分析したIDCのアナリストは、AIエージェントに欠けているのは能力ではないと指摘する。",
+        "新しい半導体やAIモデルの発表が並ぶ中で、アナリストが繰り返し注目したものとは何か。",
+        ""
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「AIエージェントの成果を分けるのは「モデル性能」ではない IDCがAWSの発表を…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1pwcf8t",
+      "title": "狙われ続けるVPN、いま「侵害調査」が求められる理由",
+      "originalTitle": "狙われ続けるVPN、いま「侵害調査」が求められる理由",
+      "category": "security",
+      "publishedAt": "2026-12-06T22:00:00.000Z",
+      "source": "ZDNET Japan",
+      "url": "https://japan.zdnet.com/article/35255713/",
+      "summary": [
+        "企業で情報漏えいなどの被害が相次ぐ中、依然として攻撃者の標的となっているのが、VPN端末など企業ネットワークの境界に位置する機器だ。",
+        "特に警戒すべきなのが、修正プログラムが提供される前に脆弱性を悪用する「ゼロデイ攻撃」である。",
+        ""
+      ],
+      "salesAngle": "「侵害」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「狙われ続けるVPN、いま「侵害調査」が求められる理由というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1y5qgw6",
+      "title": "NEC、自社のSI知見とClaude Codeを組み合わせたモダナイゼーション支援を開始 開発の高速化とガバナンス強化を両立",
+      "originalTitle": "NEC、自社のSI知見とClaude Codeを組み合わせたモダナイゼーション支援を開始 開発の高速化とガバナンス強化を両立",
+      "category": "app",
+      "publishedAt": "2026-12-06T21:30:00.000Z",
+      "source": "クラウドWatch",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2162036.html",
+      "summary": [
+        "日本電気株式会社（以下、NEC）は4日、AI Augmented開発（AI拡張開発）の取り組みの一環として、BluStellar Scenarioの1つである「BluStellar…",
+        "NECが培ってきたSIの知見と、Anthropicの「Code Modernization Plugin」を組み合わせて、開発・移行の高速化、セキュリティの強化、開発時のガバナンス…",
+        ""
+      ],
+      "salesAngle": "「モダナイ」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「NEC、自社のSI知見とClaude Codeを組み合わせたモダナイゼーション支…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1itkeh0",
+      "title": "Generative AI Japanが2027年を見据えた勉強会を開催 AIエージェント時代の組織・人材育成やガバナンスを議論",
+      "originalTitle": "Generative AI Japanが2027年を見据えた勉強会を開催 AIエージェント時代の組織・人材育成やガバナンスを議論",
+      "category": "ai",
+      "publishedAt": "2026-12-06T21:15:00.000Z",
+      "source": "クラウドWatch",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2162313.html",
+      "summary": [
+        "一般社団法人Generative AI Japan（以下、GenAI）は、12月4日、「2027年、生成AIは企業・働き方・社会をどう変えるのか」と題した報道陣向け勉強会（記者レク…",
+        "",
+        ""
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「Generative AI Japanが2027年を見据えた勉強会を開催 AIエ…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
     },
     {
       "id": "aepn8f1",
@@ -99,6 +225,24 @@
       ],
       "salesAngle": "検証環境に本番データをそのまま入れる運用は多くの企業に残っている。開発・テスト環境のデータのマスキングや、ステージング環境の診断を提案するきっかけになる。",
       "talkLine": "「テスト環境に本番のデータ、そのまま入っていませんか。楽天証券の件はそこが原因でした」",
+      "importance": 5,
+      "summarizedBy": "editor"
+    },
+    {
+      "id": "a9w7zlo",
+      "title": "NTTデータ漏えい、8金融機関のローン申込停止",
+      "originalTitle": "NTTデータ漏えいで8金融機関がローン申し込みシステム停止 京都銀行はローン申込者情報1万人分漏えい",
+      "category": "industry",
+      "publishedAt": "2026-12-04T06:59:52.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003730/",
+      "summary": [
+        "京都銀行の顧客情報が漏えいしたローン申し込みシステムで、8つの金融機関のサービスが止まっている。",
+        "NTTデータが取材に答えた。京都銀行では申込者約1万人分の情報が漏えいした。",
+        "10月と11月に起きた別の不正アクセスとの関連はないとしている。"
+      ],
+      "salesAngle": "1つのシステムの事故が複数の金融機関に一度に及んだ。地銀・信金の顧客には、委託先で事故が起きたときの連絡体制や代わりの受付手段を確認してもらう機会にしたい。",
+      "talkLine": "「1つのシステムの事故で8行が同時に止まりました。委託先で何か起きたときの手順、決まっていますか」",
       "importance": 5,
       "summarizedBy": "editor"
     },
@@ -139,6 +283,24 @@
       "summarizedBy": "editor"
     },
     {
+      "id": "aqqw6an",
+      "title": "自社DCでClaude稼働、運用はAWS",
+      "originalTitle": "Claudeを自社データセンターで稼働、運用はAWS 顧客とAWSが決める「条件」とは",
+      "category": "infra",
+      "publishedAt": "2026-12-03T22:00:00.000Z",
+      "source": "ITmedia エンタープライズ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news037.html",
+      "summary": [
+        "Anthropicは、AWS AI Factoriesを通じて顧客のデータセンター内でClaudeを動かせる提供形態を発表した。",
+        "専用のインフラはAWSが構築・運用し、入出力のデータはオンプレミスにとどめられる。",
+        "データを社外に出せずにクラウドの生成AIを見送ってきた企業にも選択肢ができる。"
+      ],
+      "salesAngle": "データを社外に出せないことを理由に生成AIを見送ってきた金融・製造・公共の顧客に、改めて活用を持ちかける材料になる。設置場所や電力など、データセンター側の条件もあわせて聞きたい。",
+      "talkLine": "「Claudeを御社のデータセンターの中で動かせるようになります。データを外に出さずに使えます」",
+      "importance": 5,
+      "summarizedBy": "editor"
+    },
+    {
       "id": "apbrb42",
       "title": "OpenAIとSalesforce、提携を拡大",
       "originalTitle": "OpenAIとSalesforceが提携拡大 ChatGPTから商談更新、AIエージェント「dots」にも対応",
@@ -157,148 +319,148 @@
       "summarizedBy": "editor"
     },
     {
-      "id": "a1322cjp",
-      "title": "2027年は「AI訴訟でCEO退任」も、Forrester予測",
-      "originalTitle": "2027年は「AI訴訟でCEO退任」も Forresterが警告する3つのリスク",
-      "category": "security",
-      "publishedAt": "2026-12-04T06:00:00.000Z",
-      "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html",
-      "summary": [
-        "米Forresterが、2027年のセキュリティとリスクに関する予測を発表した。",
-        "AIに重要な判断を任せた企業が過失を問われ、CEOの退任や取締役会の刷新に至るおそれがあるという。",
-        "攻撃者がいなくても起きる大規模な障害に、多くの組織が備えていないとも指摘した。"
-      ],
-      "salesAngle": "AI活用を進める顧客の経営層やリスク管理部門に、AIの判断に人がどう関わるかを決めるガバナンスづくりを提案するきっかけになる。障害時の事業継続計画の見直しにもつなげられる。",
-      "talkLine": "「来年はAIの判断ミスでCEOが辞める例が出る、とForresterが予測しています。AI利用のルールはありますか」",
-      "importance": 4,
-      "summarizedBy": "editor"
-    },
-    {
-      "id": "a9w7y8l",
-      "title": "富岳の不正アクセス、設定の組み合わせ突かれる",
-      "originalTitle": "「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる 「AIを活用した最先端の対策」後に再開へ",
-      "category": "security",
-      "publishedAt": "2026-12-04T02:38:47.000Z",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003715/",
-      "summary": [
-        "スーパーコンピューター「富岳」への不正アクセスは、ソフトの脆弱性ではなく設定の組み合わせを突かれた。",
-        "富岳の運用は11月14日から止まっている。",
-        "AIを活用したセキュリティ対策などを講じた上で、再開を判断するとしている。"
-      ],
-      "salesAngle": "修正プログラムを当てるだけでは防げない「設定の不備」は、どの顧客のシステムにも起こり得る。研究機関や大学、製造業の顧客に、設定の点検や構成の診断を提案する材料になる。",
-      "talkLine": "「富岳の件はソフトの欠陥ではなく、設定の組み合わせが原因でした。設定の点検、最近されましたか」",
-      "importance": 4,
-      "summarizedBy": "editor"
-    },
-    {
-      "id": "af3p8gw",
-      "title": "CAC、Zohoで中堅企業向けSIを本格化",
-      "originalTitle": "CAC、ゾーホーと提携し「Zoho」活用のSI事業を本格展開 中堅・中小企業の業務システム刷新を支援",
-      "category": "app",
-      "publishedAt": "2026-12-03T23:00:00.000Z",
+      "id": "a1bv1pmo",
+      "title": "フォーティエンス、エージェント型AIとの協働に向けた組織・人材再設計サービスを提供",
+      "originalTitle": "フォーティエンス、エージェント型AIとの協働に向けた組織・人材再設計サービスを提供",
+      "category": "ai",
+      "publishedAt": "2026-12-07T01:00:00.000Z",
       "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2161316.html",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2161965.html",
       "summary": [
-        "CACはゾーホージャパンとパートナー契約を結び、Zohoを使った業務システムのSI事業を本格展開する。",
-        "ライセンスの再販にとどまらず、要件定義から運用・保守まで一貫して手がける。",
-        "中堅・中小企業の業務システムの刷新を支援する。"
+        "フォーティエンスコンサルティング株式会社（旧社名：株式会社クニエ、以下フォーティエンス）は3日、エージェント型AIとの協働に向け、組織・人材を一体で再設計する「AI-by-Defa…",
+        "費用は個別見積もりとなる。",
+        ""
       ],
-      "salesAngle": "中堅・中小の顧客には、安価なクラウドの業務アプリを土台にした刷新案が競合から出てくる。スクラッチ開発やパッケージとの費用比較を求められたときの説明を用意しておきたい。",
-      "talkLine": "「クラウドの業務アプリを土台に、業務システムを安く作り直す提案が増えています」",
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「フォーティエンス、エージェント型AIとの協働に向けた組織・人材再設計サービスを提…というニュース、ご覧になりましたか」",
       "importance": 4,
-      "summarizedBy": "editor"
+      "summarizedBy": "extract"
     },
     {
-      "id": "a1e1lz0c",
-      "title": "AIエージェント、4社に1社が本番運用",
-      "originalTitle": "AIエージェントが増えるのに「人間向けAPIのまま」では何が問題か 約9000人調査で見えた実態",
-      "category": "ai",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/04/news044.html",
-      "summary": [
-        "Postmanは、約9000人を対象にした年次調査「2026 State of the API Report」を発表した。",
-        "4社に1社がAIエージェントを本番で運用している。",
-        "一方で、エージェント向けのID管理や専用のセキュリティ対策は遅れている。"
-      ],
-      "salesAngle": "社内システムをAIエージェントから使わせたい顧客には、人間向けに作ったAPIのままで良いかを点検する提案ができる。API管理と認証の整備は、開発案件の入り口になりやすい。",
-      "talkLine": "「AIエージェントを本番で使う会社が4社に1社だそうです。社内システムはAIから使える形になっていますか」",
-      "importance": 4,
-      "summarizedBy": "editor"
-    },
-    {
-      "id": "am3y9qv",
-      "title": "JPX、障害対応の判断に生成AI 精度97％",
-      "originalTitle": "日立の生成AIで、障害発生時の「熟練者頼み」から脱却 日本取引所グループは“判断精度97％”をどう実現？",
-      "category": "ai",
-      "publishedAt": "2026-12-04T00:45:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/04/news027.html",
-      "summary": [
-        "障害対処の手順をためていても、どれを選ぶかを熟練者に頼っていては安定運用は難しい。",
-        "日本取引所グループ（JPX）は日立の生成AIを使い、判断精度97％を実現したという。",
-        "人材不足の中で、特定の人の経験に頼らずに運用品質を保つ方法を探る事例だ。"
-      ],
-      "salesAngle": "運用保守を受託している顧客や、ベテラン運用者の退職を控える情報システム部門に、障害対応の判断をAIで補う提案ができる。手順書の整備状況から聞くと話しやすい。",
-      "talkLine": "「JPXでは障害対応の判断をAIが手伝って、精度97％だそうです。運用のベテラン頼みになっていませんか」",
-      "importance": 4,
-      "summarizedBy": "editor"
-    },
-    {
-      "id": "a1pwd4jv",
-      "title": "三井化学、S/4HANA基盤の監視にNew Relic",
-      "originalTitle": "三井化学、ERPが軸のデータ基盤の監視に可観測性基盤--安定運用を実現",
-      "category": "app",
-      "publishedAt": "2026-12-04T05:45:00.000Z",
-      "source": "ZDNET Japan",
-      "url": "https://japan.zdnet.com/article/35255847/",
-      "summary": [
-        "三井化学は、可観測性プラットフォーム「New Relic」を導入した。",
-        "4月に本格稼働したSAP S/4HANAを軸とする、新しいデータ基盤を監視する。",
-        "基幹システムを刷新した後の安定運用の体制を整えた事例だ。"
-      ],
-      "salesAngle": "S/4HANAへの移行を終えた、または移行中の顧客には、稼働後の監視・運用の仕組みを次の提案として持ちかけられる。移行の進み具合とあわせて、運用体制の課題を聞きたい。",
-      "talkLine": "「三井化学はS/4HANAに移した後、監視の仕組みも入れ直したそうです。移行後の運用はどうされる予定ですか」",
-      "importance": 4,
-      "summarizedBy": "editor"
-    },
-    {
-      "id": "a52bvjv",
-      "title": "AIを乗っ取るプロンプトインジェクション",
-      "originalTitle": "AIエージェントを乗っ取る「プロンプトインジェクション」とは？ 情報漏えいの手口と身を守る対策",
-      "category": "ai",
-      "publishedAt": "2026-12-03T20:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/04/news012.html",
-      "summary": [
-        "生成AIは、メールの要約やコードの実行を担うAIエージェントへと進化している。",
-        "外部の指示を紛れ込ませてAIの振る舞いを乗っ取るプロンプトインジェクションが脅威になっている。",
-        "記事は具体的な攻撃事例と防ぎ切れない理由、利用者が押さえる対策を整理している。"
-      ],
-      "salesAngle": "メールや社内文書をAIに読ませる仕組みを導入済み、または検討中の顧客に、リスク評価と利用ルールづくりを提案する材料になる。AI導入の案件にセキュリティ診断を組み合わせたい。",
-      "talkLine": "「AIに読ませるメールに命令が紛れ込んでいると、AIが乗っ取られることがあるそうです」",
-      "importance": 4,
-      "summarizedBy": "editor"
-    },
-    {
-      "id": "a10baxkp",
-      "title": "IPA、AI時代の開発組織を調査",
-      "originalTitle": "ソフトウェア開発はどう変わる？ 「組織設計」「人材育成」「開発プロセス」の新たな潮流――IPA調査",
+      "id": "a15x361p",
+      "title": "日本のPC出荷は2年で45％減へ メモリ不足はいつ和らぐのか【IDC調査】",
+      "originalTitle": "日本のPC出荷は2年で45％減へ メモリ不足はいつ和らぐのか【IDC調査】",
       "category": "industry",
-      "publishedAt": "2026-12-03T23:15:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/04/news036.html",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "source": "ITmedia エンタープライズ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news014.html",
       "summary": [
-        "IPAは、AI時代に顧客価値を生むソフトウェア開発の構造を探る調査レポートを公開した。",
-        "海外の研究機関や実務コミュニティーの動向を調べている。",
-        "組織設計、スキル体系・人材育成、開発プロセスの3つの観点から整理した。"
+        "IDCは、世界のスマートフォンとPCの出荷台数が2027年まで2年連続で2桁減になるとの予測を発表した。",
+        "AIデータセンター向け需要がメモリ供給の約半分を吸収し、端末価格を押し上げているとされる。",
+        "供給不足の解消はいつになるのか。"
       ],
-      "salesAngle": "内製化を進める顧客の情報システム部門には、開発体制や人材育成の相談に乗るきっかけになる。自社の開発体制がどう変わるかを説明する材料にも使える。",
-      "talkLine": "「IPAがAI時代の開発組織についてレポートを出しました。内製化の体制づくりで困っていることはありますか」",
+      "salesAngle": "「調査」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
+      "talkLine": "「日本のPC出荷は2年で45％減へ メモリ不足はいつ和らぐのか【IDC調査】というニュース、ご覧になりましたか」",
       "importance": 4,
-      "summarizedBy": "editor"
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1v3zgc6",
+      "title": "「不正ログイン対策サービス」が不正アクセス被害 AOKI情報漏えいで見えた委託先リスク",
+      "originalTitle": "「不正ログイン対策サービス」が不正アクセス被害 AOKI情報漏えいで見えた委託先リスク",
+      "category": "security",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news025.html",
+      "summary": [
+        "不正ログインを防ぐためのセキュリティサービスが、今度は攻撃者の標的になった。",
+        "AOKIのオンラインショップで顧客情報が漏えいした恐れがある。",
+        "背景には、サービスの委託先をさらにたどった先で発生した不正アクセスと、被害の全容を追えないという問題があった。"
+      ],
+      "salesAngle": "「不正アクセス」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「「不正ログイン対策サービス」が不正アクセス被害 AOKI情報漏えいで見えた委託先…というニュース、ご覧になりましたか」",
+      "importance": 4,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1vl12qd",
+      "title": "最新AIモデルでも「書くのが最も難しい」言語は？ OpenAIが明かす“学習リソースが少ない言語”の評価結果",
+      "originalTitle": "最新AIモデルでも「書くのが最も難しい」言語は？ OpenAIが明かす“学習リソースが少ない言語”の評価結果",
+      "category": "ai",
+      "publishedAt": "2026-12-06T23:15:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news026.html",
+      "summary": [
+        "OpenAIは、COBOLやFortranなど学習リソースの少ないプログラミング言語で、AIモデルのコーディング能力を測る2つの評価を開発し、その結果を公開した。",
+        "COBOLのプログラムを別の言語に移行する評価では、「GPT-6.1 Sol」の正解率が97.9％に達した。",
+        ""
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「最新AIモデルでも「書くのが最も難しい」言語は？ OpenAIが明かす“学習リソ…というニュース、ご覧になりましたか」",
+      "importance": 4,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1dzfj24",
+      "title": "AIで企業システムの開発・保守・改修を行うサービス「Genisys」、Sky Netが提供 脆弱性診断の費用は10万円程度から",
+      "originalTitle": "AIで企業システムの開発・保守・改修を行うサービス「Genisys」、Sky Netが提供 脆弱性診断の費用は10万円程度から",
+      "category": "app",
+      "publishedAt": "2026-12-06T23:00:00.000Z",
+      "source": "INTERNET Watch",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2162212.html",
+      "summary": [
+        "株式会社Sky Netは12月4日、企業システムの開発・保守・改修をAIが行うサービス「Genisys」の提供を開始した。",
+        "同社のウェブサイトにおいて、先行利用の申し込み（ウェイトリスト登録）を受け付けている。",
+        ""
+      ],
+      "salesAngle": "「開発」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「AIで企業システムの開発・保守・改修を行うサービス「Genisys」、Sky N…というニュース、ご覧になりましたか」",
+      "importance": 4,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1pwby8k",
+      "title": "クラウドのパスワード管理をやめてローカルアプリに乗り換える4つの理由",
+      "originalTitle": "クラウドのパスワード管理をやめてローカルアプリに乗り換える4つの理由",
+      "category": "infra",
+      "publishedAt": "2026-12-06T21:30:00.000Z",
+      "source": "ZDNET Japan",
+      "url": "https://japan.zdnet.com/article/35255695/",
+      "summary": [
+        "「Bitwarden」「1Password」「LastPass」などのクラウド型パスワード管理ツールが普及したが、新しいLANベースのツールの登場で、より安全に手元で管理可能となった。",
+        "",
+        ""
+      ],
+      "salesAngle": "「クラウド」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「クラウドのパスワード管理をやめてローカルアプリに乗り換える4つの理由というニュース、ご覧になりましたか」",
+      "importance": 4,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a136br2p",
+      "title": "Mythos騒動で暴かれた脆弱性対策の限界 パッチ適用を少しでも早めたい人が明日からやるべき3つのこと",
+      "originalTitle": "Mythos騒動で暴かれた脆弱性対策の限界 パッチ適用を少しでも早めたい人が明日からやるべき3つのこと",
+      "category": "security",
+      "publishedAt": "2026-12-06T20:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news008.html",
+      "summary": [
+        "Mythosの登場から約8カ月。",
+        "攻撃者がAIで脆弱性を見つけ、パッチの中身まで分析する動きはとどまるところを知りません。",
+        "一方、企業のパッチ適用スピードはなかなか向上せず、不正アクセス被害の連鎖は続いてます。"
+      ],
+      "salesAngle": "「脆弱性」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「Mythos騒動で暴かれた脆弱性対策の限界 パッチ適用を少しでも早めたい人が明日…というニュース、ご覧になりましたか」",
+      "importance": 4,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "aydfuf8",
+      "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
+      "originalTitle": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
+      "category": "app",
+      "publishedAt": "2026-12-06T15:58:21.000Z",
+      "source": "Publickey",
+      "url": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
+      "summary": [
+        "Vercelは同社が開発するWebアプリケーションフレームワークの最新版となる「Next.js 16.5」をリリースしました。",
+        "Next.jsは、ReactをベースとしたオープンソースのWebアプリケーションフレームワークです。",
+        "ルーティング..."
+      ],
+      "salesAngle": "「アプリ」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI…というニュース、ご覧になりましたか」",
+      "importance": 4,
+      "summarizedBy": "extract"
     },
     {
       "id": "a1pwd3uw",
@@ -316,168 +478,6 @@
       "salesAngle": "自治体のセキュリティクラウドは県単位でまとめて更新されるため、案件の時期を早くつかむことが大切になる。担当地域の更新時期と、県と市町村のどちらが主導するかを確認したい。",
       "talkLine": "「福岡県では49自治体が共同で使うセキュリティクラウドの更新が決まりました。こちらの県の更新はいつ頃ですか」",
       "importance": 4,
-      "summarizedBy": "editor"
-    },
-    {
-      "id": "a1r21w3k",
-      "title": "AWS、AIエージェント向けデータ基盤を拡充",
-      "originalTitle": "AWS、エージェント型AIを支えるデータ基盤を拡充 基調講演でAuroraの新機能やDuckDB連携、AWS Contextを解説",
-      "category": "infra",
-      "publishedAt": "2026-12-03T15:00:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/event/2161807.html",
-      "summary": [
-        "AWSは年次イベント「re:Invent 2026」を米ラスベガスで開いている。",
-        "基調講演で、エージェント型AIを支えるデータ基盤の拡充を打ち出した。",
-        "Auroraの新機能やDuckDBとの連携、AWS Contextが紹介された。"
-      ],
-      "salesAngle": "AWSを使う顧客では、AIエージェントに社内データをどう使わせるかが次の論点になる。データベースの移行やデータ整備の案件に広げる入り口として使いたい。",
-      "talkLine": "「re:InventではAIエージェント向けのデータベース機能が多く出ました。社内データの整理は進んでいますか」",
-      "importance": 4,
-      "summarizedBy": "editor"
-    },
-    {
-      "id": "a1a3tnp4",
-      "title": "日立、重要インフラの攻撃リスクを自動可視化",
-      "originalTitle": "日立が重要インフラ向けセキュリティ技術を開発、攻撃シナリオ再現率81.3％を確認",
-      "category": "security",
-      "publishedAt": "2026-12-04T04:15:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2161709.html",
-      "summary": [
-        "日立は、サイバー攻撃の全体像と関連するリスクを自動で可視化する技術を開発した。",
-        "重要インフラの安定稼働に必要な規格対応とリスク管理を支援する。",
-        "攻撃シナリオの再現率は81.3％を確認したという。"
-      ],
-      "salesAngle": "電力・交通・製造など重要インフラ系の顧客に、制御システムを含めたリスク評価や規格対応の支援を持ちかける話題になる。",
-      "talkLine": "「重要インフラへの攻撃のリスクを自動で洗い出す技術を、日立が開発しました。設備側の対策は進んでいますか」",
-      "importance": 4,
-      "summarizedBy": "editor"
-    },
-    {
-      "id": "a1lx0z2l",
-      "title": "IBMのAIXとPowerVMに重大な脆弱性",
-      "originalTitle": "IBM「AIX」「PowerVM VIOS」に脆弱性 - 「クリティカル」2件",
-      "category": "infra",
-      "publishedAt": "2026-12-04T01:30:42.000Z",
-      "source": "Security NEXT",
-      "url": "https://www.security-next.com/193754",
-      "summary": [
-        "IBMのUNIX系OS「AIX」と、仮想化環境の入出力を担う「PowerVM VIOS」に脆弱性が見つかった。",
-        "深刻度が「クリティカル」のものが2件ある。",
-        "IBMは修正プログラムを提供している。"
-      ],
-      "salesAngle": "AIXやPowerで基幹システムを動かす顧客には、修正プログラムの適用を保守の一環として提案できる。あわせて、更改やクラウド移行の時期を聞くきっかけにもなる。",
-      "talkLine": "「AIXに重大な脆弱性が2件出ています。修正の適用は、保守の範囲で済んでいますか」",
-      "importance": 4,
-      "summarizedBy": "editor"
-    },
-    {
-      "id": "a18p1w8o",
-      "title": "プログラミング言語、JavaScriptに陰り",
-      "originalTitle": "2026年「よく使うプログラミング言語」ランキングTOP 10――JavaScriptに陰り、Java・PHP衰退",
-      "category": "app",
-      "publishedAt": "2026-12-05T23:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/06/news002.html",
-      "summary": [
-        "JetBrains、Stack Overflow、GitHubの3つの年次開発者調査の最新版が出そろった。",
-        "AIコーディングエージェントが開発現場の標準になる中で、言語の勢力図が大きく変わっている。",
-        "JavaScriptに陰りが見え、JavaとPHPは衰退しているという。"
-      ],
-      "salesAngle": "JavaやPHPで作った業務システムを持つ顧客では、保守できる技術者の確保が課題になっていく。刷新や言語移行の検討状況を聞くきっかけにしたい。",
-      "talkLine": "「最新の調査で、JavaやPHPを使う開発者が減っているそうです。今のシステムの保守要員は確保できていますか」",
-      "importance": 3,
-      "summarizedBy": "editor"
-    },
-    {
-      "id": "a18xjfb5",
-      "title": "デル、AIデータ基盤をGPUで高速化",
-      "originalTitle": "デル・テクノロジーズ、データエンジン向けの新たなGPUアクセラレーションなど「Dell AI Data Platform」を強化",
-      "category": "infra",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2161337.html",
-      "summary": [
-        "デル・テクノロジーズは「Dell AI Data Platform」の機能強化を発表した。",
-        "データエンジンにGPUの処理を取り入れ、データの準備やSQLの実行を速くする。",
-        "ストレージ層で、AIエージェントのアクセスを検証できるようにする。"
-      ],
-      "salesAngle": "社内データで生成AIを使いたいがクラウドに出せない顧客には、オンプレミスでのAI基盤構築を提案する材料になる。ストレージ更改の時期とあわせて聞きたい。",
-      "talkLine": "「デルがAI用のデータ基盤をGPUで速くしました。社内のAI基盤、オンプレでの構築も検討されていますか」",
-      "importance": 3,
-      "summarizedBy": "editor"
-    },
-    {
-      "id": "a9w7ct1",
-      "title": "AIエージェントの事故108件、再現で検証",
-      "originalTitle": "本番DB削除、単位違いの送金……AIエージェントの“やらかし”108件の再現性をテスト 主要5モデルのミス再発率は最大3割",
-      "category": "ai",
-      "publishedAt": "2026-12-03T23:00:00.000Z",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003638/",
-      "summary": [
-        "米テキサスA&M大の研究者らが、AIエージェントが実際に起こした事故を再現する研究を発表した。",
-        "本番DBの削除や単位違いの送金など108件を、オフライン環境で再現して原因と防御策を調べた。",
-        "主要5モデルでは、同じミスの再発率が最大3割だった。"
-      ],
-      "salesAngle": "AIエージェントに業務システムを操作させたい顧客には、権限の絞り込みや承認の手順を先に設計する必要があると伝えられる。PoCの段階から統制の設計を提案したい。",
-      "talkLine": "「AIエージェントの事故を再現したら、最大3割で同じミスが起きたそうです。権限の絞り込みが大事です」",
-      "importance": 3,
-      "summarizedBy": "editor"
-    },
-    {
-      "id": "almwnco",
-      "title": "AIハッカー、標的から逆に侵害",
-      "originalTitle": "ARTEXを3分で陥落 AIハッカーを返り討ちにする“ハッカーほいほい”が有能過ぎた",
-      "category": "security",
-      "publishedAt": "2026-12-03T23:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/04/news026.html",
-      "summary": [
-        "AIで自律的に攻撃するペネトレーションテストツールが、逆に標的から侵害されることが分かった。",
-        "NebuSecの実験では36回中33回で攻撃側がroot権限を奪われ、最短は27秒だった。",
-        "AIをだますプロンプトインジェクションも必要なかったという。"
-      ],
-      "salesAngle": "AIを使った自動診断ツールを導入する顧客には、ツール自体の安全性も確かめる必要があると伝えられる。診断サービスを選ぶときの評価ポイントとして話題にしたい。",
-      "talkLine": "「AIで攻撃する診断ツールが、逆に乗っ取られる実験結果が出ています。ツール側の安全性も要注意です」",
-      "importance": 3,
-      "summarizedBy": "editor"
-    },
-    {
-      "id": "a1sfmhfh",
-      "title": "電子カルテ端末から医師向けAI検索",
-      "originalTitle": "MediiとNEC、電子カルテ端末から医師向けAI検索「Medii Q」を利用可能に",
-      "category": "ai",
-      "publishedAt": "2026-12-04T05:45:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2161979.html",
-      "summary": [
-        "MediiとNECは、医師向けAI検索「Medii Q」とNECのヘルスケアクラウド基盤を連携した。",
-        "基盤を導入した医療機関では、電子カルテの端末からMedii Qを使えるようになった。",
-        "医療現場で、既存の端末からそのままAIを使う事例だ。"
-      ],
-      "salesAngle": "病院や医療系の顧客には、今の電子カルテ環境を変えずにAIを使える形が提案の切り口になる。医療情報システムの更新時期も確認したい。",
-      "talkLine": "「電子カルテの端末から、そのまま医師向けのAI検索が使えるようになりました」",
-      "importance": 3,
-      "summarizedBy": "editor"
-    },
-    {
-      "id": "a1lx0z4d",
-      "title": "対策協議会を名乗り不正アプリを導入させる手口",
-      "originalTitle": "フィッシング対策を口実に「不正アプリ」を導入させる攻撃",
-      "category": "security",
-      "publishedAt": "2026-12-04T05:58:22.000Z",
-      "source": "Security NEXT",
-      "url": "https://www.security-next.com/193776",
-      "summary": [
-        "フィッシング対策協議会をかたり、スマートフォンに不正なアプリを入れさせる攻撃が報告された。",
-        "同協議会が注意を呼びかけている。",
-        "対策をうたう連絡そのものが、攻撃の入り口になっている。"
-      ],
-      "salesAngle": "社用スマートフォンを配っている顧客には、端末管理（MDM）やアプリ導入の制限を点検する提案につなげられる。社員向けの注意喚起の材料としても渡せる。",
-      "talkLine": "「フィッシング対策をうたってアプリを入れさせる手口が出ています。社用スマホのアプリ制限はされていますか」",
-      "importance": 3,
       "summarizedBy": "editor"
     }
   ]
