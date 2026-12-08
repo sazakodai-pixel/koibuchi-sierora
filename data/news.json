@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-07",
-  "generatedAt": "2026-12-07T03:04:07.341Z",
+  "editionDate": "2026-12-08",
+  "generatedAt": "2026-12-08T07:28:05.842Z",
   "sources": [
     {
       "name": "ITmedia NEWS",
@@ -48,6 +48,222 @@
     }
   ],
   "articles": [
+    {
+      "id": "a1lswc0n",
+      "title": "人やLLMが選びがちな“DB再起動”はもう罰則行為 Google Cloud「自己進化型AIエージェント」の全貌",
+      "originalTitle": "人やLLMが選びがちな“DB再起動”はもう罰則行為 Google Cloud「自己進化型AIエージェント」の全貌",
+      "category": "ai",
+      "publishedAt": "2026-12-08T03:45:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news023.html",
+      "summary": [
+        "Google Cloudは公式ブログで、安全な「自己進化型AIシステム」に関する記事を公開した。",
+        "厳格なガバナンス下で自己進化型AIエージェントを構築する研究用レファレンスアーキテクチャの特徴、狙い、仕組みを概説している。",
+        ""
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「人やLLMが選びがちな“DB再起動”はもう罰則行為 Google Cloud「自…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "ate70cz",
+      "title": "PR： AIで加速する攻撃に「侵入前提」で備える 認証基盤×おとりの防御策とは",
+      "originalTitle": "PR： AIで加速する攻撃に「侵入前提」で備える 認証基盤×おとりの防御策とは",
+      "category": "security",
+      "publishedAt": "2026-12-08T01:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news005.html",
+      "summary": [
+        "AIの悪用でサイバー攻撃は高速化・巧妙化し、認証情報を悪用したなりすましも横行している。",
+        "入り口対策だけで脅威を食い止めにくくなる中、エイチ・シー・ネットワークスの認証基盤「Account@Adapter+」とフォーティネットの「FortiDeceptor」を連携させ、…",
+        ""
+      ],
+      "salesAngle": "「攻撃」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「PR： AIで加速する攻撃に「侵入前提」で備える 認証基盤×おとりの防御策とはというニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1pim1p0",
+      "title": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように",
+      "originalTitle": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように",
+      "category": "ai",
+      "publishedAt": "2026-12-08T00:30:40.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
+      "summary": [
+        "OpenAI、Microsoft、NVIDIA、Notion Labsの4社は、AIエージェント間の相互運用性を高めるイニシアチブ「Interoperable Context」を立…",
+        "MCPやAGENTS.mdなどの標準への対応を広げ、複数のAIツール間でナレッジベースやスキル、指示などを共有できる環境を目指す。",
+        ""
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "axk3aik",
+      "title": "AIコストを「推論費用」だけで見積もると最大6割ずれる IDCが挙げる6つの見落とし",
+      "originalTitle": "AIコストを「推論費用」だけで見積もると最大6割ずれる IDCが挙げる6つの見落とし",
+      "category": "ai",
+      "publishedAt": "2026-12-08T00:10:00.000Z",
+      "source": "ITmedia エンタープライズ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/08/news014.html",
+      "summary": [
+        "IDCの調査によると、AIエージェントの支出で72％の組織が予算を10％以上超過している。",
+        "推論費用のみの試算では総所有コストを30～60％過小評価するという。",
+        "見落とされがちな6つの確認項目を紹介する。"
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「AIコストを「推論費用」だけで見積もると最大6割ずれる IDCが挙げる6つの見落…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a11p2z",
+      "title": "MUFGは「全従業員がAIを使いこなす企業」へどう変わる？ 裏側で進むIT基盤刷新",
+      "originalTitle": "MUFGは「全従業員がAIを使いこなす企業」へどう変わる？ 裏側で進むIT基盤刷新",
+      "category": "ai",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news030.html",
+      "summary": [
+        "AWSは、MUFGが「AIネイティブ企業」への変革に向けて同社との連携を強化したと発表した。",
+        "Amazon Bedrockを用いたAIエージェントによる業務の90％削減や、世界約2300拠点を横断するクラウド基盤のガバナンス強化などを進める。",
+        ""
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「MUFGは「全従業員がAIを使いこなす企業」へどう変わる？ 裏側で進むIT基盤刷…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1pwdsay",
+      "title": "Linux FoundationとIPA、「Open Data Spaces」推進組織設立に向けて提携",
+      "originalTitle": "Linux FoundationとIPA、「Open Data Spaces」推進組織設立に向けて提携",
+      "category": "ai",
+      "publishedAt": "2026-12-07T22:33:00.000Z",
+      "source": "ZDNET Japan",
+      "url": "https://japan.zdnet.com/article/35255958/",
+      "summary": [
+        "Linux Foundationと情報処理推進機構（IPA）は、「Open Data Spaces Foundation」設立に向けた覚書を締結した。",
+        "AIエージェントが適切に機能するデータ基盤を実現していく。",
+        ""
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「Linux FoundationとIPA、「Open Data Spaces」推…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a17q383y",
+      "title": "脆弱性が見つかった「冷凍設備の事例」が示す、セキュアな開発とセキュアな実装は別問題【海の向こうの“セキュリティ”】",
+      "originalTitle": "脆弱性が見つかった「冷凍設備の事例」が示す、セキュアな開発とセキュアな実装は別問題【海の向こうの“セキュリティ”】",
+      "category": "security",
+      "publishedAt": "2026-12-07T21:00:00.000Z",
+      "source": "INTERNET Watch",
+      "url": "https://internet.watch.impress.co.jp/docs/column/security/2160979.html",
+      "summary": [
+        "10月11日と11月2日を中心に、欧州でスーパーマーケットなどの冷凍・冷蔵設備を狙ったサイバー攻撃が相次ぎました。",
+        "攻撃者がインターネット経由で設備の管理インターフェースにアクセスし、冷却設備の設定を変更したり、意図しない除霜運転を実行させたりした結果、保管されていた食品を廃棄せざるを得なくなる…",
+        ""
+      ],
+      "salesAngle": "「セキュリティ」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「脆弱性が見つかった「冷凍設備の事例」が示す、セキュアな開発とセキュアな実装は別問…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "aepnom0",
+      "title": "NECが技術開発の注力5領域を発表、AI・宇宙・セキュリティーなど",
+      "originalTitle": "NECが技術開発の注力5領域を発表、AI・宇宙・セキュリティーなど",
+      "category": "app",
+      "publishedAt": "2026-12-07T09:50:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03500/",
+      "summary": [
+        "NECは2026年12月7日、研究開発の成果や新規事業の戦略などを紹介する年次イベント「NEC Innovation Day 2026」を開催し、技術開発で注力する5領域を明らかに…",
+        "AI基盤、ソフトウエア開発、自律制御、セキュリティー、宇宙だ。",
+        "2030年度までの中期経営計画に掲げる「AIの社会実装」と「新たな安全保障の技術実装」の実現を目指す。"
+      ],
+      "salesAngle": "「開発」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「NECが技術開発の注力5領域を発表、AI・宇宙・セキュリティーなどというニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1pwds7i",
+      "title": "AIエージェントによる内部脅威が2027年の主要課題に--クラウドストライク",
+      "originalTitle": "AIエージェントによる内部脅威が2027年の主要課題に--クラウドストライク",
+      "category": "ai",
+      "publishedAt": "2026-12-07T08:18:00.000Z",
+      "source": "ZDNET Japan",
+      "url": "https://japan.zdnet.com/article/35255954/",
+      "summary": [
+        "クラウドストライクは、2027年のサイバーセキュリティ業界予測を発表した。",
+        "",
+        ""
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「AIエージェントによる内部脅威が2027年の主要課題に--クラウドストライクというニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1wj4bir",
+      "title": "サーバ価格が2024年の「3倍」に？ AIの普及で変わる2027年のIT投資",
+      "originalTitle": "サーバ価格が2024年の「3倍」に？ AIの普及で変わる2027年のIT投資",
+      "category": "infra",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news028.html",
+      "summary": [
+        "Gartnerは2027年の欧州IT支出が前年比9.9％増の1兆5700億ドルに達するとの予測を発表した。",
+        "サーバ価格が2024年比3倍に達するデータセンター部門や、AIモデルなどソフトウェア支出の構造変化を分析している。",
+        ""
+      ],
+      "salesAngle": "「サーバ」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「サーバ価格が2024年の「3倍」に？ AIの普及で変わる2027年のIT投資というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a17bvaec",
+      "title": "AIエージェントの「マルチベンダー連携」、何が足りない？ ERP最大手SAPの答えは",
+      "originalTitle": "AIエージェントの「マルチベンダー連携」、何が足りない？ ERP最大手SAPの答えは",
+      "category": "app",
+      "publishedAt": "2026-12-07T06:30:00.000Z",
+      "source": "ITmedia エンタープライズ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news062.html",
+      "summary": [
+        "マルチベンダーの業務ソフトウェアを利用する企業にとっては、AIエージェントもマルチベンダーに対応していないと全社の業務に適用できない。",
+        "その障壁は何か。",
+        "業務ソフトウェア市場で影響力の大きいSAPに聞いた。"
+      ],
+      "salesAngle": "「ERP」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「AIエージェントの「マルチベンダー連携」、何が足りない？ ERP最大手SAPの答…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1h65707",
+      "title": "NTTデータ、京都銀行に提供する個人ローン申込サイトで不正アクセス、利用者の個人情報漏えい",
+      "originalTitle": "NTTデータ、京都銀行に提供する個人ローン申込サイトで不正アクセス、利用者の個人情報漏えい",
+      "category": "security",
+      "publishedAt": "2026-12-07T04:57:08.000Z",
+      "source": "INTERNET Watch",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2162426.html",
+      "summary": [
+        "株式会社NTTデータは12月2日、株式会社京都銀行に提供する「ローンデジタルプラットフォーム」の個人ローン申込受付サイトが第三者による不正アクセスを受け、顧客の個人情報が外部に漏え…",
+        "",
+        ""
+      ],
+      "salesAngle": "「不正アクセス」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「NTTデータ、京都銀行に提供する個人ローン申込サイトで不正アクセス、利用者の個人…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
     {
       "id": "a1w22p4k",
       "title": "クラウドの深刻な脆弱性が「9カ月で4倍」に AWSやAzureを襲う3つのリスク",
@@ -121,42 +337,6 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a1ybshpd",
-      "title": "AIエージェントの全社展開とガバナンスをどう両立させる？ 伊藤忠が明かす安全な実装法",
-      "originalTitle": "AIエージェントの全社展開とガバナンスをどう両立させる？ 伊藤忠が明かす安全な実装法",
-      "category": "ai",
-      "publishedAt": "2026-12-06T22:00:00.000Z",
-      "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news032.html",
-      "summary": [
-        "大企業がAIエージェントを全社に広げようとすると、厳しいセキュリティ要件が開発スピードの壁になる。",
-        "伊藤忠商事はグループの専門企業と組み、この壁をどう乗り越えたのか。",
-        "AIガバナンスに関する調査の結果と併せて読み解く。"
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「AIエージェントの全社展開とガバナンスをどう両立させる？ 伊藤忠が明かす安全な実…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "ar7l1uw",
-      "title": "AIエージェントの成果を分けるのは「モデル性能」ではない IDCがAWSの発表を分析",
-      "originalTitle": "AIエージェントの成果を分けるのは「モデル性能」ではない IDCがAWSの発表を分析",
-      "category": "ai",
-      "publishedAt": "2026-12-06T22:00:00.000Z",
-      "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news083.html",
-      "summary": [
-        "AWSが「AWS re:Invent」で行った63件の発表を分析したIDCのアナリストは、AIエージェントに欠けているのは能力ではないと指摘する。",
-        "新しい半導体やAIモデルの発表が並ぶ中で、アナリストが繰り返し注目したものとは何か。",
-        ""
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「AIエージェントの成果を分けるのは「モデル性能」ではない IDCがAWSの発表を…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
       "id": "a1pwcf8t",
       "title": "狙われ続けるVPN、いま「侵害調査」が求められる理由",
       "originalTitle": "狙われ続けるVPN、いま「侵害調査」が求められる理由",
@@ -193,20 +373,20 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a1itkeh0",
-      "title": "Generative AI Japanが2027年を見据えた勉強会を開催 AIエージェント時代の組織・人材育成やガバナンスを議論",
-      "originalTitle": "Generative AI Japanが2027年を見据えた勉強会を開催 AIエージェント時代の組織・人材育成やガバナンスを議論",
-      "category": "ai",
-      "publishedAt": "2026-12-06T21:15:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2162313.html",
+      "id": "a18p1w8o",
+      "title": "2026年「よく使うプログラミング言語」ランキングTOP 10――JavaScriptに陰り、Java・PHP衰退",
+      "originalTitle": "2026年「よく使うプログラミング言語」ランキングTOP 10――JavaScriptに陰り、Java・PHP衰退",
+      "category": "app",
+      "publishedAt": "2026-12-05T23:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/06/news002.html",
       "summary": [
-        "一般社団法人Generative AI Japan（以下、GenAI）は、12月4日、「2027年、生成AIは企業・働き方・社会をどう変えるのか」と題した報道陣向け勉強会（記者レク…",
-        "",
+        "2026年秋、開発者動向を探る3つの主要な年次調査（JetBrains、Stack Overflow、GitHub）の最新版が相次いで公開された。",
+        "AIコーディングエージェントが開発現場の標準となる中、プログラミング言語の勢力図にも大きな地殻変動が起こっている。",
         ""
       ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「Generative AI Japanが2027年を見据えた勉強会を開催 AIエ…というニュース、ご覧になりましたか」",
+      "salesAngle": "「Java」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「2026年「よく使うプログラミング言語」ランキングTOP 10――JavaScr…というニュース、ご覧になりましたか」",
       "importance": 5,
       "summarizedBy": "extract"
     },
@@ -229,110 +409,56 @@
       "summarizedBy": "editor"
     },
     {
-      "id": "a9w7zlo",
-      "title": "NTTデータ漏えい、8金融機関のローン申込停止",
-      "originalTitle": "NTTデータ漏えいで8金融機関がローン申し込みシステム停止 京都銀行はローン申込者情報1万人分漏えい",
-      "category": "industry",
-      "publishedAt": "2026-12-04T06:59:52.000Z",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003730/",
-      "summary": [
-        "京都銀行の顧客情報が漏えいしたローン申し込みシステムで、8つの金融機関のサービスが止まっている。",
-        "NTTデータが取材に答えた。京都銀行では申込者約1万人分の情報が漏えいした。",
-        "10月と11月に起きた別の不正アクセスとの関連はないとしている。"
-      ],
-      "salesAngle": "1つのシステムの事故が複数の金融機関に一度に及んだ。地銀・信金の顧客には、委託先で事故が起きたときの連絡体制や代わりの受付手段を確認してもらう機会にしたい。",
-      "talkLine": "「1つのシステムの事故で8行が同時に止まりました。委託先で何か起きたときの手順、決まっていますか」",
-      "importance": 5,
-      "summarizedBy": "editor"
-    },
-    {
-      "id": "a1pwd54j",
-      "title": "NEC、Claude Codeでシステム刷新支援",
-      "originalTitle": "NEC、「Claude Code」を使ったモダナイゼーションサービスを開始",
-      "category": "app",
-      "publishedAt": "2026-12-04T05:49:00.000Z",
-      "source": "ZDNET Japan",
-      "url": "https://japan.zdnet.com/article/35255850/",
-      "summary": [
-        "NECが、Claude Codeを使ったモダナイゼーションサービスを始める。",
-        "高速、安全、ガバナンスの3つを特徴に掲げる。",
-        "大手SIerが、AIによるコード生成を古いシステムの刷新の商材にし始めた。"
-      ],
-      "salesAngle": "費用や人手不足でシステム刷新を先送りしている顧客には、AIで期間と費用を抑える提案が他社から届き始める。競合の提案を想定して、自社のAI活用の方針を説明できるようにしておきたい。",
-      "talkLine": "「NECさんがAIを使ったシステム刷新を始めました。先送りになっている更改、見積もりを取り直しませんか」",
-      "importance": 5,
-      "summarizedBy": "editor"
-    },
-    {
-      "id": "a1pwd3sb",
-      "title": "デジタル庁、さくらのクラウドを採用",
-      "originalTitle": "デジタル庁が「さくらのクラウド」採用--国産ガバメントクラウド活用が本格始動",
+      "id": "a4yiwlf",
+      "title": "NTTと東芝、IOWN APNとクラウド型PLCを連携して工場からデータセンターまで制御品質を確保する実験を実施",
+      "originalTitle": "NTTと東芝、IOWN APNとクラウド型PLCを連携して工場からデータセンターまで制御品質を確保する実験を実施",
       "category": "infra",
-      "publishedAt": "2026-12-04T03:28:00.000Z",
-      "source": "ZDNET Japan",
-      "url": "https://japan.zdnet.com/article/35255836/",
-      "summary": [
-        "さくらのクラウドが、デジタル庁のサービス紹介サイトの稼働基盤に採用された。",
-        "さくらインターネットが12月3日に発表した。国産のガバメントクラウドの活用が本格的に始まる。",
-        "自治体や官公庁が国産クラウドを選ぶ動きにつながるかが注目される。"
-      ],
-      "salesAngle": "自治体や公共系の顧客には、ガバメントクラウドの候補として国産クラウドも検討する材料になる。移行計画の進み具合と、使う基盤の候補を聞いておきたい。",
-      "talkLine": "「デジタル庁が自分のサイトにさくらのクラウドを採用しました。国産クラウドも候補に入っていますか」",
-      "importance": 5,
-      "summarizedBy": "editor"
-    },
-    {
-      "id": "aqqw6an",
-      "title": "自社DCでClaude稼働、運用はAWS",
-      "originalTitle": "Claudeを自社データセンターで稼働、運用はAWS 顧客とAWSが決める「条件」とは",
-      "category": "infra",
-      "publishedAt": "2026-12-03T22:00:00.000Z",
-      "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news037.html",
-      "summary": [
-        "Anthropicは、AWS AI Factoriesを通じて顧客のデータセンター内でClaudeを動かせる提供形態を発表した。",
-        "専用のインフラはAWSが構築・運用し、入出力のデータはオンプレミスにとどめられる。",
-        "データを社外に出せずにクラウドの生成AIを見送ってきた企業にも選択肢ができる。"
-      ],
-      "salesAngle": "データを社外に出せないことを理由に生成AIを見送ってきた金融・製造・公共の顧客に、改めて活用を持ちかける材料になる。設置場所や電力など、データセンター側の条件もあわせて聞きたい。",
-      "talkLine": "「Claudeを御社のデータセンターの中で動かせるようになります。データを外に出さずに使えます」",
-      "importance": 5,
-      "summarizedBy": "editor"
-    },
-    {
-      "id": "apbrb42",
-      "title": "OpenAIとSalesforce、提携を拡大",
-      "originalTitle": "OpenAIとSalesforceが提携拡大 ChatGPTから商談更新、AIエージェント「dots」にも対応",
-      "category": "ai",
-      "publishedAt": "2026-12-03T22:00:00.000Z",
-      "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news034.html",
-      "summary": [
-        "ChatGPTから、Salesforceでの営業やマーケティングの業務を進められるようになった。",
-        "商談の更新ができ、AIエージェント「dots」に継続的な作業を任せることもできる。",
-        "AIが顧客情報を書き換える場面で、権限外の操作を防ぐ統制が課題になる。"
-      ],
-      "salesAngle": "Salesforceを使う顧客の営業・マーケ部門では、生成AIから直接CRMを操作する使い方が現実になる。AIに与える権限や操作記録の管理を、統制の提案として持ちかけたい。",
-      "talkLine": "「ChatGPTからSalesforceの商談を更新できるようになりました。AIにどこまで権限を渡すか決めていますか」",
-      "importance": 5,
-      "summarizedBy": "editor"
-    },
-    {
-      "id": "a1bv1pmo",
-      "title": "フォーティエンス、エージェント型AIとの協働に向けた組織・人材再設計サービスを提供",
-      "originalTitle": "フォーティエンス、エージェント型AIとの協働に向けた組織・人材再設計サービスを提供",
-      "category": "ai",
-      "publishedAt": "2026-12-07T01:00:00.000Z",
+      "publishedAt": "2026-12-08T02:00:00.000Z",
       "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2161965.html",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2162589.html",
       "summary": [
-        "フォーティエンスコンサルティング株式会社（旧社名：株式会社クニエ、以下フォーティエンス）は3日、エージェント型AIとの協働に向け、組織・人材を一体で再設計する「AI-by-Defa…",
-        "費用は個別見積もりとなる。",
+        "NTT株式会社と株式会社東芝は7日、NTTのIOWN構想の中核技術である「All Photonics Network（APN）」と、東芝のクラウド型産業用コントローラ「Meiste…",
+        "",
         ""
       ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「フォーティエンス、エージェント型AIとの協働に向けた組織・人材再設計サービスを提…というニュース、ご覧になりましたか」",
+      "salesAngle": "「クラウド」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「NTTと東芝、IOWN APNとクラウド型PLCを連携して工場からデータセンター…というニュース、ご覧になりましたか」",
+      "importance": 4,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a19z67ch",
+      "title": "ドライバーの隣にIT人材 現場と会話しサービス開発",
+      "originalTitle": "ドライバーの隣にIT人材 現場と会話しサービス開発",
+      "category": "industry",
+      "publishedAt": "2026-12-07T22:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020600003/113000113/",
+      "summary": [
+        "宅急便50周年の節目である2026年にCIO（最高情報責任者）に就任した。",
+        "配達現場などでの経験をサービスやシステムの開発へ生かす。",
+        "デジタル部門の部員も現場に赴き、企画から導入までのスピードを上げる。"
+      ],
+      "salesAngle": "「人材」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
+      "talkLine": "「ドライバーの隣にIT人材 現場と会話しサービス開発というニュース、ご覧になりましたか」",
+      "importance": 4,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1ny8a5l",
+      "title": "NRI、AIを活用した本番移行と運用オペレーションを一体で提供する統合運用自動化基盤「mPLAT/Flux」",
+      "originalTitle": "NRI、AIを活用した本番移行と運用オペレーションを一体で提供する統合運用自動化基盤「mPLAT/Flux」",
+      "category": "industry",
+      "publishedAt": "2026-12-07T07:26:00.000Z",
+      "source": "クラウドWatch",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2162495.html",
+      "summary": [
+        "株式会社野村総合研究所（以下、NRI）は7日、情報システムの統合運用機能をクラウドで提供する「mPLAT（エムプラット）シリーズ」において、AI連携機能を強化した統合運用自動化プラ…",
+        "",
+        ""
+      ],
+      "salesAngle": "「NRI」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
+      "talkLine": "「NRI、AIを活用した本番移行と運用オペレーションを一体で提供する統合運用自動化…というニュース、ご覧になりましたか」",
       "importance": 4,
       "summarizedBy": "extract"
     },
@@ -353,132 +479,6 @@
       "talkLine": "「日本のPC出荷は2年で45％減へ メモリ不足はいつ和らぐのか【IDC調査】というニュース、ご覧になりましたか」",
       "importance": 4,
       "summarizedBy": "extract"
-    },
-    {
-      "id": "a1v3zgc6",
-      "title": "「不正ログイン対策サービス」が不正アクセス被害 AOKI情報漏えいで見えた委託先リスク",
-      "originalTitle": "「不正ログイン対策サービス」が不正アクセス被害 AOKI情報漏えいで見えた委託先リスク",
-      "category": "security",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news025.html",
-      "summary": [
-        "不正ログインを防ぐためのセキュリティサービスが、今度は攻撃者の標的になった。",
-        "AOKIのオンラインショップで顧客情報が漏えいした恐れがある。",
-        "背景には、サービスの委託先をさらにたどった先で発生した不正アクセスと、被害の全容を追えないという問題があった。"
-      ],
-      "salesAngle": "「不正アクセス」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「「不正ログイン対策サービス」が不正アクセス被害 AOKI情報漏えいで見えた委託先…というニュース、ご覧になりましたか」",
-      "importance": 4,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1vl12qd",
-      "title": "最新AIモデルでも「書くのが最も難しい」言語は？ OpenAIが明かす“学習リソースが少ない言語”の評価結果",
-      "originalTitle": "最新AIモデルでも「書くのが最も難しい」言語は？ OpenAIが明かす“学習リソースが少ない言語”の評価結果",
-      "category": "ai",
-      "publishedAt": "2026-12-06T23:15:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news026.html",
-      "summary": [
-        "OpenAIは、COBOLやFortranなど学習リソースの少ないプログラミング言語で、AIモデルのコーディング能力を測る2つの評価を開発し、その結果を公開した。",
-        "COBOLのプログラムを別の言語に移行する評価では、「GPT-6.1 Sol」の正解率が97.9％に達した。",
-        ""
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「最新AIモデルでも「書くのが最も難しい」言語は？ OpenAIが明かす“学習リソ…というニュース、ご覧になりましたか」",
-      "importance": 4,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1dzfj24",
-      "title": "AIで企業システムの開発・保守・改修を行うサービス「Genisys」、Sky Netが提供 脆弱性診断の費用は10万円程度から",
-      "originalTitle": "AIで企業システムの開発・保守・改修を行うサービス「Genisys」、Sky Netが提供 脆弱性診断の費用は10万円程度から",
-      "category": "app",
-      "publishedAt": "2026-12-06T23:00:00.000Z",
-      "source": "INTERNET Watch",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2162212.html",
-      "summary": [
-        "株式会社Sky Netは12月4日、企業システムの開発・保守・改修をAIが行うサービス「Genisys」の提供を開始した。",
-        "同社のウェブサイトにおいて、先行利用の申し込み（ウェイトリスト登録）を受け付けている。",
-        ""
-      ],
-      "salesAngle": "「開発」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「AIで企業システムの開発・保守・改修を行うサービス「Genisys」、Sky N…というニュース、ご覧になりましたか」",
-      "importance": 4,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1pwby8k",
-      "title": "クラウドのパスワード管理をやめてローカルアプリに乗り換える4つの理由",
-      "originalTitle": "クラウドのパスワード管理をやめてローカルアプリに乗り換える4つの理由",
-      "category": "infra",
-      "publishedAt": "2026-12-06T21:30:00.000Z",
-      "source": "ZDNET Japan",
-      "url": "https://japan.zdnet.com/article/35255695/",
-      "summary": [
-        "「Bitwarden」「1Password」「LastPass」などのクラウド型パスワード管理ツールが普及したが、新しいLANベースのツールの登場で、より安全に手元で管理可能となった。",
-        "",
-        ""
-      ],
-      "salesAngle": "「クラウド」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「クラウドのパスワード管理をやめてローカルアプリに乗り換える4つの理由というニュース、ご覧になりましたか」",
-      "importance": 4,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a136br2p",
-      "title": "Mythos騒動で暴かれた脆弱性対策の限界 パッチ適用を少しでも早めたい人が明日からやるべき3つのこと",
-      "originalTitle": "Mythos騒動で暴かれた脆弱性対策の限界 パッチ適用を少しでも早めたい人が明日からやるべき3つのこと",
-      "category": "security",
-      "publishedAt": "2026-12-06T20:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news008.html",
-      "summary": [
-        "Mythosの登場から約8カ月。",
-        "攻撃者がAIで脆弱性を見つけ、パッチの中身まで分析する動きはとどまるところを知りません。",
-        "一方、企業のパッチ適用スピードはなかなか向上せず、不正アクセス被害の連鎖は続いてます。"
-      ],
-      "salesAngle": "「脆弱性」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「Mythos騒動で暴かれた脆弱性対策の限界 パッチ適用を少しでも早めたい人が明日…というニュース、ご覧になりましたか」",
-      "importance": 4,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "aydfuf8",
-      "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
-      "originalTitle": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
-      "category": "app",
-      "publishedAt": "2026-12-06T15:58:21.000Z",
-      "source": "Publickey",
-      "url": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
-      "summary": [
-        "Vercelは同社が開発するWebアプリケーションフレームワークの最新版となる「Next.js 16.5」をリリースしました。",
-        "Next.jsは、ReactをベースとしたオープンソースのWebアプリケーションフレームワークです。",
-        "ルーティング..."
-      ],
-      "salesAngle": "「アプリ」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI…というニュース、ご覧になりましたか」",
-      "importance": 4,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1pwd3uw",
-      "title": "ネットワン、福岡49自治体のセキュリティクラウド受注",
-      "originalTitle": "ネットワン、福岡県下自治体が利用する「自治体情報セキュリティクラウド」を受注",
-      "category": "industry",
-      "publishedAt": "2026-12-04T04:18:00.000Z",
-      "source": "ZDNET Japan",
-      "url": "https://japan.zdnet.com/article/35255839/",
-      "summary": [
-        "ネットワンシステムズは、福岡県自治体情報セキュリティクラウドの構築・移行業務を受注した。",
-        "福岡県内の49自治体が共同で利用する。",
-        "自治体のセキュリティ基盤は、県内の自治体がまとまって調達・利用する形を取っている。"
-      ],
-      "salesAngle": "自治体のセキュリティクラウドは県単位でまとめて更新されるため、案件の時期を早くつかむことが大切になる。担当地域の更新時期と、県と市町村のどちらが主導するかを確認したい。",
-      "talkLine": "「福岡県では49自治体が共同で使うセキュリティクラウドの更新が決まりました。こちらの県の更新はいつ頃ですか」",
-      "importance": 4,
-      "summarizedBy": "editor"
     }
   ]
 }
