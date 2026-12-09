@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-08",
-  "generatedAt": "2026-12-08T07:28:05.842Z",
+  "editionDate": "2026-12-09",
+  "generatedAt": "2026-12-09T06:30:55.049Z",
   "sources": [
     {
       "name": "ITmedia NEWS",
@@ -48,6 +48,150 @@
     }
   ],
   "articles": [
+    {
+      "id": "a1pwrvbx",
+      "title": "長期間有効なAPIキーが攻撃者のアクセスを長期化--Datadog、クラウドセキュリティ調査",
+      "originalTitle": "長期間有効なAPIキーが攻撃者のアクセスを長期化--Datadog、クラウドセキュリティ調査",
+      "category": "security",
+      "publishedAt": "2026-12-09T04:12:00.000Z",
+      "source": "ZDNET Japan",
+      "url": "https://japan.zdnet.com/article/35256071/",
+      "summary": [
+        "Datadogは、企業のクラウドセキュリティの実態を調査・分析した「クラウドセキュリティの現状（State of Cloud Security）」レポートの2026年版を発表した。",
+        "",
+        ""
+      ],
+      "salesAngle": "「セキュリティ」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「長期間有効なAPIキーが攻撃者のアクセスを長期化--Datadog、クラウドセキ…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1pwrus4",
+      "title": "同志社大、ネットワーク環境を刷新--Wi-Fi 7採用、不正アクセスの侵害対策強化",
+      "originalTitle": "同志社大、ネットワーク環境を刷新--Wi-Fi 7採用、不正アクセスの侵害対策強化",
+      "category": "security",
+      "publishedAt": "2026-12-09T03:45:00.000Z",
+      "source": "ZDNET Japan",
+      "url": "https://japan.zdnet.com/article/35256069/",
+      "summary": [
+        "同志社大学は、全学生・全教職員約3万人が利用する全学ネットワークを刷新し、10月に本番稼働を開始した。",
+        "ネットワーク、セキュリティ、運用を高度化した。",
+        ""
+      ],
+      "salesAngle": "「不正アクセス」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「同志社大、ネットワーク環境を刷新--Wi-Fi 7採用、不正アクセスの侵害対策強…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a3d0mfu",
+      "title": "デロイト トーマツ、リスクマネジメントやコンプライアンス対応など経営管理におけるAIエージェントサービス群を拡充",
+      "originalTitle": "デロイト トーマツ、リスクマネジメントやコンプライアンス対応など経営管理におけるAIエージェントサービス群を拡充",
+      "category": "ai",
+      "publishedAt": "2026-12-09T03:17:00.000Z",
+      "source": "クラウドWatch",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2162829.html",
+      "summary": [
+        "合同会社デロイト トーマツは8日、リスクマネジメントやコンプライアンス対応など経営管理におけるAIエージェントサービス群を拡充すると発表した。",
+        "サードパーティリスク管理（TPRM：Third-Party Risk Management）や貿易・自動車型式認証に関するコンプライアンス対応など、企業のリスク・規制対応領域を支援…",
+        ""
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「デロイト トーマツ、リスクマネジメントやコンプライアンス対応など経営管理における…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1edzp9w",
+      "title": "生成AI普及で「ITフリーランス案件」の倍率が低下 なのに“むしろ需要が高まっているIT人材”とは？",
+      "originalTitle": "生成AI普及で「ITフリーランス案件」の倍率が低下 なのに“むしろ需要が高まっているIT人材”とは？",
+      "category": "industry",
+      "publishedAt": "2026-12-09T00:45:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news025.html",
+      "summary": [
+        "コーディングへの生成AI活用が広がる中、ITフリーランスを取り巻く状況は厳しくなっている。",
+        "一方で需要が高まっている仕事もあるという。",
+        "それは何なのか。"
+      ],
+      "salesAngle": "「人材」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
+      "talkLine": "「生成AI普及で「ITフリーランス案件」の倍率が低下 なのに“むしろ需要が高まって…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "ajx8nep",
+      "title": "NRI、生成AIでレガシーシステムをピュアJavaへ刷新する「アーキテクチャ刷新型リライト」",
+      "originalTitle": "NRI、生成AIでレガシーシステムをピュアJavaへ刷新する「アーキテクチャ刷新型リライト」",
+      "category": "app",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "source": "クラウドWatch",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2162888.html",
+      "summary": [
+        "株式会社野村総合研究所（以下、NRI）は8日、生成AIを活用し、レガシーシステムを保守性・可読性・拡張性の高いJavaシステム（ピュアJava）へ刷新するソリューション「アーキテク…",
+        "",
+        ""
+      ],
+      "salesAngle": "「レガシー」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「NRI、生成AIでレガシーシステムをピュアJavaへ刷新する「アーキテクチャ刷新…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1egs2k7",
+      "title": "悪用されるAIはARTEXだけではない、Cairnは11分でゼロデイを発見し悪用",
+      "originalTitle": "悪用されるAIはARTEXだけではない、Cairnは11分でゼロデイを発見し悪用",
+      "category": "ai",
+      "publishedAt": "2026-12-08T20:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00676/120300241/",
+      "summary": [
+        "AIエージェントを使ったとみられるサイバー攻撃が相次いでいる。",
+        "未知の脆弱性（ゼロデイ脆弱性）を突いた事例も確認された。",
+        "米AWSによると、攻撃対象としたアプリケーションの調査開始からゼロデイ脆弱性の発見および悪用までわずか11分だったという。"
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「悪用されるAIはARTEXだけではない、Cairnは11分でゼロデイを発見し悪用というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1lx10gf",
+      "title": "NVIDIAのLinux向けGPUドライバに脆弱性 - 修正版を公開",
+      "originalTitle": "NVIDIAのLinux向けGPUドライバに脆弱性 - 修正版を公開",
+      "category": "infra",
+      "publishedAt": "2026-12-08T11:16:18.000Z",
+      "source": "Security NEXT",
+      "url": "https://www.security-next.com/193910",
+      "summary": [
+        "NVIDIAのLinux向けGPUドライバに脆弱性が明らかとなった。",
+        "修正版を提供している。",
+        ""
+      ],
+      "salesAngle": "「GPU」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「NVIDIAのLinux向けGPUドライバに脆弱性 - 修正版を公開というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1x86nr",
+      "title": "AzureでもGoogle Cloudでもない、「AWS」のシェアを奪った“意外な要因”",
+      "originalTitle": "AzureでもGoogle Cloudでもない、「AWS」のシェアを奪った“意外な要因”",
+      "category": "infra",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news034.html",
+      "summary": [
+        "JetBrainsは5年間の調査を基に、開発者のクラウド利用動向を公開した。",
+        "2026年はAWSの利用率が50％へ低下した一方、AzureやGoogle Cloudに明確な伸びは見られない。",
+        "その要因とは。"
+      ],
+      "salesAngle": "「AWS」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「AzureでもGoogle Cloudでもない、「AWS」のシェアを奪った“意外…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
     {
       "id": "a1lswc0n",
       "title": "人やLLMが選びがちな“DB再起動”はもう罰則行為 Google Cloud「自己進化型AIエージェント」の全貌",
@@ -193,24 +337,6 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a1pwds7i",
-      "title": "AIエージェントによる内部脅威が2027年の主要課題に--クラウドストライク",
-      "originalTitle": "AIエージェントによる内部脅威が2027年の主要課題に--クラウドストライク",
-      "category": "ai",
-      "publishedAt": "2026-12-07T08:18:00.000Z",
-      "source": "ZDNET Japan",
-      "url": "https://japan.zdnet.com/article/35255954/",
-      "summary": [
-        "クラウドストライクは、2027年のサイバーセキュリティ業界予測を発表した。",
-        "",
-        ""
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「AIエージェントによる内部脅威が2027年の主要課題に--クラウドストライクというニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
       "id": "a1wj4bir",
       "title": "サーバ価格が2024年の「3倍」に？ AIの普及で変わる2027年のIT投資",
       "originalTitle": "サーバ価格が2024年の「3倍」に？ AIの普及で変わる2027年のIT投資",
@@ -319,110 +445,20 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "aewevlu",
-      "title": "AIエージェントの従量課金、大手3社で“裏目”に出た理由は？ Forresterが2027年予測",
-      "originalTitle": "AIエージェントの従量課金、大手3社で“裏目”に出た理由は？ Forresterが2027年予測",
-      "category": "ai",
-      "publishedAt": "2026-12-06T23:00:00.000Z",
-      "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news078.html",
-      "summary": [
-        "業務アプリへのAIエージェントの組み込みが進む一方、複数のアプリをまたいで自律型エージェントを使う企業は10％未満にとどまり、アプリベンダーのAI従量課金は一部で裏目に出る――。",
-        "米Forresterは2027年の予測で、アプリ単位の管理から成果の管理へ軸足を移すよう企業に促している。",
-        ""
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「AIエージェントの従量課金、大手3社で“裏目”に出た理由は？ Forrester…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1pwcf8t",
-      "title": "狙われ続けるVPN、いま「侵害調査」が求められる理由",
-      "originalTitle": "狙われ続けるVPN、いま「侵害調査」が求められる理由",
-      "category": "security",
-      "publishedAt": "2026-12-06T22:00:00.000Z",
-      "source": "ZDNET Japan",
-      "url": "https://japan.zdnet.com/article/35255713/",
-      "summary": [
-        "企業で情報漏えいなどの被害が相次ぐ中、依然として攻撃者の標的となっているのが、VPN端末など企業ネットワークの境界に位置する機器だ。",
-        "特に警戒すべきなのが、修正プログラムが提供される前に脆弱性を悪用する「ゼロデイ攻撃」である。",
-        ""
-      ],
-      "salesAngle": "「侵害」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「狙われ続けるVPN、いま「侵害調査」が求められる理由というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1y5qgw6",
-      "title": "NEC、自社のSI知見とClaude Codeを組み合わせたモダナイゼーション支援を開始 開発の高速化とガバナンス強化を両立",
-      "originalTitle": "NEC、自社のSI知見とClaude Codeを組み合わせたモダナイゼーション支援を開始 開発の高速化とガバナンス強化を両立",
-      "category": "app",
-      "publishedAt": "2026-12-06T21:30:00.000Z",
+      "id": "a1ll066m",
+      "title": "CTCの金融機関向けクラウド「C-NOAH」、専門用語を学習した社内向け問い合わせ対応機能を追加",
+      "originalTitle": "CTCの金融機関向けクラウド「C-NOAH」、専門用語を学習した社内向け問い合わせ対応機能を追加",
+      "category": "industry",
+      "publishedAt": "2026-12-08T07:28:00.000Z",
       "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2162036.html",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2162490.html",
       "summary": [
-        "日本電気株式会社（以下、NEC）は4日、AI Augmented開発（AI拡張開発）の取り組みの一環として、BluStellar Scenarioの1つである「BluStellar…",
-        "NECが培ってきたSIの知見と、Anthropicの「Code Modernization Plugin」を組み合わせて、開発・移行の高速化、セキュリティの強化、開発時のガバナンス…",
+        "伊藤忠テクノソリューションズ株式会社（以下、CTC）は7日、金融機関向けクラウドサービス「C-NOAH」に、対話型AIによる社内問い合わせ対応機能を追加したと発表した。",
+        "従業員の自己解決を促し、問い合わせ対応を効率化するとともに、社内ナレッジの共有・継承を図るという。",
         ""
       ],
-      "salesAngle": "「モダナイ」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「NEC、自社のSI知見とClaude Codeを組み合わせたモダナイゼーション支…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a18p1w8o",
-      "title": "2026年「よく使うプログラミング言語」ランキングTOP 10――JavaScriptに陰り、Java・PHP衰退",
-      "originalTitle": "2026年「よく使うプログラミング言語」ランキングTOP 10――JavaScriptに陰り、Java・PHP衰退",
-      "category": "app",
-      "publishedAt": "2026-12-05T23:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/06/news002.html",
-      "summary": [
-        "2026年秋、開発者動向を探る3つの主要な年次調査（JetBrains、Stack Overflow、GitHub）の最新版が相次いで公開された。",
-        "AIコーディングエージェントが開発現場の標準となる中、プログラミング言語の勢力図にも大きな地殻変動が起こっている。",
-        ""
-      ],
-      "salesAngle": "「Java」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「2026年「よく使うプログラミング言語」ランキングTOP 10――JavaScr…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "aepn8f1",
-      "title": "楽天証券漏洩、検証環境に未加工の顧客データ",
-      "originalTitle": "楽天証券が情報漏洩原因を公表、顧客データを加工せず検証に 防御設定に穴",
-      "category": "security",
-      "publishedAt": "2026-12-04T09:58:02.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03495/",
-      "summary": [
-        "楽天証券は顧客情報漏洩の第3報を出し、不正アクセスの経緯と原因を明らかにした。",
-        "本番公開前のステージング環境でAPIの脆弱性を突かれ、SQLインジェクション攻撃を受けていた。",
-        "顧客データを加工しないまま検証に使っていたことや、防御設定の不備が問われている。"
-      ],
-      "salesAngle": "検証環境に本番データをそのまま入れる運用は多くの企業に残っている。開発・テスト環境のデータのマスキングや、ステージング環境の診断を提案するきっかけになる。",
-      "talkLine": "「テスト環境に本番のデータ、そのまま入っていませんか。楽天証券の件はそこが原因でした」",
-      "importance": 5,
-      "summarizedBy": "editor"
-    },
-    {
-      "id": "a4yiwlf",
-      "title": "NTTと東芝、IOWN APNとクラウド型PLCを連携して工場からデータセンターまで制御品質を確保する実験を実施",
-      "originalTitle": "NTTと東芝、IOWN APNとクラウド型PLCを連携して工場からデータセンターまで制御品質を確保する実験を実施",
-      "category": "infra",
-      "publishedAt": "2026-12-08T02:00:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2162589.html",
-      "summary": [
-        "NTT株式会社と株式会社東芝は7日、NTTのIOWN構想の中核技術である「All Photonics Network（APN）」と、東芝のクラウド型産業用コントローラ「Meiste…",
-        "",
-        ""
-      ],
-      "salesAngle": "「クラウド」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「NTTと東芝、IOWN APNとクラウド型PLCを連携して工場からデータセンター…というニュース、ご覧になりましたか」",
+      "salesAngle": "「CTC」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
+      "talkLine": "「CTCの金融機関向けクラウド「C-NOAH」、専門用語を学習した社内向け問い合わ…というニュース、ご覧になりましたか」",
       "importance": 4,
       "summarizedBy": "extract"
     },
@@ -441,42 +477,6 @@
       ],
       "salesAngle": "「人材」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
       "talkLine": "「ドライバーの隣にIT人材 現場と会話しサービス開発というニュース、ご覧になりましたか」",
-      "importance": 4,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1ny8a5l",
-      "title": "NRI、AIを活用した本番移行と運用オペレーションを一体で提供する統合運用自動化基盤「mPLAT/Flux」",
-      "originalTitle": "NRI、AIを活用した本番移行と運用オペレーションを一体で提供する統合運用自動化基盤「mPLAT/Flux」",
-      "category": "industry",
-      "publishedAt": "2026-12-07T07:26:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2162495.html",
-      "summary": [
-        "株式会社野村総合研究所（以下、NRI）は7日、情報システムの統合運用機能をクラウドで提供する「mPLAT（エムプラット）シリーズ」において、AI連携機能を強化した統合運用自動化プラ…",
-        "",
-        ""
-      ],
-      "salesAngle": "「NRI」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
-      "talkLine": "「NRI、AIを活用した本番移行と運用オペレーションを一体で提供する統合運用自動化…というニュース、ご覧になりましたか」",
-      "importance": 4,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a15x361p",
-      "title": "日本のPC出荷は2年で45％減へ メモリ不足はいつ和らぐのか【IDC調査】",
-      "originalTitle": "日本のPC出荷は2年で45％減へ メモリ不足はいつ和らぐのか【IDC調査】",
-      "category": "industry",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news014.html",
-      "summary": [
-        "IDCは、世界のスマートフォンとPCの出荷台数が2027年まで2年連続で2桁減になるとの予測を発表した。",
-        "AIデータセンター向け需要がメモリ供給の約半分を吸収し、端末価格を押し上げているとされる。",
-        "供給不足の解消はいつになるのか。"
-      ],
-      "salesAngle": "「調査」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
-      "talkLine": "「日本のPC出荷は2年で45％減へ メモリ不足はいつ和らぐのか【IDC調査】というニュース、ご覧になりましたか」",
       "importance": 4,
       "summarizedBy": "extract"
     }
