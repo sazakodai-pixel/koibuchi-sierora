@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-09",
-  "generatedAt": "2026-12-09T06:30:55.049Z",
+  "editionDate": "2026-12-10",
+  "generatedAt": "2026-12-10T10:13:22.814Z",
   "sources": [
     {
       "name": "ITmedia NEWS",
@@ -48,6 +48,168 @@
     }
   ],
   "articles": [
+    {
+      "id": "a1pwsg9e",
+      "title": "NRI、レガシーをピュアJavaに刷新するソリューションを提供--システム構成自体を刷新",
+      "originalTitle": "NRI、レガシーをピュアJavaに刷新するソリューションを提供--システム構成自体を刷新",
+      "category": "app",
+      "publishedAt": "2026-12-10T06:45:00.000Z",
+      "source": "ZDNET Japan",
+      "url": "https://japan.zdnet.com/article/35256148/",
+      "summary": [
+        "野村総合研究所（NRI）は、生成AIを活用し、レガシーシステムを保守性・可読性・拡張性の高いJavaシステム（ピュアJava）へ刷新するソリューション「アーキテクチャ刷新型リライト…",
+        "",
+        ""
+      ],
+      "salesAngle": "「レガシー」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「NRI、レガシーをピュアJavaに刷新するソリューションを提供--システム構成自…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "akxzwoh",
+      "title": "SaaS管理「applog」で261社分漏えい APIキーなど認証情報495件 8社の連携先で不正アクセスの可能性",
+      "originalTitle": "SaaS管理「applog」で261社分漏えい APIキーなど認証情報495件 8社の連携先で不正アクセスの可能性",
+      "category": "security",
+      "publishedAt": "2026-12-10T02:55:51.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003901/",
+      "summary": [
+        "顧客企業が設定していた外部サービスとの連携情報1314件が漏えいしていた。",
+        "うち495件はAPIキーやID・パスワードなどの認証情報を含んでいる。",
+        ""
+      ],
+      "salesAngle": "「不正アクセス」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「SaaS管理「applog」で261社分漏えい APIキーなど認証情報495件 …というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "akxzfsj",
+      "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も",
+      "originalTitle": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も",
+      "category": "ai",
+      "publishedAt": "2026-12-10T00:05:07.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
+      "summary": [
+        "Googleは、企業向けAIエージェント「Geminiエージェント」の世界展開と、特定業務を継続担当する「minis」のプレビュー提供を発表した。",
+        "Google Workspaceの各アプリや外部サービスと連携し、AnthropicやOpenAIのモデルも選択可能になる。",
+        "中小企業向けの割引や非Workspace企業向けプランも用意する。"
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1fbq78c",
+      "title": "AnthropicやOpenAIらが共同策定 エージェント認可の新標準「WAG」が解決する3つの課題",
+      "originalTitle": "AnthropicやOpenAIらが共同策定 エージェント認可の新標準「WAG」が解決する3つの課題",
+      "category": "ai",
+      "publishedAt": "2026-12-09T23:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html",
+      "summary": [
+        "Anthropicは、AIエージェントをアクセス制御するOAuthベースのオープン標準「WAG」のサポートを発表した。",
+        "共有APIキーを不要にし、エージェント単位の追跡や権限管理を可能にする。",
+        ""
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「AnthropicやOpenAIらが共同策定 エージェント認可の新標準「WAG」…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a12c4qdb",
+      "title": "日立「JP1/ITDM2」にCVSS 10.0の脆弱性 認証なしで遠隔から攻撃可能に",
+      "originalTitle": "日立「JP1/ITDM2」にCVSS 10.0の脆弱性 認証なしで遠隔から攻撃可能に",
+      "category": "security",
+      "publishedAt": "2026-12-09T22:45:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news046.html",
+      "summary": [
+        "日立の「JP1/IT Desktop Management 2」にCVSS 10.0の深刻な脆弱性（CVE-2026-129558）が判明した。",
+        "認証なしで遠隔からコマンドを実行される恐れがあり、修正版への更新が推奨されている。",
+        ""
+      ],
+      "salesAngle": "「脆弱性」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「日立「JP1/ITDM2」にCVSS 10.0の脆弱性 認証なしで遠隔から攻撃可…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "aneux82",
+      "title": "ZOZO、AI活用で開発完了数1.8倍 月200ドル上限でツールを自由選択",
+      "originalTitle": "ZOZO、AI活用で開発完了数1.8倍 月200ドル上限でツールを自由選択",
+      "category": "ai",
+      "publishedAt": "2026-12-09T22:02:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020800017/113001541/",
+      "summary": [
+        "衣料品通販サイト「ZOZOTOWN」を手掛けるZOZOが、システム開発への生成AI（人工知能）活用を進めている。",
+        "米アンソロピックの「Claude Code」をはじめとする開発向けAIエージェントを、ZOZO及びグループ内の対象企業に所属するエンジニア全員が使用できる体制を整備した。",
+        ""
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「ZOZO、AI活用で開発完了数1.8倍 月200ドル上限でツールを自由選択というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "aneuwlo",
+      "title": "浦安市が「さくらのクラウド」採用 ガバメントクラウド移行で自治体初",
+      "originalTitle": "浦安市が「さくらのクラウド」採用 ガバメントクラウド移行で自治体初",
+      "category": "infra",
+      "publishedAt": "2026-12-09T22:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020800017/113001536/",
+      "summary": [
+        "千葉県浦安市はガバメントクラウドに移行する業務システムで、さくらインターネットの「さくらのクラウド」を採用する。",
+        "導入に向けた準備を進めており、全国初の自治体となる。",
+        ""
+      ],
+      "salesAngle": "「クラウド」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「浦安市が「さくらのクラウド」採用 ガバメントクラウド移行で自治体初というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1knxixn",
+      "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用",
+      "originalTitle": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用",
+      "category": "security",
+      "publishedAt": "2026-12-09T21:50:24.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
+      "summary": [
+        "Microsoftは、「.NET Framework」の緊急の脆弱性（CVE-2026-142748）を修正するセキュリティ更新プログラムを公開した。",
+        "CVSS基本スコアは9.8で、未認証で任意のコードを実行される恐れがある。",
+        "発見から影響調査、暫定防御策の開発・検証まで米OpenAIのAIモデルやCodexが活用された。"
+      ],
+      "salesAngle": "「脆弱性」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「「.NET Framework」に“緊急”の脆弱性、Windowsの更新を Op…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a3t1xel",
+      "title": "AIエージェントで「無人運用」が当たり前に Gartnerが予測する2027年のインフラ・IT運用トレンド",
+      "originalTitle": "AIエージェントで「無人運用」が当たり前に Gartnerが予測する2027年のインフラ・IT運用トレンド",
+      "category": "ai",
+      "publishedAt": "2026-12-09T08:30:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news083.html",
+      "summary": [
+        "Gartnerは、インフラストラクチャとIT運用の分野における2027年のAIトレンドの上位5つを発表した。",
+        "2030年には組織の50％が、人の関与を最小限に抑えたAIエージェントをIT運用に使うようになると予測している。",
+        ""
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「AIエージェントで「無人運用」が当たり前に Gartnerが予測する2027年の…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
     {
       "id": "a1pwrvbx",
       "title": "長期間有効なAPIキーが攻撃者のアクセスを長期化--Datadog、クラウドセキュリティ調査",
@@ -117,24 +279,6 @@
       ],
       "salesAngle": "「人材」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
       "talkLine": "「生成AI普及で「ITフリーランス案件」の倍率が低下 なのに“むしろ需要が高まって…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "ajx8nep",
-      "title": "NRI、生成AIでレガシーシステムをピュアJavaへ刷新する「アーキテクチャ刷新型リライト」",
-      "originalTitle": "NRI、生成AIでレガシーシステムをピュアJavaへ刷新する「アーキテクチャ刷新型リライト」",
-      "category": "app",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2162888.html",
-      "summary": [
-        "株式会社野村総合研究所（以下、NRI）は8日、生成AIを活用し、レガシーシステムを保守性・可読性・拡張性の高いJavaシステム（ピュアJava）へ刷新するソリューション「アーキテク…",
-        "",
-        ""
-      ],
-      "salesAngle": "「レガシー」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「NRI、生成AIでレガシーシステムをピュアJavaへ刷新する「アーキテクチャ刷新…というニュース、ご覧になりましたか」",
       "importance": 5,
       "summarizedBy": "extract"
     },
@@ -229,78 +373,6 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a1pim1p0",
-      "title": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように",
-      "originalTitle": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように",
-      "category": "ai",
-      "publishedAt": "2026-12-08T00:30:40.000Z",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
-      "summary": [
-        "OpenAI、Microsoft、NVIDIA、Notion Labsの4社は、AIエージェント間の相互運用性を高めるイニシアチブ「Interoperable Context」を立…",
-        "MCPやAGENTS.mdなどの標準への対応を広げ、複数のAIツール間でナレッジベースやスキル、指示などを共有できる環境を目指す。",
-        ""
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "axk3aik",
-      "title": "AIコストを「推論費用」だけで見積もると最大6割ずれる IDCが挙げる6つの見落とし",
-      "originalTitle": "AIコストを「推論費用」だけで見積もると最大6割ずれる IDCが挙げる6つの見落とし",
-      "category": "ai",
-      "publishedAt": "2026-12-08T00:10:00.000Z",
-      "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/08/news014.html",
-      "summary": [
-        "IDCの調査によると、AIエージェントの支出で72％の組織が予算を10％以上超過している。",
-        "推論費用のみの試算では総所有コストを30～60％過小評価するという。",
-        "見落とされがちな6つの確認項目を紹介する。"
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「AIコストを「推論費用」だけで見積もると最大6割ずれる IDCが挙げる6つの見落…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a11p2z",
-      "title": "MUFGは「全従業員がAIを使いこなす企業」へどう変わる？ 裏側で進むIT基盤刷新",
-      "originalTitle": "MUFGは「全従業員がAIを使いこなす企業」へどう変わる？ 裏側で進むIT基盤刷新",
-      "category": "ai",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news030.html",
-      "summary": [
-        "AWSは、MUFGが「AIネイティブ企業」への変革に向けて同社との連携を強化したと発表した。",
-        "Amazon Bedrockを用いたAIエージェントによる業務の90％削減や、世界約2300拠点を横断するクラウド基盤のガバナンス強化などを進める。",
-        ""
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「MUFGは「全従業員がAIを使いこなす企業」へどう変わる？ 裏側で進むIT基盤刷…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1pwdsay",
-      "title": "Linux FoundationとIPA、「Open Data Spaces」推進組織設立に向けて提携",
-      "originalTitle": "Linux FoundationとIPA、「Open Data Spaces」推進組織設立に向けて提携",
-      "category": "ai",
-      "publishedAt": "2026-12-07T22:33:00.000Z",
-      "source": "ZDNET Japan",
-      "url": "https://japan.zdnet.com/article/35255958/",
-      "summary": [
-        "Linux Foundationと情報処理推進機構（IPA）は、「Open Data Spaces Foundation」設立に向けた覚書を締結した。",
-        "AIエージェントが適切に機能するデータ基盤を実現していく。",
-        ""
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「Linux FoundationとIPA、「Open Data Spaces」推…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
       "id": "a17q383y",
       "title": "脆弱性が見つかった「冷凍設備の事例」が示す、セキュアな開発とセキュアな実装は別問題【海の向こうの“セキュリティ”】",
       "originalTitle": "脆弱性が見つかった「冷凍設備の事例」が示す、セキュアな開発とセキュアな実装は別問題【海の向こうの“セキュリティ”】",
@@ -373,75 +445,21 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a1h65707",
-      "title": "NTTデータ、京都銀行に提供する個人ローン申込サイトで不正アクセス、利用者の個人情報漏えい",
-      "originalTitle": "NTTデータ、京都銀行に提供する個人ローン申込サイトで不正アクセス、利用者の個人情報漏えい",
-      "category": "security",
-      "publishedAt": "2026-12-07T04:57:08.000Z",
-      "source": "INTERNET Watch",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2162426.html",
+      "id": "ad0nfl",
+      "title": "AI導入、35％が「パイロット止まり」 Gartnerが指摘する“見落とされた原因”",
+      "originalTitle": "AI導入、35％が「パイロット止まり」 Gartnerが指摘する“見落とされた原因”",
+      "category": "industry",
+      "publishedAt": "2026-12-09T22:00:00.000Z",
+      "source": "ITmedia エンタープライズ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/10/news029.html",
       "summary": [
-        "株式会社NTTデータは12月2日、株式会社京都銀行に提供する「ローンデジタルプラットフォーム」の個人ローン申込受付サイトが第三者による不正アクセスを受け、顧客の個人情報が外部に漏え…",
-        "",
-        ""
+        "Gartnerの調査によると、企業の35％がAIの利用を特定領域に限定している。",
+        "同社はこれを、パイロット段階にとどまっている状態だとみている。",
+        "AIの全社展開を阻む要因と、インフラストラクチャとオペレーション（I＆O）のリーダーが取るべき「3つのアクション」を紹介する。"
       ],
-      "salesAngle": "「不正アクセス」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「NTTデータ、京都銀行に提供する個人ローン申込サイトで不正アクセス、利用者の個人…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1w22p4k",
-      "title": "クラウドの深刻な脆弱性が「9カ月で4倍」に AWSやAzureを襲う3つのリスク",
-      "originalTitle": "クラウドの深刻な脆弱性が「9カ月で4倍」に AWSやAzureを襲う3つのリスク",
-      "category": "infra",
-      "publishedAt": "2026-12-07T02:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news027.html",
-      "summary": [
-        "Datadogの年次調査「2026 State of Cloud Security」によると、クラウド環境における重大な脆弱性の数は9カ月で4倍に増加した。",
-        "同社はAI推論サービスにおける長期間有効な認証情報への依存や、サプライチェーン攻撃のリスクなど、クラウドセキュリティを巡る3つの課題と対策を紹介した。",
-        ""
-      ],
-      "salesAngle": "「AWS」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「クラウドの深刻な脆弱性が「9カ月で4倍」に AWSやAzureを襲う3つのリスクというニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1uda675",
-      "title": "家事代行のベアーズ、基幹システムに不正アクセス 18万人超の個人情報漏えい 口座や鍵管理情報も",
-      "originalTitle": "家事代行のベアーズ、基幹システムに不正アクセス 18万人超の個人情報漏えい 口座や鍵管理情報も",
-      "category": "security",
-      "publishedAt": "2026-12-07T01:26:54.000Z",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003761/",
-      "summary": [
-        "漏えいした情報は氏名、住所、電話番号、メールアドレス、生年月日、口座情報、鍵管理情報、同社スタッフ用ログイン情報。",
-        "",
-        ""
-      ],
-      "salesAngle": "「不正アクセス」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「家事代行のベアーズ、基幹システムに不正アクセス 18万人超の個人情報漏えい 口座…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1lx0zpy",
-      "title": "「Azure API Management」「PingIDM」の脆弱性悪用に注意 - 米当局",
-      "originalTitle": "「Azure API Management」「PingIDM」の脆弱性悪用に注意 - 米当局",
-      "category": "security",
-      "publishedAt": "2026-12-07T00:08:00.000Z",
-      "source": "Security NEXT",
-      "url": "https://www.security-next.com/193818",
-      "summary": [
-        "米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は、マイクロソフトのAPI管理サービスやPing IdentityのID管理製品に関する脆弱性3件について、悪用…",
-        "侵害状況も確認するよう求めている。",
-        ""
-      ],
-      "salesAngle": "「脆弱性」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「「Azure API Management」「PingIDM」の脆弱性悪用に注意…というニュース、ご覧になりましたか」",
-      "importance": 5,
+      "salesAngle": "「Gartner」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
+      "talkLine": "「AI導入、35％が「パイロット止まり」 Gartnerが指摘する“見落とされた原…というニュース、ご覧になりましたか」",
+      "importance": 4,
       "summarizedBy": "extract"
     },
     {
@@ -459,24 +477,6 @@
       ],
       "salesAngle": "「CTC」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
       "talkLine": "「CTCの金融機関向けクラウド「C-NOAH」、専門用語を学習した社内向け問い合わ…というニュース、ご覧になりましたか」",
-      "importance": 4,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a19z67ch",
-      "title": "ドライバーの隣にIT人材 現場と会話しサービス開発",
-      "originalTitle": "ドライバーの隣にIT人材 現場と会話しサービス開発",
-      "category": "industry",
-      "publishedAt": "2026-12-07T22:00:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020600003/113000113/",
-      "summary": [
-        "宅急便50周年の節目である2026年にCIO（最高情報責任者）に就任した。",
-        "配達現場などでの経験をサービスやシステムの開発へ生かす。",
-        "デジタル部門の部員も現場に赴き、企画から導入までのスピードを上げる。"
-      ],
-      "salesAngle": "「人材」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
-      "talkLine": "「ドライバーの隣にIT人材 現場と会話しサービス開発というニュース、ご覧になりましたか」",
       "importance": 4,
       "summarizedBy": "extract"
     }
