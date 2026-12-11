@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-10",
-  "generatedAt": "2026-12-10T10:13:22.814Z",
+  "editionDate": "2026-12-11",
+  "generatedAt": "2026-12-11T11:26:56.457Z",
   "sources": [
     {
       "name": "ITmedia NEWS",
@@ -48,6 +48,168 @@
     }
   ],
   "articles": [
+    {
+      "id": "agpvfsq",
+      "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
+      "originalTitle": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
+      "category": "ai",
+      "publishedAt": "2026-12-11T09:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+      "summary": [
+        "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。",
+        "「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。",
+        ""
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "aepnoqb",
+      "title": "日立がSakana AIと戦略提携、サイバー防衛とソブリンAI強化",
+      "originalTitle": "日立がSakana AIと戦略提携、サイバー防衛とソブリンAI強化",
+      "category": "industry",
+      "publishedAt": "2026-12-11T06:30:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03505/",
+      "summary": [
+        "日立製作所は2026年12月11日、日本発のAI（人工知能）スタートアップSakana AI（サカナAI）と、サイバーセキュリティーおよびソブリンAIの戦略的アライアンスを発表した。",
+        "サイバー防衛基盤とソブリンAI基盤の強化、研究・開発に取り組む。",
+        ""
+      ],
+      "salesAngle": "「日立」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
+      "talkLine": "「日立がSakana AIと戦略提携、サイバー防衛とソブリンAI強化というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1pwsjuk",
+      "title": "IFS、日本仕様のクラウド基盤「IFS Cloud Kaname」--新AIで潜在能力40％を解放",
+      "originalTitle": "IFS、日本仕様のクラウド基盤「IFS Cloud Kaname」--新AIで潜在能力40％を解放",
+      "category": "infra",
+      "publishedAt": "2026-12-11T01:36:00.000Z",
+      "source": "ZDNET Japan",
+      "url": "https://japan.zdnet.com/article/35256193/",
+      "summary": [
+        "IFSジャパンは、「IFS Secure Cloud & AI Forum 2026」を開催した。",
+        "国内完結のクラウド基盤「IFS Cloud Kaname」と新AI「IFS Intelligence」を披露し、NECや日本マイクロソフトとの3社共創で基幹産業の潜在能力40％を解…",
+        ""
+      ],
+      "salesAngle": "「クラウド」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「IFS、日本仕様のクラウド基盤「IFS Cloud Kaname」--新AIで潜…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "ag9oqxv",
+      "title": "日立、NVIDIAの最新世代ラックに対応する「モジュール型AIデータセンター」の標準モデルを策定",
+      "originalTitle": "日立、NVIDIAの最新世代ラックに対応する「モジュール型AIデータセンター」の標準モデルを策定",
+      "category": "infra",
+      "publishedAt": "2026-12-11T01:00:00.000Z",
+      "source": "クラウドWatch",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2163568.html",
+      "summary": [
+        "株式会社日立製作所（以下、日立）は10日、AIの急速な普及によるデータセンター需要の拡大や、AI向け計算基盤の進化に伴う、ラックあたりの電力密度・発熱量の増大などの課題に対応するた…",
+        "",
+        ""
+      ],
+      "salesAngle": "「データセンター」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「日立、NVIDIAの最新世代ラックに対応する「モジュール型AIデータセンター」の…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "ag3bbvx",
+      "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に",
+      "originalTitle": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に",
+      "category": "ai",
+      "publishedAt": "2026-12-10T23:27:01.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
+      "summary": [
+        "Anthropicは、常時稼働型AIエージェント「Claude Duet」の研究プレビューを終了し、待機リストを撤廃したと発表した。",
+        "日本を含む150以上の国と地域でProやMax、Ultraなどの有料プラン向けに提供し、Teamプランでも12月17日に有効化する。",
+        "承認頻度を約3分の1減らし、機能連携も強化した。"
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレ…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1ccqjnj",
+      "title": "Googleの企業向けAIエージェント「Gemini agent」全世界で提供 AIに専用アカウントを与える新機能とは",
+      "originalTitle": "Googleの企業向けAIエージェント「Gemini agent」全世界で提供 AIに専用アカウントを与える新機能とは",
+      "category": "ai",
+      "publishedAt": "2026-12-10T22:00:00.000Z",
+      "source": "ITmedia エンタープライズ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news019.html",
+      "summary": [
+        "Googleは企業向けAIエージェントの提供対象を全世界に広げ、新機能を追加した。",
+        "その一つは、AIエージェントに専用のアカウントを与えてチームの一員として働かせるものだ。",
+        "では、権限や統制はどう設計されているのか。"
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「Googleの企業向けAIエージェント「Gemini agent」全世界で提供 …というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a10afygm",
+      "title": "Rapid7、2027年のサイバーセキュリティ予測を発表。AIエージェントの統制など3つの課題を提示 12月16日にウェビナー開催",
+      "originalTitle": "Rapid7、2027年のサイバーセキュリティ予測を発表。AIエージェントの統制など3つの課題を提示 12月16日にウェビナー開催",
+      "category": "ai",
+      "publishedAt": "2026-12-10T21:45:00.000Z",
+      "source": "INTERNET Watch",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2163802.html",
+      "summary": [
+        "Rapid7は12月10日、英語圏向けのウェビナー「Top Cybersecurity Predictions for 2027」を実施し、2027年のサイバーセキュリティに関する…",
+        "",
+        ""
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「Rapid7、2027年のサイバーセキュリティ予測を発表。AIエージェントの統制…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "ao1oisw",
+      "title": "AWS、Claudeを顧客データセンターで利用可能に AI基盤を構築・運用",
+      "originalTitle": "AWS、Claudeを顧客データセンターで利用可能に AI基盤を構築・運用",
+      "category": "ai",
+      "publishedAt": "2026-12-10T20:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/121000006/",
+      "summary": [
+        "米Amazon Web Services（アマゾン・ウェブ・サービス）は、顧客のデータセンターにAWSがAIインフラストラクチャーを構築・運用するサービス「AWS AI Facto…",
+        "",
+        ""
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「AWS、Claudeを顧客データセンターで利用可能に AI基盤を構築・運用というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "at0uc9",
+      "title": "細かい指示を生成AIへのプロンプト上で明確化、マークダウン記法の活用を",
+      "originalTitle": "細かい指示を生成AIへのプロンプト上で明確化、マークダウン記法の活用を",
+      "category": "ai",
+      "publishedAt": "2026-12-10T20:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02737/120500072/",
+      "summary": [
+        "「ChatGPT」や「Gemini」、「Copilot」、「Claude」といった生成AI（人工知能）では、マークダウン（Markdown）記法で記述した文章も、プロンプトとして受…",
+        "マークダウン記法でプロンプトを記述すると、細かい指示や条件、参考資料などを、プロンプトの段階で明確に区別できる。",
+        "特に、長いプロンプトや複数の条件を含むプロンプトを記述する際に役立つ。"
+      ],
+      "salesAngle": "「生成AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「細かい指示を生成AIへのプロンプト上で明確化、マークダウン記法の活用をというニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
     {
       "id": "a1pwsg9e",
       "title": "NRI、レガシーをピュアJavaに刷新するソリューションを提供--システム構成自体を刷新",
@@ -103,24 +265,6 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a1fbq78c",
-      "title": "AnthropicやOpenAIらが共同策定 エージェント認可の新標準「WAG」が解決する3つの課題",
-      "originalTitle": "AnthropicやOpenAIらが共同策定 エージェント認可の新標準「WAG」が解決する3つの課題",
-      "category": "ai",
-      "publishedAt": "2026-12-09T23:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html",
-      "summary": [
-        "Anthropicは、AIエージェントをアクセス制御するOAuthベースのオープン標準「WAG」のサポートを発表した。",
-        "共有APIキーを不要にし、エージェント単位の追跡や権限管理を可能にする。",
-        ""
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「AnthropicやOpenAIらが共同策定 エージェント認可の新標準「WAG」…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
       "id": "a12c4qdb",
       "title": "日立「JP1/ITDM2」にCVSS 10.0の脆弱性 認証なしで遠隔から攻撃可能に",
       "originalTitle": "日立「JP1/ITDM2」にCVSS 10.0の脆弱性 認証なしで遠隔から攻撃可能に",
@@ -135,24 +279,6 @@
       ],
       "salesAngle": "「脆弱性」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
       "talkLine": "「日立「JP1/ITDM2」にCVSS 10.0の脆弱性 認証なしで遠隔から攻撃可…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "aneux82",
-      "title": "ZOZO、AI活用で開発完了数1.8倍 月200ドル上限でツールを自由選択",
-      "originalTitle": "ZOZO、AI活用で開発完了数1.8倍 月200ドル上限でツールを自由選択",
-      "category": "ai",
-      "publishedAt": "2026-12-09T22:02:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020800017/113001541/",
-      "summary": [
-        "衣料品通販サイト「ZOZOTOWN」を手掛けるZOZOが、システム開発への生成AI（人工知能）活用を進めている。",
-        "米アンソロピックの「Claude Code」をはじめとする開発向けAIエージェントを、ZOZO及びグループ内の対象企業に所属するエンジニア全員が使用できる体制を整備した。",
-        ""
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「ZOZO、AI活用で開発完了数1.8倍 月200ドル上限でツールを自由選択というニュース、ご覧になりましたか」",
       "importance": 5,
       "summarizedBy": "extract"
     },
@@ -193,24 +319,6 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a3t1xel",
-      "title": "AIエージェントで「無人運用」が当たり前に Gartnerが予測する2027年のインフラ・IT運用トレンド",
-      "originalTitle": "AIエージェントで「無人運用」が当たり前に Gartnerが予測する2027年のインフラ・IT運用トレンド",
-      "category": "ai",
-      "publishedAt": "2026-12-09T08:30:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news083.html",
-      "summary": [
-        "Gartnerは、インフラストラクチャとIT運用の分野における2027年のAIトレンドの上位5つを発表した。",
-        "2030年には組織の50％が、人の関与を最小限に抑えたAIエージェントをIT運用に使うようになると予測している。",
-        ""
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「AIエージェントで「無人運用」が当たり前に Gartnerが予測する2027年の…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
       "id": "a1pwrvbx",
       "title": "長期間有効なAPIキーが攻撃者のアクセスを長期化--Datadog、クラウドセキュリティ調査",
       "originalTitle": "長期間有効なAPIキーが攻撃者のアクセスを長期化--Datadog、クラウドセキュリティ調査",
@@ -247,24 +355,6 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a3d0mfu",
-      "title": "デロイト トーマツ、リスクマネジメントやコンプライアンス対応など経営管理におけるAIエージェントサービス群を拡充",
-      "originalTitle": "デロイト トーマツ、リスクマネジメントやコンプライアンス対応など経営管理におけるAIエージェントサービス群を拡充",
-      "category": "ai",
-      "publishedAt": "2026-12-09T03:17:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2162829.html",
-      "summary": [
-        "合同会社デロイト トーマツは8日、リスクマネジメントやコンプライアンス対応など経営管理におけるAIエージェントサービス群を拡充すると発表した。",
-        "サードパーティリスク管理（TPRM：Third-Party Risk Management）や貿易・自動車型式認証に関するコンプライアンス対応など、企業のリスク・規制対応領域を支援…",
-        ""
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「デロイト トーマツ、リスクマネジメントやコンプライアンス対応など経営管理における…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
       "id": "a1edzp9w",
       "title": "生成AI普及で「ITフリーランス案件」の倍率が低下 なのに“むしろ需要が高まっているIT人材”とは？",
       "originalTitle": "生成AI普及で「ITフリーランス案件」の倍率が低下 なのに“むしろ需要が高まっているIT人材”とは？",
@@ -279,24 +369,6 @@
       ],
       "salesAngle": "「人材」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
       "talkLine": "「生成AI普及で「ITフリーランス案件」の倍率が低下 なのに“むしろ需要が高まって…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1egs2k7",
-      "title": "悪用されるAIはARTEXだけではない、Cairnは11分でゼロデイを発見し悪用",
-      "originalTitle": "悪用されるAIはARTEXだけではない、Cairnは11分でゼロデイを発見し悪用",
-      "category": "ai",
-      "publishedAt": "2026-12-08T20:00:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00676/120300241/",
-      "summary": [
-        "AIエージェントを使ったとみられるサイバー攻撃が相次いでいる。",
-        "未知の脆弱性（ゼロデイ脆弱性）を突いた事例も確認された。",
-        "米AWSによると、攻撃対象としたアプリケーションの調査開始からゼロデイ脆弱性の発見および悪用までわずか11分だったという。"
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「悪用されるAIはARTEXだけではない、Cairnは11分でゼロデイを発見し悪用というニュース、ご覧になりましたか」",
       "importance": 5,
       "summarizedBy": "extract"
     },
@@ -337,24 +409,6 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a1lswc0n",
-      "title": "人やLLMが選びがちな“DB再起動”はもう罰則行為 Google Cloud「自己進化型AIエージェント」の全貌",
-      "originalTitle": "人やLLMが選びがちな“DB再起動”はもう罰則行為 Google Cloud「自己進化型AIエージェント」の全貌",
-      "category": "ai",
-      "publishedAt": "2026-12-08T03:45:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news023.html",
-      "summary": [
-        "Google Cloudは公式ブログで、安全な「自己進化型AIシステム」に関する記事を公開した。",
-        "厳格なガバナンス下で自己進化型AIエージェントを構築する研究用レファレンスアーキテクチャの特徴、狙い、仕組みを概説している。",
-        ""
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「人やLLMが選びがちな“DB再起動”はもう罰則行為 Google Cloud「自…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
       "id": "ate70cz",
       "title": "PR： AIで加速する攻撃に「侵入前提」で備える 認証基盤×おとりの防御策とは",
       "originalTitle": "PR： AIで加速する攻撃に「侵入前提」で備える 認証基盤×おとりの防御策とは",
@@ -373,110 +427,56 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a17q383y",
-      "title": "脆弱性が見つかった「冷凍設備の事例」が示す、セキュアな開発とセキュアな実装は別問題【海の向こうの“セキュリティ”】",
-      "originalTitle": "脆弱性が見つかった「冷凍設備の事例」が示す、セキュアな開発とセキュアな実装は別問題【海の向こうの“セキュリティ”】",
-      "category": "security",
-      "publishedAt": "2026-12-07T21:00:00.000Z",
-      "source": "INTERNET Watch",
-      "url": "https://internet.watch.impress.co.jp/docs/column/security/2160979.html",
-      "summary": [
-        "10月11日と11月2日を中心に、欧州でスーパーマーケットなどの冷凍・冷蔵設備を狙ったサイバー攻撃が相次ぎました。",
-        "攻撃者がインターネット経由で設備の管理インターフェースにアクセスし、冷却設備の設定を変更したり、意図しない除霜運転を実行させたりした結果、保管されていた食品を廃棄せざるを得なくなる…",
-        ""
-      ],
-      "salesAngle": "「セキュリティ」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「脆弱性が見つかった「冷凍設備の事例」が示す、セキュアな開発とセキュアな実装は別問…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "aepnom0",
-      "title": "NECが技術開発の注力5領域を発表、AI・宇宙・セキュリティーなど",
-      "originalTitle": "NECが技術開発の注力5領域を発表、AI・宇宙・セキュリティーなど",
+      "id": "ag3bd85",
+      "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
+      "originalTitle": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
       "category": "app",
-      "publishedAt": "2026-12-07T09:50:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03500/",
+      "publishedAt": "2026-12-11T03:32:56.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
       "summary": [
-        "NECは2026年12月7日、研究開発の成果や新規事業の戦略などを紹介する年次イベント「NEC Innovation Day 2026」を開催し、技術開発で注力する5領域を明らかに…",
-        "AI基盤、ソフトウエア開発、自律制御、セキュリティー、宇宙だ。",
-        "2030年度までの中期経営計画に掲げる「AIの社会実装」と「新たな安全保障の技術実装」の実現を目指す。"
+        "Googleは、文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表した。",
+        "精度向上とAPI料金の引き下げを実現し、開発者や企業向けに提供する。",
+        "一般向けには同日からGeminiアプリとYouTubeの自動字幕に導入し、Chromeなどにも展開する。"
       ],
-      "salesAngle": "「開発」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「NECが技術開発の注力5領域を発表、AI・宇宙・セキュリティーなどというニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1wj4bir",
-      "title": "サーバ価格が2024年の「3倍」に？ AIの普及で変わる2027年のIT投資",
-      "originalTitle": "サーバ価格が2024年の「3倍」に？ AIの普及で変わる2027年のIT投資",
-      "category": "infra",
-      "publishedAt": "2026-12-07T08:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news028.html",
-      "summary": [
-        "Gartnerは2027年の欧州IT支出が前年比9.9％増の1兆5700億ドルに達するとの予測を発表した。",
-        "サーバ価格が2024年比3倍に達するデータセンター部門や、AIモデルなどソフトウェア支出の構造変化を分析している。",
-        ""
-      ],
-      "salesAngle": "「サーバ」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「サーバ価格が2024年の「3倍」に？ AIの普及で変わる2027年のIT投資というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a17bvaec",
-      "title": "AIエージェントの「マルチベンダー連携」、何が足りない？ ERP最大手SAPの答えは",
-      "originalTitle": "AIエージェントの「マルチベンダー連携」、何が足りない？ ERP最大手SAPの答えは",
-      "category": "app",
-      "publishedAt": "2026-12-07T06:30:00.000Z",
-      "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news062.html",
-      "summary": [
-        "マルチベンダーの業務ソフトウェアを利用する企業にとっては、AIエージェントもマルチベンダーに対応していないと全社の業務に適用できない。",
-        "その障壁は何か。",
-        "業務ソフトウェア市場で影響力の大きいSAPに聞いた。"
-      ],
-      "salesAngle": "「ERP」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「AIエージェントの「マルチベンダー連携」、何が足りない？ ERP最大手SAPの答…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "ad0nfl",
-      "title": "AI導入、35％が「パイロット止まり」 Gartnerが指摘する“見落とされた原因”",
-      "originalTitle": "AI導入、35％が「パイロット止まり」 Gartnerが指摘する“見落とされた原因”",
-      "category": "industry",
-      "publishedAt": "2026-12-09T22:00:00.000Z",
-      "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/10/news029.html",
-      "summary": [
-        "Gartnerの調査によると、企業の35％がAIの利用を特定領域に限定している。",
-        "同社はこれを、パイロット段階にとどまっている状態だとみている。",
-        "AIの全社展開を阻む要因と、インフラストラクチャとオペレーション（I＆O）のリーダーが取るべき「3つのアクション」を紹介する。"
-      ],
-      "salesAngle": "「Gartner」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
-      "talkLine": "「AI導入、35％が「パイロット止まり」 Gartnerが指摘する“見落とされた原…というニュース、ご覧になりましたか」",
+      "salesAngle": "「アプリ」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「Google、音声文字起こし特化の「Gemini Transcribe 1」発表…というニュース、ご覧になりましたか」",
       "importance": 4,
       "summarizedBy": "extract"
     },
     {
-      "id": "a1ll066m",
-      "title": "CTCの金融機関向けクラウド「C-NOAH」、専門用語を学習した社内向け問い合わせ対応機能を追加",
-      "originalTitle": "CTCの金融機関向けクラウド「C-NOAH」、専門用語を学習した社内向け問い合わせ対応機能を追加",
-      "category": "industry",
-      "publishedAt": "2026-12-08T07:28:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2162490.html",
+      "id": "aok5u9f",
+      "title": "国産でもフロンティアAIに追い付ける、ただし海外並みの開発規制が必要だ",
+      "originalTitle": "国産でもフロンティアAIに追い付ける、ただし海外並みの開発規制が必要だ",
+      "category": "app",
+      "publishedAt": "2026-12-10T20:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03079/121000049/",
       "summary": [
-        "伊藤忠テクノソリューションズ株式会社（以下、CTC）は7日、金融機関向けクラウドサービス「C-NOAH」に、対話型AIによる社内問い合わせ対応機能を追加したと発表した。",
-        "従業員の自己解決を促し、問い合わせ対応を効率化するとともに、社内ナレッジの共有・継承を図るという。",
-        ""
+        "国産のフロンティア（最先端）モデルの実現を目指している日本にとって朗報がある。",
+        "フロンティアモデルの開発に必要な計算量が、従来の想定よりも少ないことが明らかになったのだ。",
+        "ただし国産フロンティアモデルを本当に開発するのであれば、海外並みのAI（人工知能）開発規制を設ける必要もある。"
+      ],
+      "salesAngle": "「開発」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「国産でもフロンティアAIに追い付ける、ただし海外並みの開発規制が必要だというニュース、ご覧になりましたか」",
+      "importance": 4,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a16anrx6",
+      "title": "約3万2000台の端末に「3週間でパッチを当てろ」 CTCが情シスのお願い運用を捨てたワケ",
+      "originalTitle": "約3万2000台の端末に「3週間でパッチを当てろ」 CTCが情シスのお願い運用を捨てたワケ",
+      "category": "industry",
+      "publishedAt": "2026-12-10T20:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news006.html",
+      "summary": [
+        "社内に何台の端末があるのかさえ正確に把握できない。",
+        "そんな状態から脱却し、約3万2000台の端末に対してパッチの強制適用に踏み切ったのが伊藤忠テクノソリューションズ（CTC）だ。",
+        "現場の自由なIT利用と全社統制をどう両立させたのか。"
       ],
       "salesAngle": "「CTC」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
-      "talkLine": "「CTCの金融機関向けクラウド「C-NOAH」、専門用語を学習した社内向け問い合わ…というニュース、ご覧になりましたか」",
+      "talkLine": "「約3万2000台の端末に「3週間でパッチを当てろ」 CTCが情シスのお願い運用を…というニュース、ご覧になりましたか」",
       "importance": 4,
       "summarizedBy": "extract"
     }
