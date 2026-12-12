@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-11",
-  "generatedAt": "2026-12-11T11:26:56.457Z",
+  "editionDate": "2026-12-12",
+  "generatedAt": "2026-12-12T11:44:18.483Z",
   "sources": [
     {
       "name": "ITmedia NEWS",
@@ -373,57 +373,39 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a1lx10gf",
-      "title": "NVIDIAのLinux向けGPUドライバに脆弱性 - 修正版を公開",
-      "originalTitle": "NVIDIAのLinux向けGPUドライバに脆弱性 - 修正版を公開",
-      "category": "infra",
-      "publishedAt": "2026-12-08T11:16:18.000Z",
-      "source": "Security NEXT",
-      "url": "https://www.security-next.com/193910",
-      "summary": [
-        "NVIDIAのLinux向けGPUドライバに脆弱性が明らかとなった。",
-        "修正版を提供している。",
-        ""
-      ],
-      "salesAngle": "「GPU」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「NVIDIAのLinux向けGPUドライバに脆弱性 - 修正版を公開というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1x86nr",
-      "title": "AzureでもGoogle Cloudでもない、「AWS」のシェアを奪った“意外な要因”",
-      "originalTitle": "AzureでもGoogle Cloudでもない、「AWS」のシェアを奪った“意外な要因”",
-      "category": "infra",
-      "publishedAt": "2026-12-08T08:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news034.html",
-      "summary": [
-        "JetBrainsは5年間の調査を基に、開発者のクラウド利用動向を公開した。",
-        "2026年はAWSの利用率が50％へ低下した一方、AzureやGoogle Cloudに明確な伸びは見られない。",
-        "その要因とは。"
-      ],
-      "salesAngle": "「AWS」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「AzureでもGoogle Cloudでもない、「AWS」のシェアを奪った“意外…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "ate70cz",
-      "title": "PR： AIで加速する攻撃に「侵入前提」で備える 認証基盤×おとりの防御策とは",
-      "originalTitle": "PR： AIで加速する攻撃に「侵入前提」で備える 認証基盤×おとりの防御策とは",
+      "id": "a1lx1gxs",
+      "title": "F5のAIセキュリティ製品に脆弱性 - 悪用を確認",
+      "originalTitle": "F5のAIセキュリティ製品に脆弱性 - 悪用を確認",
       "category": "security",
-      "publishedAt": "2026-12-08T01:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news005.html",
+      "publishedAt": "2026-12-11T09:08:54.000Z",
+      "source": "Security NEXT",
+      "url": "https://www.security-next.com/194082",
       "summary": [
-        "AIの悪用でサイバー攻撃は高速化・巧妙化し、認証情報を悪用したなりすましも横行している。",
-        "入り口対策だけで脅威を食い止めにくくなる中、エイチ・シー・ネットワークスの認証基盤「Account@Adapter+」とフォーティネットの「FortiDeceptor」を連携させ、…",
+        "F5は、同社のAIセキュリティ製品「F5 AI Guardrails」「F5 AI Red Team」の脆弱性に対処した。",
+        "すでに悪用されていることが判明している。",
         ""
       ],
-      "salesAngle": "「攻撃」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「PR： AIで加速する攻撃に「侵入前提」で備える 認証基盤×おとりの防御策とはというニュース、ご覧になりましたか」",
-      "importance": 5,
+      "salesAngle": "「セキュリティ」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「F5のAIセキュリティ製品に脆弱性 - 悪用を確認というニュース、ご覧になりましたか」",
+      "importance": 4,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "ag3bd90",
+      "title": "「イラストAC」運営会社に不正アクセス、クリエイターの個人情報漏えい 休止1週間、再開めどたたず",
+      "originalTitle": "「イラストAC」運営会社に不正アクセス、クリエイターの個人情報漏えい 休止1週間、再開めどたたず",
+      "category": "security",
+      "publishedAt": "2026-12-11T04:06:11.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003954/",
+      "summary": [
+        "漏洩した可能性がある情報には、イラストレーター100人のメールアドレスや、「動画AC」クリエイターの本人確認書類画像3人分などが含まれているという。",
+        "",
+        ""
+      ],
+      "salesAngle": "「不正アクセス」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「「イラストAC」運営会社に不正アクセス、クリエイターの個人情報漏えい 休止1週間…というニュース、ご覧になりましたか」",
+      "importance": 4,
       "summarizedBy": "extract"
     },
     {
@@ -441,6 +423,24 @@
       ],
       "salesAngle": "「アプリ」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
       "talkLine": "「Google、音声文字起こし特化の「Gemini Transcribe 1」発表…というニュース、ご覧になりましたか」",
+      "importance": 4,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a13lunwm",
+      "title": "KDDI、ネットワークとセキュリティ運用の問い合わせ窓口を一元化する「KDDIマネージドセキュリティサービス powered by LAC」を提供",
+      "originalTitle": "KDDI、ネットワークとセキュリティ運用の問い合わせ窓口を一元化する「KDDIマネージドセキュリティサービス powered by LAC」を提供",
+      "category": "infra",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "source": "クラウドWatch",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2163323.html",
+      "summary": [
+        "KDDI株式会社は9日、AI時代の企業ネットワーク基盤となる「AccelWaves」構想の第3弾として、「KDDIマネージドセキュリティサービス powered by LAC」の提…",
+        "同サービスは、ネットワークとセキュリティの運用窓口を一元化することで、障害時の原因切り分けや問い合わせにかかる顧客の運用負荷を軽減する。",
+        ""
+      ],
+      "salesAngle": "「ネットワーク」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「KDDI、ネットワークとセキュリティ運用の問い合わせ窓口を一元化する「KDDIマ…というニュース、ご覧になりましたか」",
       "importance": 4,
       "summarizedBy": "extract"
     },
