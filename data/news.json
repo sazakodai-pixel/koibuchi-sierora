@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-12",
-  "generatedAt": "2026-12-12T11:44:18.483Z",
+  "editionDate": "2026-12-13",
+  "generatedAt": "2026-12-13T09:29:33.498Z",
   "sources": [
     {
       "name": "ITmedia NEWS",
@@ -48,6 +48,24 @@
     }
   ],
   "articles": [
+    {
+      "id": "aomks2i",
+      "title": "退会者情報も、テスト環境の顧客データも狙われる AI時代に開発者が捨てるべき「安全神話」",
+      "originalTitle": "退会者情報も、テスト環境の顧客データも狙われる AI時代に開発者が捨てるべき「安全神話」",
+      "category": "app",
+      "publishedAt": "2026-12-12T23:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/13/news004.html",
+      "summary": [
+        "退会した顧客の情報が残っている。",
+        "本番データをテスト環境にコピーしている。",
+        "開発現場では珍しくないこうした判断が、情報漏えいの被害を拡大させています。"
+      ],
+      "salesAngle": "「開発」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「退会者情報も、テスト環境の顧客データも狙われる AI時代に開発者が捨てるべき「安…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
     {
       "id": "agpvfsq",
       "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
@@ -319,60 +337,6 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a1pwrvbx",
-      "title": "長期間有効なAPIキーが攻撃者のアクセスを長期化--Datadog、クラウドセキュリティ調査",
-      "originalTitle": "長期間有効なAPIキーが攻撃者のアクセスを長期化--Datadog、クラウドセキュリティ調査",
-      "category": "security",
-      "publishedAt": "2026-12-09T04:12:00.000Z",
-      "source": "ZDNET Japan",
-      "url": "https://japan.zdnet.com/article/35256071/",
-      "summary": [
-        "Datadogは、企業のクラウドセキュリティの実態を調査・分析した「クラウドセキュリティの現状（State of Cloud Security）」レポートの2026年版を発表した。",
-        "",
-        ""
-      ],
-      "salesAngle": "「セキュリティ」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「長期間有効なAPIキーが攻撃者のアクセスを長期化--Datadog、クラウドセキ…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1pwrus4",
-      "title": "同志社大、ネットワーク環境を刷新--Wi-Fi 7採用、不正アクセスの侵害対策強化",
-      "originalTitle": "同志社大、ネットワーク環境を刷新--Wi-Fi 7採用、不正アクセスの侵害対策強化",
-      "category": "security",
-      "publishedAt": "2026-12-09T03:45:00.000Z",
-      "source": "ZDNET Japan",
-      "url": "https://japan.zdnet.com/article/35256069/",
-      "summary": [
-        "同志社大学は、全学生・全教職員約3万人が利用する全学ネットワークを刷新し、10月に本番稼働を開始した。",
-        "ネットワーク、セキュリティ、運用を高度化した。",
-        ""
-      ],
-      "salesAngle": "「不正アクセス」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「同志社大、ネットワーク環境を刷新--Wi-Fi 7採用、不正アクセスの侵害対策強…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1edzp9w",
-      "title": "生成AI普及で「ITフリーランス案件」の倍率が低下 なのに“むしろ需要が高まっているIT人材”とは？",
-      "originalTitle": "生成AI普及で「ITフリーランス案件」の倍率が低下 なのに“むしろ需要が高まっているIT人材”とは？",
-      "category": "industry",
-      "publishedAt": "2026-12-09T00:45:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news025.html",
-      "summary": [
-        "コーディングへの生成AI活用が広がる中、ITフリーランスを取り巻く状況は厳しくなっている。",
-        "一方で需要が高まっている仕事もあるという。",
-        "それは何なのか。"
-      ],
-      "salesAngle": "「人材」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
-      "talkLine": "「生成AI普及で「ITフリーランス案件」の倍率が低下 なのに“むしろ需要が高まって…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
       "id": "a1lx1gxs",
       "title": "F5のAIセキュリティ製品に脆弱性 - 悪用を確認",
       "originalTitle": "F5のAIセキュリティ製品に脆弱性 - 悪用を確認",
@@ -427,6 +391,24 @@
       "summarizedBy": "extract"
     },
     {
+      "id": "aepnopg",
+      "title": "サントリーHDのシステム障害、原因はサイバー攻撃 出荷再開は12日見込み",
+      "originalTitle": "サントリーHDのシステム障害、原因はサイバー攻撃 出荷再開は12日見込み",
+      "category": "security",
+      "publishedAt": "2026-12-11T02:50:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03504/",
+      "summary": [
+        "サントリーホールディングスは2026年12月11日、10日に発生した出荷関連システムの障害がサイバー攻撃によるものと明らかにした。",
+        "出荷再開は12日を見込む。",
+        "出荷再開に向けては「代替システムを構築した」とする。"
+      ],
+      "salesAngle": "「サイバー」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「サントリーHDのシステム障害、原因はサイバー攻撃 出荷再開は12日見込みというニュース、ご覧になりましたか」",
+      "importance": 4,
+      "summarizedBy": "extract"
+    },
+    {
       "id": "a13lunwm",
       "title": "KDDI、ネットワークとセキュリティ運用の問い合わせ窓口を一元化する「KDDIマネージドセキュリティサービス powered by LAC」を提供",
       "originalTitle": "KDDI、ネットワークとセキュリティ運用の問い合わせ窓口を一元化する「KDDIマネージドセキュリティサービス powered by LAC」を提供",
@@ -441,6 +423,24 @@
       ],
       "salesAngle": "「ネットワーク」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
       "talkLine": "「KDDI、ネットワークとセキュリティ運用の問い合わせ窓口を一元化する「KDDIマ…というニュース、ご覧になりましたか」",
+      "importance": 4,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a16anrx6",
+      "title": "約3万2000台の端末に「3週間でパッチを当てろ」 CTCが情シスのお願い運用を捨てたワケ",
+      "originalTitle": "約3万2000台の端末に「3週間でパッチを当てろ」 CTCが情シスのお願い運用を捨てたワケ",
+      "category": "industry",
+      "publishedAt": "2026-12-10T20:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news006.html",
+      "summary": [
+        "社内に何台の端末があるのかさえ正確に把握できない。",
+        "そんな状態から脱却し、約3万2000台の端末に対してパッチの強制適用に踏み切ったのが伊藤忠テクノソリューションズ（CTC）だ。",
+        "現場の自由なIT利用と全社統制をどう両立させたのか。"
+      ],
+      "salesAngle": "「CTC」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
+      "talkLine": "「約3万2000台の端末に「3週間でパッチを当てろ」 CTCが情シスのお願い運用を…というニュース、ご覧になりましたか」",
       "importance": 4,
       "summarizedBy": "extract"
     },
@@ -463,21 +463,21 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a16anrx6",
-      "title": "約3万2000台の端末に「3週間でパッチを当てろ」 CTCが情シスのお願い運用を捨てたワケ",
-      "originalTitle": "約3万2000台の端末に「3週間でパッチを当てろ」 CTCが情シスのお願い運用を捨てたワケ",
+      "id": "ag8ttej",
+      "title": "富士通でもNTTデータでもない “180ランクごぼう抜き”したインターンで人気のIT企業は？",
+      "originalTitle": "富士通でもNTTデータでもない “180ランクごぼう抜き”したインターンで人気のIT企業は？",
       "category": "industry",
-      "publishedAt": "2026-12-10T20:00:00.000Z",
+      "publishedAt": "2026-12-11T04:00:00.000Z",
       "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news006.html",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news038.html",
       "summary": [
-        "社内に何台の端末があるのかさえ正確に把握できない。",
-        "そんな状態から脱却し、約3万2000台の端末に対してパッチの強制適用に踏み切ったのが伊藤忠テクノソリューションズ（CTC）だ。",
-        "現場の自由なIT利用と全社統制をどう両立させたのか。"
+        "みん就が発表した2028年卒のインターンシップ人気企業ランキングでは、SIer各社の順位上昇が目立った。",
+        "中でも前年の197位から17位へと180ランク急上昇した企業があったという。",
+        "それはどこなのか。"
       ],
-      "salesAngle": "「CTC」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
-      "talkLine": "「約3万2000台の端末に「3週間でパッチを当てろ」 CTCが情シスのお願い運用を…というニュース、ご覧になりましたか」",
-      "importance": 4,
+      "salesAngle": "「NTTデータ」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
+      "talkLine": "「富士通でもNTTデータでもない “180ランクごぼう抜き”したインターンで人気の…というニュース、ご覧になりましたか」",
+      "importance": 3,
       "summarizedBy": "extract"
     }
   ]
