@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-13",
-  "generatedAt": "2026-12-13T09:29:33.498Z",
+  "editionDate": "2026-12-14",
+  "generatedAt": "2026-12-14T09:54:03.473Z",
   "sources": [
     {
       "name": "ITmedia NEWS",
@@ -48,6 +48,222 @@
     }
   ],
   "articles": [
+    {
+      "id": "a1xk56ln",
+      "title": "日立とSakana AI、フィジカルAIの社会実装に向けセキュリティ・ソブリンAI領域で提携",
+      "originalTitle": "日立とSakana AI、フィジカルAIの社会実装に向けセキュリティ・ソブリンAI領域で提携",
+      "category": "industry",
+      "publishedAt": "2026-12-14T06:51:00.000Z",
+      "source": "クラウドWatch",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2164077.html",
+      "summary": [
+        "株式会社日立製作所（以下、日立）とSakana AI株式会社は11日、フィジカルAIを社会インフラや産業領域へ安全かつ信頼性高く実装していくことを見据え、サイバーセキュリティおよび…",
+        "",
+        ""
+      ],
+      "salesAngle": "「日立」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
+      "talkLine": "「日立とSakana AI、フィジカルAIの社会実装に向けセキュリティ・ソブリンA…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1jndp5",
+      "title": "Microsoft Azureの大規模障害、約11時間で復旧 根本原因は引き続き調査中",
+      "originalTitle": "Microsoft Azureの大規模障害、約11時間で復旧 根本原因は引き続き調査中",
+      "category": "infra",
+      "publishedAt": "2026-12-14T06:16:05.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004007/",
+      "summary": [
+        "Microsoftは12月14日、同日午前2時20分ごろから発生していた「Microsoft Azure」の世界規模の障害が午後1時30分に復旧したと発表した。",
+        "Azure Storageの管理コンポーネント「Host Agent」のメモリ破損が原因の一端で、VMなど関連サービスにも影響した。",
+        "72時間以内に暫定の事後報告書を公開する予定だ。"
+      ],
+      "salesAngle": "「Azure」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「Microsoft Azureの大規模障害、約11時間で復旧 根本原因は引き続き…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "aah6dkx",
+      "title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱 どう統制する？",
+      "originalTitle": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱 どう統制する？",
+      "category": "ai",
+      "publishedAt": "2026-12-14T05:20:00.000Z",
+      "source": "ITmedia エンタープライズ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
+      "summary": [
+        "マルチベンダーのAIエージェント活用にはガバナンスが十分に効いていることが大前提だ。",
+        "権限逸脱や情報漏えい、予算超過などの「新たな経営リスク」を防ぐためにどうすればよいか。",
+        "アクセンチュアのAI事業責任者である保科学世氏に聞いてみた。"
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱 どう統制…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a19mdgzf",
+      "title": "テスト・CIで「問題なし」でもAI生成コードに潜む5つの脆弱性 全プルリク必須の8つのチェック手法とは",
+      "originalTitle": "テスト・CIで「問題なし」でもAI生成コードに潜む5つの脆弱性 全プルリク必須の8つのチェック手法とは",
+      "category": "ai",
+      "publishedAt": "2026-12-14T03:45:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news024.html",
+      "summary": [
+        "Aikido Securityは、AIエージェントが生成したコードに対するプルリクエストの自動チェック手法を公開した。",
+        "テスト・CIを通過する品質問題や脆弱性を防ぐ「8つの必須チェック」を解説している。",
+        ""
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「テスト・CIで「問題なし」でもAI生成コードに潜む5つの脆弱性 全プルリク必須の…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "ant509a",
+      "title": "たった1人の指示で世界290組織を攻撃か、AIエージェント「ARTEX」の脅威",
+      "originalTitle": "たった1人の指示で世界290組織を攻撃か、AIエージェント「ARTEX」の脅威",
+      "category": "ai",
+      "publishedAt": "2026-12-14T02:40:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12229/",
+      "summary": [
+        "侵入テスト用のAIエージェント「ARTEX」を悪用したサイバー攻撃が相次いでいる。",
+        "セキュリティー企業の米CrowdStrikeによると、約60の国・地域の約290組織を標的とした大規模攻撃を確認。",
+        "たった1人の攻撃者が指示していた可能性があるという。"
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「たった1人の指示で世界290組織を攻撃か、AIエージェント「ARTEX」の脅威というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "apqskp7",
+      "title": "日立、「盾」のサイバー防御と「剣」のフィジカルAIを両輪に社会インフラの未来に貢献",
+      "originalTitle": "日立、「盾」のサイバー防御と「剣」のフィジカルAIを両輪に社会インフラの未来に貢献",
+      "category": "security",
+      "publishedAt": "2026-12-14T02:38:06.000Z",
+      "source": "クラウドWatch",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2164462.html",
+      "summary": [
+        "株式会社日立製作所（以下、日立）は11日、「AI ＆ Security Strategy Update Session」を開催し、AIおよびフィジカルAI、セキュリティにおける最新…",
+        "その中で、セキュリティ関連売上高の長期的目標として、2030年代前半に現在の2倍となる5000億円を目指すことを明らかにした。",
+        "また、サイバーセキュリティに関する精鋭部隊を、現在の150人から500人体制に拡充する計画も打ち出した。"
+      ],
+      "salesAngle": "「サイバー」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「日立、「盾」のサイバー防御と「剣」のフィジカルAIを両輪に社会インフラの未来に貢…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a12q2t1s",
+      "title": "AIシステム狙う攻撃試行が約9倍に、エージェントが13分弱で侵入か AWS調査",
+      "originalTitle": "AIシステム狙う攻撃試行が約9倍に、エージェントが13分弱で侵入か AWS調査",
+      "category": "ai",
+      "publishedAt": "2026-12-14T01:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/121100007/",
+      "summary": [
+        "企業のAI導入が進むなかで、攻撃者の標的もAIシステムへ広がっている。",
+        "インターネットに公開されているAIシステムへの攻撃が、WebアプリケーションなどAI以外のシステムへの攻撃を上回る勢いで増加していることが、AWSの調査により明らかになった。",
+        ""
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「AIシステム狙う攻撃試行が約9倍に、エージェントが13分弱で侵入か AWS調査というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1uq872f",
+      "title": "ウォッチガード、「Unified Security Platform」のAIエージェント強化など新機能を発表",
+      "originalTitle": "ウォッチガード、「Unified Security Platform」のAIエージェント強化など新機能を発表",
+      "category": "security",
+      "publishedAt": "2026-12-13T23:30:00.000Z",
+      "source": "クラウドWatch",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2164026.html",
+      "summary": [
+        "ウォッチガード・テクノロジー・ジャパン株式会社（以下、ウォッチガード）は11日、「WatchGuard Unified Security Platform」全般にわたる一連の新機能…",
+        "年次カンファレンス「IMPACT North America」で発表したもので、新機能は統合型プラットフォームにおいてMSPがサイバーセキュリティのあり方を変革する4つの潮流となる…",
+        ""
+      ],
+      "salesAngle": "「Security」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「ウォッチガード、「Unified Security Platform」のAIエー…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a16nyn1f",
+      "title": "TOPPAN、システム開発のライフサイクル全体をカバーするAI活用セキュリティ対策支援ソリューションを提供",
+      "originalTitle": "TOPPAN、システム開発のライフサイクル全体をカバーするAI活用セキュリティ対策支援ソリューションを提供",
+      "category": "app",
+      "publishedAt": "2026-12-13T23:00:00.000Z",
+      "source": "クラウドWatch",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2163744.html",
+      "summary": [
+        "TOPPAN株式会社は10日、同社のシステム開発・運用の現場で独自に開発・活用してきた診断・分析ツール群を基に、AIを活用したセキュリティ対策支援ソリューションを開発し、Webアプ…",
+        "",
+        ""
+      ],
+      "salesAngle": "「開発」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「TOPPAN、システム開発のライフサイクル全体をカバーするAI活用セキュリティ対…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1j9hw8",
+      "title": "Anthropic、Claudeユーザー49万人にAIでインタビュー 最多要望は「より安全なAI」",
+      "originalTitle": "Anthropic、Claudeユーザー49万人にAIでインタビュー 最多要望は「より安全なAI」",
+      "category": "ai",
+      "publishedAt": "2026-12-13T22:52:31.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986/",
+      "summary": [
+        "Anthropicは、180カ国のClaudeユーザー約49万人を対象にした大規模AIインタビュー調査の結果を公開した。",
+        "Anthropicに望むことでは、北米や欧州、東アジアで「より安全なAI」が最多だった一方、アフリカや中南米では料金引き下げなどアクセスの改善が首位となった。",
+        "開発速度や労働代替への期待にも地域差が見られた"
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「Anthropic、Claudeユーザー49万人にAIでインタビュー 最多要望は…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a142g175",
+      "title": "頻発するサイバー攻撃による個人情報漏洩、必ずしも悪い話ばかりじゃないぞ",
+      "originalTitle": "頻発するサイバー攻撃による個人情報漏洩、必ずしも悪い話ばかりじゃないぞ",
+      "category": "security",
+      "publishedAt": "2026-12-13T20:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00148/120300467/",
+      "summary": [
+        "毎日のようにサイバー攻撃で個人情報の漏洩事件が発生している。",
+        "私も結構重要な個人情報を某企業に「お漏らし」されたので怒り心頭なのだが、この一連の大騒ぎをネガティブに捉えてはいないんだよね。",
+        "もちろん犯罪者や「みんなで渡れば怖くない」状態の企業に免罪符を与えるわけではないから、その点はお間違えなく。"
+      ],
+      "salesAngle": "「漏洩」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「頻発するサイバー攻撃による個人情報漏洩、必ずしも悪い話ばかりじゃないぞというニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a9x6nfg",
+      "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を",
+      "originalTitle": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を",
+      "category": "app",
+      "publishedAt": "2026-12-13T15:16:27.000Z",
+      "source": "Publickey",
+      "url": "https://www.publickey1.jp/blog/26/hashicorp_1.html",
+      "summary": [
+        "IBM傘下のHashiCorpは、同社内の開発システムとしてソフトウェアのビルドやテスト、署名などに用いている継続的インテグレーションシステム（以下、CIシステム）において悪意ある…",
+        "",
+        ""
+      ],
+      "salesAngle": "「開発」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
     {
       "id": "aomks2i",
       "title": "退会者情報も、テスト環境の顧客データも狙われる AI時代に開発者が捨てるべき「安全神話」",
@@ -157,327 +373,111 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a1ccqjnj",
-      "title": "Googleの企業向けAIエージェント「Gemini agent」全世界で提供 AIに専用アカウントを与える新機能とは",
-      "originalTitle": "Googleの企業向けAIエージェント「Gemini agent」全世界で提供 AIに専用アカウントを与える新機能とは",
-      "category": "ai",
-      "publishedAt": "2026-12-10T22:00:00.000Z",
-      "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news019.html",
-      "summary": [
-        "Googleは企業向けAIエージェントの提供対象を全世界に広げ、新機能を追加した。",
-        "その一つは、AIエージェントに専用のアカウントを与えてチームの一員として働かせるものだ。",
-        "では、権限や統制はどう設計されているのか。"
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「Googleの企業向けAIエージェント「Gemini agent」全世界で提供 …というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a10afygm",
-      "title": "Rapid7、2027年のサイバーセキュリティ予測を発表。AIエージェントの統制など3つの課題を提示 12月16日にウェビナー開催",
-      "originalTitle": "Rapid7、2027年のサイバーセキュリティ予測を発表。AIエージェントの統制など3つの課題を提示 12月16日にウェビナー開催",
-      "category": "ai",
-      "publishedAt": "2026-12-10T21:45:00.000Z",
-      "source": "INTERNET Watch",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2163802.html",
-      "summary": [
-        "Rapid7は12月10日、英語圏向けのウェビナー「Top Cybersecurity Predictions for 2027」を実施し、2027年のサイバーセキュリティに関する…",
-        "",
-        ""
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「Rapid7、2027年のサイバーセキュリティ予測を発表。AIエージェントの統制…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "ao1oisw",
-      "title": "AWS、Claudeを顧客データセンターで利用可能に AI基盤を構築・運用",
-      "originalTitle": "AWS、Claudeを顧客データセンターで利用可能に AI基盤を構築・運用",
-      "category": "ai",
-      "publishedAt": "2026-12-10T20:00:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/121000006/",
-      "summary": [
-        "米Amazon Web Services（アマゾン・ウェブ・サービス）は、顧客のデータセンターにAWSがAIインフラストラクチャーを構築・運用するサービス「AWS AI Facto…",
-        "",
-        ""
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「AWS、Claudeを顧客データセンターで利用可能に AI基盤を構築・運用というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "at0uc9",
-      "title": "細かい指示を生成AIへのプロンプト上で明確化、マークダウン記法の活用を",
-      "originalTitle": "細かい指示を生成AIへのプロンプト上で明確化、マークダウン記法の活用を",
-      "category": "ai",
-      "publishedAt": "2026-12-10T20:00:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02737/120500072/",
-      "summary": [
-        "「ChatGPT」や「Gemini」、「Copilot」、「Claude」といった生成AI（人工知能）では、マークダウン（Markdown）記法で記述した文章も、プロンプトとして受…",
-        "マークダウン記法でプロンプトを記述すると、細かい指示や条件、参考資料などを、プロンプトの段階で明確に区別できる。",
-        "特に、長いプロンプトや複数の条件を含むプロンプトを記述する際に役立つ。"
-      ],
-      "salesAngle": "「生成AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「細かい指示を生成AIへのプロンプト上で明確化、マークダウン記法の活用をというニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1pwsg9e",
-      "title": "NRI、レガシーをピュアJavaに刷新するソリューションを提供--システム構成自体を刷新",
-      "originalTitle": "NRI、レガシーをピュアJavaに刷新するソリューションを提供--システム構成自体を刷新",
-      "category": "app",
-      "publishedAt": "2026-12-10T06:45:00.000Z",
-      "source": "ZDNET Japan",
-      "url": "https://japan.zdnet.com/article/35256148/",
-      "summary": [
-        "野村総合研究所（NRI）は、生成AIを活用し、レガシーシステムを保守性・可読性・拡張性の高いJavaシステム（ピュアJava）へ刷新するソリューション「アーキテクチャ刷新型リライト…",
-        "",
-        ""
-      ],
-      "salesAngle": "「レガシー」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「NRI、レガシーをピュアJavaに刷新するソリューションを提供--システム構成自…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "akxzwoh",
-      "title": "SaaS管理「applog」で261社分漏えい APIキーなど認証情報495件 8社の連携先で不正アクセスの可能性",
-      "originalTitle": "SaaS管理「applog」で261社分漏えい APIキーなど認証情報495件 8社の連携先で不正アクセスの可能性",
-      "category": "security",
-      "publishedAt": "2026-12-10T02:55:51.000Z",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003901/",
-      "summary": [
-        "顧客企業が設定していた外部サービスとの連携情報1314件が漏えいしていた。",
-        "うち495件はAPIキーやID・パスワードなどの認証情報を含んでいる。",
-        ""
-      ],
-      "salesAngle": "「不正アクセス」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「SaaS管理「applog」で261社分漏えい APIキーなど認証情報495件 …というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "akxzfsj",
-      "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も",
-      "originalTitle": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も",
-      "category": "ai",
-      "publishedAt": "2026-12-10T00:05:07.000Z",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
-      "summary": [
-        "Googleは、企業向けAIエージェント「Geminiエージェント」の世界展開と、特定業務を継続担当する「minis」のプレビュー提供を発表した。",
-        "Google Workspaceの各アプリや外部サービスと連携し、AnthropicやOpenAIのモデルも選択可能になる。",
-        "中小企業向けの割引や非Workspace企業向けプランも用意する。"
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a12c4qdb",
-      "title": "日立「JP1/ITDM2」にCVSS 10.0の脆弱性 認証なしで遠隔から攻撃可能に",
-      "originalTitle": "日立「JP1/ITDM2」にCVSS 10.0の脆弱性 認証なしで遠隔から攻撃可能に",
-      "category": "security",
-      "publishedAt": "2026-12-09T22:45:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news046.html",
-      "summary": [
-        "日立の「JP1/IT Desktop Management 2」にCVSS 10.0の深刻な脆弱性（CVE-2026-129558）が判明した。",
-        "認証なしで遠隔からコマンドを実行される恐れがあり、修正版への更新が推奨されている。",
-        ""
-      ],
-      "salesAngle": "「脆弱性」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「日立「JP1/ITDM2」にCVSS 10.0の脆弱性 認証なしで遠隔から攻撃可…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "aneuwlo",
-      "title": "浦安市が「さくらのクラウド」採用 ガバメントクラウド移行で自治体初",
-      "originalTitle": "浦安市が「さくらのクラウド」採用 ガバメントクラウド移行で自治体初",
+      "id": "a1pwtolw",
+      "title": "APAC企業によるAI活用の拡張とセキュリティ対策が変化--アカマイ、2027年クラウド予測",
+      "originalTitle": "APAC企業によるAI活用の拡張とセキュリティ対策が変化--アカマイ、2027年クラウド予測",
       "category": "infra",
-      "publishedAt": "2026-12-09T22:00:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020800017/113001536/",
+      "publishedAt": "2026-12-14T08:38:00.000Z",
+      "source": "ZDNET Japan",
+      "url": "https://japan.zdnet.com/article/35256322/",
       "summary": [
-        "千葉県浦安市はガバメントクラウドに移行する業務システムで、さくらインターネットの「さくらのクラウド」を採用する。",
-        "導入に向けた準備を進めており、全国初の自治体となる。",
+        "アカマイ・テクノロジーズは、アジア太平洋地域（APAC）における2027年のクラウドおよびセキュリティに関する予測を発表し、同地域の企業におけるAIの運用やクラウドインフラへの投資…",
+        "",
         ""
       ],
       "salesAngle": "「クラウド」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「浦安市が「さくらのクラウド」採用 ガバメントクラウド移行で自治体初というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1knxixn",
-      "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用",
-      "originalTitle": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用",
-      "category": "security",
-      "publishedAt": "2026-12-09T21:50:24.000Z",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
-      "summary": [
-        "Microsoftは、「.NET Framework」の緊急の脆弱性（CVE-2026-142748）を修正するセキュリティ更新プログラムを公開した。",
-        "CVSS基本スコアは9.8で、未認証で任意のコードを実行される恐れがある。",
-        "発見から影響調査、暫定防御策の開発・検証まで米OpenAIのAIモデルやCodexが活用された。"
-      ],
-      "salesAngle": "「脆弱性」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「「.NET Framework」に“緊急”の脆弱性、Windowsの更新を Op…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1lx1gxs",
-      "title": "F5のAIセキュリティ製品に脆弱性 - 悪用を確認",
-      "originalTitle": "F5のAIセキュリティ製品に脆弱性 - 悪用を確認",
-      "category": "security",
-      "publishedAt": "2026-12-11T09:08:54.000Z",
-      "source": "Security NEXT",
-      "url": "https://www.security-next.com/194082",
-      "summary": [
-        "F5は、同社のAIセキュリティ製品「F5 AI Guardrails」「F5 AI Red Team」の脆弱性に対処した。",
-        "すでに悪用されていることが判明している。",
-        ""
-      ],
-      "salesAngle": "「セキュリティ」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「F5のAIセキュリティ製品に脆弱性 - 悪用を確認というニュース、ご覧になりましたか」",
+      "talkLine": "「APAC企業によるAI活用の拡張とセキュリティ対策が変化--アカマイ、2027年…というニュース、ご覧になりましたか」",
       "importance": 4,
       "summarizedBy": "extract"
     },
     {
-      "id": "ag3bd90",
-      "title": "「イラストAC」運営会社に不正アクセス、クリエイターの個人情報漏えい 休止1週間、再開めどたたず",
-      "originalTitle": "「イラストAC」運営会社に不正アクセス、クリエイターの個人情報漏えい 休止1週間、再開めどたたず",
+      "id": "ant50s8",
+      "title": "楽天証券、穴だらけの防御設計 テスト環境の守りに「甘い考えあった」",
+      "originalTitle": "楽天証券、穴だらけの防御設計 テスト環境の守りに「甘い考えあった」",
       "category": "security",
-      "publishedAt": "2026-12-11T04:06:11.000Z",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003954/",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12230/",
       "summary": [
-        "漏洩した可能性がある情報には、イラストレーター100人のメールアドレスや、「動画AC」クリエイターの本人確認書類画像3人分などが含まれているという。",
-        "",
+        "楽天証券は同社システムのテスト環境から顧客情報が漏洩した不正アクセス事案について、記者会見を開いた。",
+        "ネットワークの観点で甘かったポイント、いわば攻撃を許した「穴」を3つに絞って解説する。",
         ""
       ],
       "salesAngle": "「不正アクセス」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「「イラストAC」運営会社に不正アクセス、クリエイターの個人情報漏えい 休止1週間…というニュース、ご覧になりましたか」",
+      "talkLine": "「楽天証券、穴だらけの防御設計 テスト環境の守りに「甘い考えあった」というニュース、ご覧になりましたか」",
       "importance": 4,
       "summarizedBy": "extract"
     },
     {
-      "id": "ag3bd85",
-      "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
-      "originalTitle": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
+      "id": "a1pwt5bu",
+      "title": "スプラッシュトップ、「Intune」連携のアプリ配布ツール--パッチ運用を簡単に",
+      "originalTitle": "スプラッシュトップ、「Intune」連携のアプリ配布ツール--パッチ運用を簡単に",
       "category": "app",
-      "publishedAt": "2026-12-11T03:32:56.000Z",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+      "publishedAt": "2026-12-14T06:46:00.000Z",
+      "source": "ZDNET Japan",
+      "url": "https://japan.zdnet.com/article/35256272/",
       "summary": [
-        "Googleは、文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表した。",
-        "精度向上とAPI料金の引き下げを実現し、開発者や企業向けに提供する。",
-        "一般向けには同日からGeminiアプリとYouTubeの自動字幕に導入し、Chromeなどにも展開する。"
-      ],
-      "salesAngle": "「アプリ」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「Google、音声文字起こし特化の「Gemini Transcribe 1」発表…というニュース、ご覧になりましたか」",
-      "importance": 4,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "aepnopg",
-      "title": "サントリーHDのシステム障害、原因はサイバー攻撃 出荷再開は12日見込み",
-      "originalTitle": "サントリーHDのシステム障害、原因はサイバー攻撃 出荷再開は12日見込み",
-      "category": "security",
-      "publishedAt": "2026-12-11T02:50:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03504/",
-      "summary": [
-        "サントリーホールディングスは2026年12月11日、10日に発生した出荷関連システムの障害がサイバー攻撃によるものと明らかにした。",
-        "出荷再開は12日を見込む。",
-        "出荷再開に向けては「代替システムを構築した」とする。"
-      ],
-      "salesAngle": "「サイバー」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「サントリーHDのシステム障害、原因はサイバー攻撃 出荷再開は12日見込みというニュース、ご覧になりましたか」",
-      "importance": 4,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a13lunwm",
-      "title": "KDDI、ネットワークとセキュリティ運用の問い合わせ窓口を一元化する「KDDIマネージドセキュリティサービス powered by LAC」を提供",
-      "originalTitle": "KDDI、ネットワークとセキュリティ運用の問い合わせ窓口を一元化する「KDDIマネージドセキュリティサービス powered by LAC」を提供",
-      "category": "infra",
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2163323.html",
-      "summary": [
-        "KDDI株式会社は9日、AI時代の企業ネットワーク基盤となる「AccelWaves」構想の第3弾として、「KDDIマネージドセキュリティサービス powered by LAC」の提…",
-        "同サービスは、ネットワークとセキュリティの運用窓口を一元化することで、障害時の原因切り分けや問い合わせにかかる顧客の運用負荷を軽減する。",
+        "スプラッシュトップは、「Microsoft Intune」（Intune）におけるアプリ配布パッケージの作成・検証・登録をAIで自動化するクラウドサービス「Splashtop Ag…",
+        "",
         ""
       ],
-      "salesAngle": "「ネットワーク」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「KDDI、ネットワークとセキュリティ運用の問い合わせ窓口を一元化する「KDDIマ…というニュース、ご覧になりましたか」",
+      "salesAngle": "「アプリ」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「スプラッシュトップ、「Intune」連携のアプリ配布ツール--パッチ運用を簡単にというニュース、ご覧になりましたか」",
       "importance": 4,
       "summarizedBy": "extract"
     },
     {
-      "id": "a16anrx6",
-      "title": "約3万2000台の端末に「3週間でパッチを当てろ」 CTCが情シスのお願い運用を捨てたワケ",
-      "originalTitle": "約3万2000台の端末に「3週間でパッチを当てろ」 CTCが情シスのお願い運用を捨てたワケ",
-      "category": "industry",
-      "publishedAt": "2026-12-10T20:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news006.html",
+      "id": "a1j9hyt",
+      "title": "Microsoft Azureで大規模障害、日本にも影響 ソフトウェア更新に起因する可能性（復旧）",
+      "originalTitle": "Microsoft Azureで大規模障害、日本にも影響 ソフトウェア更新に起因する可能性（復旧）",
+      "category": "infra",
+      "publishedAt": "2026-12-14T06:18:39.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003989/",
       "summary": [
-        "社内に何台の端末があるのかさえ正確に把握できない。",
-        "そんな状態から脱却し、約3万2000台の端末に対してパッチの強制適用に踏み切ったのが伊藤忠テクノソリューションズ（CTC）だ。",
-        "現場の自由なIT利用と全社統制をどう両立させたのか。"
+        "Microsoftの「Microsoft Azure」で、日本時間12月14日午前2時半ごろから日本を含む世界の広い地域で障害が発生している。",
+        "Azure Storageのサーバ管理コンポーネント「Host Agent」の不具合が原因で、関連サービスにも影響が及んだ。",
+        "メモリ破損の兆候があり、最近のソフトウェア変更に起因する可能性があるという。"
       ],
-      "salesAngle": "「CTC」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
-      "talkLine": "「約3万2000台の端末に「3週間でパッチを当てろ」 CTCが情シスのお願い運用を…というニュース、ご覧になりましたか」",
+      "salesAngle": "「Azure」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「Microsoft Azureで大規模障害、日本にも影響 ソフトウェア更新に起因…というニュース、ご覧になりましたか」",
       "importance": 4,
       "summarizedBy": "extract"
     },
     {
-      "id": "aok5u9f",
-      "title": "国産でもフロンティアAIに追い付ける、ただし海外並みの開発規制が必要だ",
-      "originalTitle": "国産でもフロンティアAIに追い付ける、ただし海外並みの開発規制が必要だ",
-      "category": "app",
-      "publishedAt": "2026-12-10T20:00:00.000Z",
+      "id": "aaw8f6m",
+      "title": "GMOインターネット、不正アクセス調査のため「お名前.comレンタルサーバー」「ConoHa」を停止",
+      "originalTitle": "GMOインターネット、不正アクセス調査のため「お名前.comレンタルサーバー」「ConoHa」を停止",
+      "category": "infra",
+      "publishedAt": "2026-12-14T03:12:28.000Z",
+      "source": "INTERNET Watch",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2164487.html",
+      "summary": [
+        "GMOインターネット株式会社が提供するレンタルサーバーサービス「お名前.comレンタルサーバー」「ConoHa」は12月14日、不正アクセスを検知したことによる調査・対応のためのサ…",
+        "",
+        ""
+      ],
+      "salesAngle": "「サーバ」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「GMOインターネット、不正アクセス調査のため「お名前.comレンタルサーバー」「…というニュース、ご覧になりましたか」",
+      "importance": 4,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "awxb2xq",
+      "title": "ドライバーの隣にIT人材、ヤマト運輸の理想は「現場と会話しサービス開発」",
+      "originalTitle": "ドライバーの隣にIT人材、ヤマト運輸の理想は「現場と会話しサービス開発」",
+      "category": "industry",
+      "publishedAt": "2026-12-13T20:00:00.000Z",
       "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03079/121000049/",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/01159/120100090/",
       "summary": [
-        "国産のフロンティア（最先端）モデルの実現を目指している日本にとって朗報がある。",
-        "フロンティアモデルの開発に必要な計算量が、従来の想定よりも少ないことが明らかになったのだ。",
-        "ただし国産フロンティアモデルを本当に開発するのであれば、海外並みのAI（人工知能）開発規制を設ける必要もある。"
+        "宅急便50周年の節目である2026年にCIO（最高情報責任者）に就任した。",
+        "配達現場などでの経験をサービスやシステムの開発へ生かす。",
+        "デジタル部門の部員も現場に赴き、企画から導入までのスピードを上げる。"
       ],
-      "salesAngle": "「開発」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「国産でもフロンティアAIに追い付ける、ただし海外並みの開発規制が必要だというニュース、ご覧になりましたか」",
+      "salesAngle": "「人材」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
+      "talkLine": "「ドライバーの隣にIT人材、ヤマト運輸の理想は「現場と会話しサービス開発」というニュース、ご覧になりましたか」",
       "importance": 4,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "ag8ttej",
-      "title": "富士通でもNTTデータでもない “180ランクごぼう抜き”したインターンで人気のIT企業は？",
-      "originalTitle": "富士通でもNTTデータでもない “180ランクごぼう抜き”したインターンで人気のIT企業は？",
-      "category": "industry",
-      "publishedAt": "2026-12-11T04:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news038.html",
-      "summary": [
-        "みん就が発表した2028年卒のインターンシップ人気企業ランキングでは、SIer各社の順位上昇が目立った。",
-        "中でも前年の197位から17位へと180ランク急上昇した企業があったという。",
-        "それはどこなのか。"
-      ],
-      "salesAngle": "「NTTデータ」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
-      "talkLine": "「富士通でもNTTデータでもない “180ランクごぼう抜き”したインターンで人気の…というニュース、ご覧になりましたか」",
-      "importance": 3,
       "summarizedBy": "extract"
     }
   ]
