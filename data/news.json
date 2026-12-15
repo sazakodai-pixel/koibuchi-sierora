@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-14",
-  "generatedAt": "2026-12-14T09:54:03.473Z",
+  "editionDate": "2026-12-16",
+  "generatedAt": "2026-12-15T15:57:32.829Z",
   "sources": [
     {
       "name": "ITmedia NEWS",
@@ -48,6 +48,168 @@
     }
   ],
   "articles": [
+    {
+      "id": "a15e2xhh",
+      "title": "日本国内のソフトウェアとクラウドサービスの市場規模、2029年には約6兆4000億円に。基幹業務アプリケーション市場が高成長を見込む。ITRが予想",
+      "originalTitle": "日本国内のソフトウェアとクラウドサービスの市場規模、2029年には約6兆4000億円に。基幹業務アプリケーション市場が高成長を見込む。ITRが予想",
+      "category": "app",
+      "publishedAt": "2026-12-15T15:08:15.000Z",
+      "source": "Publickey",
+      "url": "https://www.publickey1.jp/blog/26/202964000itr.html",
+      "summary": [
+        "調査会社のアイ・ティ・アールは、日本国内のソフトウェアおよびクラウドサービス市場に関する予測を発表しました。",
+        "発表によると、日本国内のソフトウェアおよびクラウドサービスの市場規模は2024年時点で3兆6868億円。",
+        "2026年が約4兆7700..."
+      ],
+      "salesAngle": "「基幹」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「日本国内のソフトウェアとクラウドサービスの市場規模、2029年には約6兆4000…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1e1le3j",
+      "title": "サイバーエージェント、月3万円の“AI手当”で「Claude Code」「Codex」利用急増 代わりに“使われなくなった”のは？",
+      "originalTitle": "サイバーエージェント、月3万円の“AI手当”で「Claude Code」「Codex」利用急増 代わりに“使われなくなった”のは？",
+      "category": "ai",
+      "publishedAt": "2026-12-15T08:30:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news030.html",
+      "summary": [
+        "サイバーエージェントがソフトウェア開発向けAIエージェントの利用支援を始めて1年。",
+        "開発におけるAIツールの“主役”が変わり、AIの役割までもが変化したという。",
+        "それはどういうことなのか。"
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「サイバーエージェント、月3万円の“AI手当”で「Claude Code」「Cod…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1fgq9a4",
+      "title": "なぜAIエージェントにはテストだけでは足りないのか？ AWSが「Lean 4」で18件の“隠れたバグ”を発見",
+      "originalTitle": "なぜAIエージェントにはテストだけでは足りないのか？ AWSが「Lean 4」で18件の“隠れたバグ”を発見",
+      "category": "ai",
+      "publishedAt": "2026-12-14T23:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news033.html",
+      "summary": [
+        "AWSは、AIエージェント「Kiro」が自身のコードを「Lean 4」でモデル化し、定理を自動証明する仕組みを公開した。",
+        "26個の関数で70件の性質を証明し、単体テストでは見つけにくい18件のバグを発見した。",
+        ""
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「なぜAIエージェントにはテストだけでは足りないのか？ AWSが「Lean 4」で…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1vq2tx9",
+      "title": "不正アクセスで停止中の「お名前.com」「ConoHa」レンタルサーバ順次再開へ 新環境に復元 データ侵害の有無は調査中",
+      "originalTitle": "不正アクセスで停止中の「お名前.com」「ConoHa」レンタルサーバ順次再開へ 新環境に復元 データ侵害の有無は調査中",
+      "category": "security",
+      "publishedAt": "2026-12-14T22:08:49.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004026/",
+      "summary": [
+        "不正アクセスの影響を受けた可能性のあるサーバ環境は使わず、新たに構築したサーバ環境にデータを復元し、安全性を確認したうえで再開する。",
+        "",
+        ""
+      ],
+      "salesAngle": "「不正アクセス」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「不正アクセスで停止中の「お名前.com」「ConoHa」レンタルサーバ順次再開へ…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a10zp7nt",
+      "title": "AI攻撃は「数分」で認証情報を奪う Googleが挙げる4つのリスクとは",
+      "originalTitle": "AI攻撃は「数分」で認証情報を奪う Googleが挙げる4つのリスクとは",
+      "category": "security",
+      "publishedAt": "2026-12-14T22:00:00.000Z",
+      "source": "ITmedia エンタープライズ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news072.html",
+      "summary": [
+        "Google Cloudによると、AIエージェントを使う攻撃では、偵察から認証情報の収集までにかかる時間が数日から数分に縮まった。",
+        "Google Cloudは、アカウント乗っ取りにつながるリスクを4つに分類し、優先すべき対策を公開した。",
+        "同社が挙げる4つのリスクとは何か。"
+      ],
+      "salesAngle": "「攻撃」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「AI攻撃は「数分」で認証情報を奪う Googleが挙げる4つのリスクとはというニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "am5f5hw",
+      "title": "「用途によりAIインフラが分散化」「耐量子計算機暗号の積極的な導入」など、Akamaiが2027年のクラウドおよびセキュリティに関する予測を発表",
+      "originalTitle": "「用途によりAIインフラが分散化」「耐量子計算機暗号の積極的な導入」など、Akamaiが2027年のクラウドおよびセキュリティに関する予測を発表",
+      "category": "infra",
+      "publishedAt": "2026-12-14T21:30:00.000Z",
+      "source": "INTERNET Watch",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2164607.html",
+      "summary": [
+        "アカマイ・テクノロジーズ合同会社（Akamai）は12月14日、アジア太平洋地域（APAC）における2027年のクラウドおよびセキュリティに関する予測を発表した。",
+        "APACの企業におけるAIの運用、クラウドインフラへの投資、重要業務の保護に影響を与える7つの変化に言及している。",
+        ""
+      ],
+      "salesAngle": "「クラウド」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「「用途によりAIインフラが分散化」「耐量子計算機暗号の積極的な導入」など、Aka…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1vq2tuo",
+      "title": "「カクヤス」通販サイトに不正アクセス、129万件分の個人情報漏えい 「7月のセキュリティテストで発見されなかった不備」突かれ",
+      "originalTitle": "「カクヤス」通販サイトに不正アクセス、129万件分の個人情報漏えい 「7月のセキュリティテストで発見されなかった不備」突かれ",
+      "category": "security",
+      "publishedAt": "2026-12-14T21:06:30.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004023/",
+      "summary": [
+        "システムのプログラムの不備を悪用された。",
+        "システムは「充分なセキュリティ対策」を施しており、7月には詳細なセキュリティテストをしていたが、その際、今回悪用された不備は発見されなかったという。",
+        ""
+      ],
+      "salesAngle": "「セキュリティ」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「「カクヤス」通販サイトに不正アクセス、129万件分の個人情報漏えい 「7月のセキ…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "akostnh",
+      "title": "「うちは被害ゼロ」と信じる企業が一番危ない？ AI時代に進むサイバー攻撃の隠れた脅威",
+      "originalTitle": "「うちは被害ゼロ」と信じる企業が一番危ない？ AI時代に進むサイバー攻撃の隠れた脅威",
+      "category": "security",
+      "publishedAt": "2026-12-14T20:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news010.html",
+      "summary": [
+        "「うちは被害に遭っていない」――その認識こそが危険かもしれない。",
+        "ITRの調査で浮かび上がったのは、セキュリティ対策が進んだ企業ほど被害を認識しているという皮肉な実態だ。",
+        "攻撃者がAIで侵入を高速化する一方、侵入されたことすら分からない企業はどうなるのか。"
+      ],
+      "salesAngle": "「サイバー」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「「うちは被害ゼロ」と信じる企業が一番危ない？ AI時代に進むサイバー攻撃の隠れた…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a17y0pe8",
+      "title": "AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得",
+      "originalTitle": "AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得",
+      "category": "infra",
+      "publishedAt": "2026-12-14T15:32:13.000Z",
+      "source": "Publickey",
+      "url": "https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html",
+      "summary": [
+        "AWSとMicrosoft Azure、Google Cloudはそれぞれ、NATO（北大西洋条約機構）の制限付き機密情報を扱う承認を得たと相次いで発表しました。",
+        "AWSは今年（2026年）9月にこの承認を取得しており、Microsoft ...",
+        ""
+      ],
+      "salesAngle": "「AWS」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
     {
       "id": "a1xk56ln",
       "title": "日立とSakana AI、フィジカルAIの社会実装に向けセキュリティ・ソブリンAI領域で提携",
@@ -283,182 +445,20 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "agpvfsq",
-      "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
-      "originalTitle": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
-      "category": "ai",
-      "publishedAt": "2026-12-11T09:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
-      "summary": [
-        "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。",
-        "「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。",
-        ""
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "aepnoqb",
-      "title": "日立がSakana AIと戦略提携、サイバー防衛とソブリンAI強化",
-      "originalTitle": "日立がSakana AIと戦略提携、サイバー防衛とソブリンAI強化",
+      "id": "a14tf8kv",
+      "title": "部品調達でデジタルものづくり支援、「AIレディー」を推進するミスミG社長",
+      "originalTitle": "部品調達でデジタルものづくり支援、「AIレディー」を推進するミスミG社長",
       "category": "industry",
-      "publishedAt": "2026-12-11T06:30:00.000Z",
+      "publishedAt": "2026-12-14T20:00:00.000Z",
       "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03505/",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00677/110500216/",
       "summary": [
-        "日立製作所は2026年12月11日、日本発のAI（人工知能）スタートアップSakana AI（サカナAI）と、サイバーセキュリティーおよびソブリンAIの戦略的アライアンスを発表した。",
-        "サイバー防衛基盤とソブリンAI基盤の強化、研究・開発に取り組む。",
-        ""
+        "機械部品や間接材の調達サービスのDX（デジタル変革）を、競争力強化の源泉に位置付ける。",
+        "2025年に行った同業の買収を足がかりに、デジタル製造が盛んな米市場向け事業の強化を図る。",
+        "新基幹システムを導入し、人材育成や組織変革を進めてAI時代の到来に備える考えだ"
       ],
-      "salesAngle": "「日立」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
-      "talkLine": "「日立がSakana AIと戦略提携、サイバー防衛とソブリンAI強化というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1pwsjuk",
-      "title": "IFS、日本仕様のクラウド基盤「IFS Cloud Kaname」--新AIで潜在能力40％を解放",
-      "originalTitle": "IFS、日本仕様のクラウド基盤「IFS Cloud Kaname」--新AIで潜在能力40％を解放",
-      "category": "infra",
-      "publishedAt": "2026-12-11T01:36:00.000Z",
-      "source": "ZDNET Japan",
-      "url": "https://japan.zdnet.com/article/35256193/",
-      "summary": [
-        "IFSジャパンは、「IFS Secure Cloud & AI Forum 2026」を開催した。",
-        "国内完結のクラウド基盤「IFS Cloud Kaname」と新AI「IFS Intelligence」を披露し、NECや日本マイクロソフトとの3社共創で基幹産業の潜在能力40％を解…",
-        ""
-      ],
-      "salesAngle": "「クラウド」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「IFS、日本仕様のクラウド基盤「IFS Cloud Kaname」--新AIで潜…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "ag9oqxv",
-      "title": "日立、NVIDIAの最新世代ラックに対応する「モジュール型AIデータセンター」の標準モデルを策定",
-      "originalTitle": "日立、NVIDIAの最新世代ラックに対応する「モジュール型AIデータセンター」の標準モデルを策定",
-      "category": "infra",
-      "publishedAt": "2026-12-11T01:00:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2163568.html",
-      "summary": [
-        "株式会社日立製作所（以下、日立）は10日、AIの急速な普及によるデータセンター需要の拡大や、AI向け計算基盤の進化に伴う、ラックあたりの電力密度・発熱量の増大などの課題に対応するた…",
-        "",
-        ""
-      ],
-      "salesAngle": "「データセンター」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「日立、NVIDIAの最新世代ラックに対応する「モジュール型AIデータセンター」の…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "ag3bbvx",
-      "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に",
-      "originalTitle": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に",
-      "category": "ai",
-      "publishedAt": "2026-12-10T23:27:01.000Z",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
-      "summary": [
-        "Anthropicは、常時稼働型AIエージェント「Claude Duet」の研究プレビューを終了し、待機リストを撤廃したと発表した。",
-        "日本を含む150以上の国と地域でProやMax、Ultraなどの有料プラン向けに提供し、Teamプランでも12月17日に有効化する。",
-        "承認頻度を約3分の1減らし、機能連携も強化した。"
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレ…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1pwtolw",
-      "title": "APAC企業によるAI活用の拡張とセキュリティ対策が変化--アカマイ、2027年クラウド予測",
-      "originalTitle": "APAC企業によるAI活用の拡張とセキュリティ対策が変化--アカマイ、2027年クラウド予測",
-      "category": "infra",
-      "publishedAt": "2026-12-14T08:38:00.000Z",
-      "source": "ZDNET Japan",
-      "url": "https://japan.zdnet.com/article/35256322/",
-      "summary": [
-        "アカマイ・テクノロジーズは、アジア太平洋地域（APAC）における2027年のクラウドおよびセキュリティに関する予測を発表し、同地域の企業におけるAIの運用やクラウドインフラへの投資…",
-        "",
-        ""
-      ],
-      "salesAngle": "「クラウド」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「APAC企業によるAI活用の拡張とセキュリティ対策が変化--アカマイ、2027年…というニュース、ご覧になりましたか」",
-      "importance": 4,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "ant50s8",
-      "title": "楽天証券、穴だらけの防御設計 テスト環境の守りに「甘い考えあった」",
-      "originalTitle": "楽天証券、穴だらけの防御設計 テスト環境の守りに「甘い考えあった」",
-      "category": "security",
-      "publishedAt": "2026-12-14T08:00:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12230/",
-      "summary": [
-        "楽天証券は同社システムのテスト環境から顧客情報が漏洩した不正アクセス事案について、記者会見を開いた。",
-        "ネットワークの観点で甘かったポイント、いわば攻撃を許した「穴」を3つに絞って解説する。",
-        ""
-      ],
-      "salesAngle": "「不正アクセス」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「楽天証券、穴だらけの防御設計 テスト環境の守りに「甘い考えあった」というニュース、ご覧になりましたか」",
-      "importance": 4,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1pwt5bu",
-      "title": "スプラッシュトップ、「Intune」連携のアプリ配布ツール--パッチ運用を簡単に",
-      "originalTitle": "スプラッシュトップ、「Intune」連携のアプリ配布ツール--パッチ運用を簡単に",
-      "category": "app",
-      "publishedAt": "2026-12-14T06:46:00.000Z",
-      "source": "ZDNET Japan",
-      "url": "https://japan.zdnet.com/article/35256272/",
-      "summary": [
-        "スプラッシュトップは、「Microsoft Intune」（Intune）におけるアプリ配布パッケージの作成・検証・登録をAIで自動化するクラウドサービス「Splashtop Ag…",
-        "",
-        ""
-      ],
-      "salesAngle": "「アプリ」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「スプラッシュトップ、「Intune」連携のアプリ配布ツール--パッチ運用を簡単にというニュース、ご覧になりましたか」",
-      "importance": 4,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1j9hyt",
-      "title": "Microsoft Azureで大規模障害、日本にも影響 ソフトウェア更新に起因する可能性（復旧）",
-      "originalTitle": "Microsoft Azureで大規模障害、日本にも影響 ソフトウェア更新に起因する可能性（復旧）",
-      "category": "infra",
-      "publishedAt": "2026-12-14T06:18:39.000Z",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003989/",
-      "summary": [
-        "Microsoftの「Microsoft Azure」で、日本時間12月14日午前2時半ごろから日本を含む世界の広い地域で障害が発生している。",
-        "Azure Storageのサーバ管理コンポーネント「Host Agent」の不具合が原因で、関連サービスにも影響が及んだ。",
-        "メモリ破損の兆候があり、最近のソフトウェア変更に起因する可能性があるという。"
-      ],
-      "salesAngle": "「Azure」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「Microsoft Azureで大規模障害、日本にも影響 ソフトウェア更新に起因…というニュース、ご覧になりましたか」",
-      "importance": 4,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "aaw8f6m",
-      "title": "GMOインターネット、不正アクセス調査のため「お名前.comレンタルサーバー」「ConoHa」を停止",
-      "originalTitle": "GMOインターネット、不正アクセス調査のため「お名前.comレンタルサーバー」「ConoHa」を停止",
-      "category": "infra",
-      "publishedAt": "2026-12-14T03:12:28.000Z",
-      "source": "INTERNET Watch",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2164487.html",
-      "summary": [
-        "GMOインターネット株式会社が提供するレンタルサーバーサービス「お名前.comレンタルサーバー」「ConoHa」は12月14日、不正アクセスを検知したことによる調査・対応のためのサ…",
-        "",
-        ""
-      ],
-      "salesAngle": "「サーバ」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「GMOインターネット、不正アクセス調査のため「お名前.comレンタルサーバー」「…というニュース、ご覧になりましたか」",
+      "salesAngle": "「買収」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
+      "talkLine": "「部品調達でデジタルものづくり支援、「AIレディー」を推進するミスミG社長というニュース、ご覧になりましたか」",
       "importance": 4,
       "summarizedBy": "extract"
     },
