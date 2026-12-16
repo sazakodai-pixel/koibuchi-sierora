@@ -1,6 +1,6 @@
 {
   "editionDate": "2026-12-16",
-  "generatedAt": "2026-12-15T15:57:32.829Z",
+  "generatedAt": "2026-12-16T09:43:42.010Z",
   "sources": [
     {
       "name": "ITmedia NEWS",
@@ -48,6 +48,78 @@
     }
   ],
   "articles": [
+    {
+      "id": "ajt0l1a",
+      "title": "AIガバナンスを整備している企業は4割止まり Gartner調査で判明した「最大の障壁」",
+      "originalTitle": "AIガバナンスを整備している企業は4割止まり Gartner調査で判明した「最大の障壁」",
+      "category": "industry",
+      "publishedAt": "2026-12-16T07:00:00.000Z",
+      "source": "ITmedia エンタープライズ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
+      "summary": [
+        "業務でAIを利用する組織は92％に達する一方、正式なAIガバナンスのフレームワークを整備した組織は41％にとどまることがGartnerの調査で分かった。",
+        "実効性のあるガバナンスを阻む最大の障壁として、組織の44％が挙げたのは技術以外の要素だった。",
+        ""
+      ],
+      "salesAngle": "「調査」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
+      "talkLine": "「AIガバナンスを整備している企業は4割止まり Gartner調査で判明した「最大…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1pwud8u",
+      "title": "NTN、ERP刷新にあわせてデータ基盤を整備--「SAP Business Data Cloud」に移行",
+      "originalTitle": "NTN、ERP刷新にあわせてデータ基盤を整備--「SAP Business Data Cloud」に移行",
+      "category": "app",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "source": "ZDNET Japan",
+      "url": "https://japan.zdnet.com/article/35256449/",
+      "summary": [
+        "NTNはERP刷新にあわせて、「SAP Business Warehouse」から「SAP Business Data Cloud」への移行による構造化、非構造化データ活用基盤の高…",
+        "",
+        ""
+      ],
+      "salesAngle": "「ERP」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「NTN、ERP刷新にあわせてデータ基盤を整備--「SAP Business Da…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1nob5js",
+      "title": "AI駆動開発で最も希少な資源は“人の注意力” 数億行のWindows/Azureコード移行の裏側をMicrosoftが明かす",
+      "originalTitle": "AI駆動開発で最も希少な資源は“人の注意力” 数億行のWindows/Azureコード移行の裏側をMicrosoftが明かす",
+      "category": "app",
+      "publishedAt": "2026-12-16T03:45:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news047.html",
+      "summary": [
+        "Microsoftは、AIエージェントを使って「Windows」や「Azure」などの大規模なコードベースを移行、モダナイズする取り組みを紹介した。",
+        "コードの生成は容易になった一方、「エージェントが数億行に加えた変更を信頼できるかどうかを確かめることが課題になった」として、静的解析、テスト、形式検証を組み合わせているという。",
+        ""
+      ],
+      "salesAngle": "「開発」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「AI駆動開発で最も希少な資源は“人の注意力” 数億行のWindows/Azure…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1qve9l2",
+      "title": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘 Anthropic、OpenAI、Metaが対処",
+      "originalTitle": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘 Anthropic、OpenAI、Metaが対処",
+      "category": "ai",
+      "publishedAt": "2026-12-15T22:37:30.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
+      "summary": [
+        "Anthropicは、ロシアの組織がClaudeなどを悪用し、偽の求人で外国人をロシア軍に勧誘していたと発表した。",
+        "SNS広告で非戦闘職を装って応募者を募り、監視アプリを導入させていたという。",
+        "OpenAIとMetaも関連活動を調査・停止し、Metaは約1400件のアカウントなどを削除した。"
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘 Anthropic、Op…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
     {
       "id": "a15e2xhh",
       "title": "日本国内のソフトウェアとクラウドサービスの市場規模、2029年には約6兆4000億円に。基幹業務アプリケーション市場が高成長を見込む。ITRが予想",
@@ -373,24 +445,6 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a1j9hw8",
-      "title": "Anthropic、Claudeユーザー49万人にAIでインタビュー 最多要望は「より安全なAI」",
-      "originalTitle": "Anthropic、Claudeユーザー49万人にAIでインタビュー 最多要望は「より安全なAI」",
-      "category": "ai",
-      "publishedAt": "2026-12-13T22:52:31.000Z",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986/",
-      "summary": [
-        "Anthropicは、180カ国のClaudeユーザー約49万人を対象にした大規模AIインタビュー調査の結果を公開した。",
-        "Anthropicに望むことでは、北米や欧州、東アジアで「より安全なAI」が最多だった一方、アフリカや中南米では料金引き下げなどアクセスの改善が首位となった。",
-        "開発速度や労働代替への期待にも地域差が見られた"
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「Anthropic、Claudeユーザー49万人にAIでインタビュー 最多要望は…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
       "id": "a142g175",
       "title": "頻発するサイバー攻撃による個人情報漏洩、必ずしも悪い話ばかりじゃないぞ",
       "originalTitle": "頻発するサイバー攻撃による個人情報漏洩、必ずしも悪い話ばかりじゃないぞ",
@@ -409,42 +463,6 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a9x6nfg",
-      "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を",
-      "originalTitle": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を",
-      "category": "app",
-      "publishedAt": "2026-12-13T15:16:27.000Z",
-      "source": "Publickey",
-      "url": "https://www.publickey1.jp/blog/26/hashicorp_1.html",
-      "summary": [
-        "IBM傘下のHashiCorpは、同社内の開発システムとしてソフトウェアのビルドやテスト、署名などに用いている継続的インテグレーションシステム（以下、CIシステム）において悪意ある…",
-        "",
-        ""
-      ],
-      "salesAngle": "「開発」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "aomks2i",
-      "title": "退会者情報も、テスト環境の顧客データも狙われる AI時代に開発者が捨てるべき「安全神話」",
-      "originalTitle": "退会者情報も、テスト環境の顧客データも狙われる AI時代に開発者が捨てるべき「安全神話」",
-      "category": "app",
-      "publishedAt": "2026-12-12T23:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/13/news004.html",
-      "summary": [
-        "退会した顧客の情報が残っている。",
-        "本番データをテスト環境にコピーしている。",
-        "開発現場では珍しくないこうした判断が、情報漏えいの被害を拡大させています。"
-      ],
-      "salesAngle": "「開発」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「退会者情報も、テスト環境の顧客データも狙われる AI時代に開発者が捨てるべき「安…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
       "id": "a14tf8kv",
       "title": "部品調達でデジタルものづくり支援、「AIレディー」を推進するミスミG社長",
       "originalTitle": "部品調達でデジタルものづくり支援、「AIレディー」を推進するミスミG社長",
@@ -459,24 +477,6 @@
       ],
       "salesAngle": "「買収」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
       "talkLine": "「部品調達でデジタルものづくり支援、「AIレディー」を推進するミスミG社長というニュース、ご覧になりましたか」",
-      "importance": 4,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "awxb2xq",
-      "title": "ドライバーの隣にIT人材、ヤマト運輸の理想は「現場と会話しサービス開発」",
-      "originalTitle": "ドライバーの隣にIT人材、ヤマト運輸の理想は「現場と会話しサービス開発」",
-      "category": "industry",
-      "publishedAt": "2026-12-13T20:00:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/01159/120100090/",
-      "summary": [
-        "宅急便50周年の節目である2026年にCIO（最高情報責任者）に就任した。",
-        "配達現場などでの経験をサービスやシステムの開発へ生かす。",
-        "デジタル部門の部員も現場に赴き、企画から導入までのスピードを上げる。"
-      ],
-      "salesAngle": "「人材」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
-      "talkLine": "「ドライバーの隣にIT人材、ヤマト運輸の理想は「現場と会話しサービス開発」というニュース、ご覧になりましたか」",
       "importance": 4,
       "summarizedBy": "extract"
     }
