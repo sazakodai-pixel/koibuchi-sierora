@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-16",
-  "generatedAt": "2026-12-16T09:43:42.010Z",
+  "editionDate": "2026-12-17",
+  "generatedAt": "2026-12-17T02:05:33.697Z",
   "sources": [
     {
       "name": "ITmedia NEWS",
@@ -48,6 +48,132 @@
     }
   ],
   "articles": [
+    {
+      "id": "a1khzuu7",
+      "title": "PR： レッドハットの研修で磨く、野村総合研究所・若手テクニカルエンジニアの基礎力",
+      "originalTitle": "PR： レッドハットの研修で磨く、野村総合研究所・若手テクニカルエンジニアの基礎力",
+      "category": "industry",
+      "publishedAt": "2026-12-17T01:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news001.html",
+      "summary": [
+        "クラウドやAIが当たり前になった今こそ、基礎を徹底する――。",
+        "NRIはIT基盤サービス部門の新人研修で、10年以上にわたりレッドハットのLinuxトレーニングを活用してきた。",
+        "2024年にはDevOpsを体験する研修も加え、技術力とチーム開発力の両方を育てている。"
+      ],
+      "salesAngle": "「野村総合研究所」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
+      "talkLine": "「PR： レッドハットの研修で磨く、野村総合研究所・若手テクニカルエンジニアの基礎…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "ane4lfm",
+      "title": "NRI、生成AIゲートウェイ「LiteLLM」の商用ライセンスと日本語サポートを提供 自社サービスへの組み込みも推進",
+      "originalTitle": "NRI、生成AIゲートウェイ「LiteLLM」の商用ライセンスと日本語サポートを提供 自社サービスへの組み込みも推進",
+      "category": "ai",
+      "publishedAt": "2026-12-16T23:30:00.000Z",
+      "source": "クラウドWatch",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2165307.html",
+      "summary": [
+        "株式会社野村総合研究所（以下、NRI）は16日、米BerriAI（ベリーエーアイ）の生成AIゲートウェイ「LiteLLM（ライトエルエルエム）」の商用ライセンスの取り扱いと日本語に…",
+        "あわせて、自社の生成AI関連サービスに「LiteLLM」を順次組み込み、複数の大規模言語モデル（LLM）を安全に活用するためのセキュリティとAIガバナンスの強化を支援する。",
+        ""
+      ],
+      "salesAngle": "「生成AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「NRI、生成AIゲートウェイ「LiteLLM」の商用ライセンスと日本語サポートを…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a124altd",
+      "title": "富士通、SAPシステムの要件定義から設計・開発、運用・保守までの各工程を高度化する「AI-Driven SAP Deliveryモデル」",
+      "originalTitle": "富士通、SAPシステムの要件定義から設計・開発、運用・保守までの各工程を高度化する「AI-Driven SAP Deliveryモデル」",
+      "category": "app",
+      "publishedAt": "2026-12-16T23:00:00.000Z",
+      "source": "クラウドWatch",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2165281.html",
+      "summary": [
+        "富士通株式会社は16日、デリバリー領域で開発・活用しているAIエージェント群とSAPが提供するAI機能を組み合わせ、SAPシステムの要件定義から設計・開発、テスト、運用・保守までの…",
+        "",
+        ""
+      ],
+      "salesAngle": "「SAP」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「富士通、SAPシステムの要件定義から設計・開発、運用・保守までの各工程を高度化す…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1m0q4v6",
+      "title": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見",
+      "originalTitle": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見",
+      "category": "security",
+      "publishedAt": "2026-12-16T21:44:56.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
+      "summary": [
+        "Googleは、サイバー防御特化型AIモデル「Gemini Titanium」を発表した。",
+        "脆弱性の発見や検証、修正パッチ生成に加え、マルウェア解析などにも対応する。",
+        "先行テストでは48時間で100件超のゼロデイ脆弱性を発見した。"
+      ],
+      "salesAngle": "「脆弱性」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「Google、サイバー防御特化の「Gemini Titanium」発表 48時間…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "aa0h19c",
+      "title": "AIでサイバー攻撃の参入障壁が低下、攻撃規模も拡大へ ～ESETの2027年脅威予測",
+      "originalTitle": "AIでサイバー攻撃の参入障壁が低下、攻撃規模も拡大へ ～ESETの2027年脅威予測",
+      "category": "security",
+      "publishedAt": "2026-12-16T21:30:00.000Z",
+      "source": "INTERNET Watch",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2165299.html",
+      "summary": [
+        "イーセットジャパン株式会社（ESET）は12月15日、同社の専門家がサイバーセキュリティの主要5分野について今後の見通しをまとめた「ESET 2027年脅威予測」を発表した。",
+        "不正なAIエージェントが人をだますために、リアルタイムのディープフェイク音声通話やビデオ通話まで使う可能性があるという。",
+        ""
+      ],
+      "salesAngle": "「サイバー」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「AIでサイバー攻撃の参入障壁が低下、攻撃規模も拡大へ ～ESETの2027年脅威…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "avsemig",
+      "title": "対話と交流で伸びるサイバーエージェントのエンジニア、成長する人材の実像",
+      "originalTitle": "対話と交流で伸びるサイバーエージェントのエンジニア、成長する人材の実像",
+      "category": "ai",
+      "publishedAt": "2026-12-16T20:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03830/120700005/",
+      "summary": [
+        "生成AI（人工知能）が普及しIT業界全体の仕事も大きく変わりつつあるものの、ITエンジニアが自らの成長速度を落とす理由にはならない。",
+        "企業が用意する環境や制度を生かしながら、AI時代に成長するエンジニアとはどのような人材なのか。",
+        ""
+      ],
+      "salesAngle": "「エージェント」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「対話と交流で伸びるサイバーエージェントのエンジニア、成長する人材の実像というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "ajd4j5w",
+      "title": "伊藤忠テクノソリューションズ「StageCrew」、不正アクセスにより一部の認証情報が漏えい",
+      "originalTitle": "伊藤忠テクノソリューションズ「StageCrew」、不正アクセスにより一部の認証情報が漏えい",
+      "category": "security",
+      "publishedAt": "2026-12-16T11:43:15.000Z",
+      "source": "INTERNET Watch",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2165460.html",
+      "summary": [
+        "伊藤忠テクノソリューションズ株式会社（CTC）は12月16日、同社のクラウドサービス「StageCrew」が不正アクセスを受け、一部の認証情報が漏えいし、契約者の情報が漏えいした可…",
+        "",
+        ""
+      ],
+      "salesAngle": "「不正アクセス」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「伊藤忠テクノソリューションズ「StageCrew」、不正アクセスにより一部の認証…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
     {
       "id": "ajt0l1a",
       "title": "AIガバナンスを整備している企業は4割止まり Gartner調査で判明した「最大の障壁」",
@@ -117,6 +243,24 @@
       ],
       "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
       "talkLine": "「ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘 Anthropic、Op…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1qve9k7",
+      "title": "トレンドマイクロ、パートナー向けサイトのパスワード漏洩 .NET Framework脆弱性「NemesIIS」悪用され",
+      "originalTitle": "トレンドマイクロ、パートナー向けサイトのパスワード漏洩 .NET Framework脆弱性「NemesIIS」悪用され",
+      "category": "security",
+      "publishedAt": "2026-12-15T21:55:52.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004061/",
+      "summary": [
+        "件数など詳細は非公表。",
+        "「攻撃の試み、早い段階で検知し封じ込めた」ともアピールしている。",
+        ""
+      ],
+      "salesAngle": "「脆弱性」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「トレンドマイクロ、パートナー向けサイトのパスワード漏洩 .NET Framewo…というニュース、ご覧になりましたか」",
       "importance": 5,
       "summarizedBy": "extract"
     },
@@ -247,24 +391,6 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "akostnh",
-      "title": "「うちは被害ゼロ」と信じる企業が一番危ない？ AI時代に進むサイバー攻撃の隠れた脅威",
-      "originalTitle": "「うちは被害ゼロ」と信じる企業が一番危ない？ AI時代に進むサイバー攻撃の隠れた脅威",
-      "category": "security",
-      "publishedAt": "2026-12-14T20:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news010.html",
-      "summary": [
-        "「うちは被害に遭っていない」――その認識こそが危険かもしれない。",
-        "ITRの調査で浮かび上がったのは、セキュリティ対策が進んだ企業ほど被害を認識しているという皮肉な実態だ。",
-        "攻撃者がAIで侵入を高速化する一方、侵入されたことすら分からない企業はどうなるのか。"
-      ],
-      "salesAngle": "「サイバー」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「「うちは被害ゼロ」と信じる企業が一番危ない？ AI時代に進むサイバー攻撃の隠れた…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
       "id": "a17y0pe8",
       "title": "AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得",
       "originalTitle": "AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得",
@@ -352,132 +478,6 @@
       "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
       "talkLine": "「テスト・CIで「問題なし」でもAI生成コードに潜む5つの脆弱性 全プルリク必須の…というニュース、ご覧になりましたか」",
       "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "ant509a",
-      "title": "たった1人の指示で世界290組織を攻撃か、AIエージェント「ARTEX」の脅威",
-      "originalTitle": "たった1人の指示で世界290組織を攻撃か、AIエージェント「ARTEX」の脅威",
-      "category": "ai",
-      "publishedAt": "2026-12-14T02:40:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12229/",
-      "summary": [
-        "侵入テスト用のAIエージェント「ARTEX」を悪用したサイバー攻撃が相次いでいる。",
-        "セキュリティー企業の米CrowdStrikeによると、約60の国・地域の約290組織を標的とした大規模攻撃を確認。",
-        "たった1人の攻撃者が指示していた可能性があるという。"
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「たった1人の指示で世界290組織を攻撃か、AIエージェント「ARTEX」の脅威というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "apqskp7",
-      "title": "日立、「盾」のサイバー防御と「剣」のフィジカルAIを両輪に社会インフラの未来に貢献",
-      "originalTitle": "日立、「盾」のサイバー防御と「剣」のフィジカルAIを両輪に社会インフラの未来に貢献",
-      "category": "security",
-      "publishedAt": "2026-12-14T02:38:06.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2164462.html",
-      "summary": [
-        "株式会社日立製作所（以下、日立）は11日、「AI ＆ Security Strategy Update Session」を開催し、AIおよびフィジカルAI、セキュリティにおける最新…",
-        "その中で、セキュリティ関連売上高の長期的目標として、2030年代前半に現在の2倍となる5000億円を目指すことを明らかにした。",
-        "また、サイバーセキュリティに関する精鋭部隊を、現在の150人から500人体制に拡充する計画も打ち出した。"
-      ],
-      "salesAngle": "「サイバー」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「日立、「盾」のサイバー防御と「剣」のフィジカルAIを両輪に社会インフラの未来に貢…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a12q2t1s",
-      "title": "AIシステム狙う攻撃試行が約9倍に、エージェントが13分弱で侵入か AWS調査",
-      "originalTitle": "AIシステム狙う攻撃試行が約9倍に、エージェントが13分弱で侵入か AWS調査",
-      "category": "ai",
-      "publishedAt": "2026-12-14T01:00:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/121100007/",
-      "summary": [
-        "企業のAI導入が進むなかで、攻撃者の標的もAIシステムへ広がっている。",
-        "インターネットに公開されているAIシステムへの攻撃が、WebアプリケーションなどAI以外のシステムへの攻撃を上回る勢いで増加していることが、AWSの調査により明らかになった。",
-        ""
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「AIシステム狙う攻撃試行が約9倍に、エージェントが13分弱で侵入か AWS調査というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1uq872f",
-      "title": "ウォッチガード、「Unified Security Platform」のAIエージェント強化など新機能を発表",
-      "originalTitle": "ウォッチガード、「Unified Security Platform」のAIエージェント強化など新機能を発表",
-      "category": "security",
-      "publishedAt": "2026-12-13T23:30:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2164026.html",
-      "summary": [
-        "ウォッチガード・テクノロジー・ジャパン株式会社（以下、ウォッチガード）は11日、「WatchGuard Unified Security Platform」全般にわたる一連の新機能…",
-        "年次カンファレンス「IMPACT North America」で発表したもので、新機能は統合型プラットフォームにおいてMSPがサイバーセキュリティのあり方を変革する4つの潮流となる…",
-        ""
-      ],
-      "salesAngle": "「Security」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「ウォッチガード、「Unified Security Platform」のAIエー…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a16nyn1f",
-      "title": "TOPPAN、システム開発のライフサイクル全体をカバーするAI活用セキュリティ対策支援ソリューションを提供",
-      "originalTitle": "TOPPAN、システム開発のライフサイクル全体をカバーするAI活用セキュリティ対策支援ソリューションを提供",
-      "category": "app",
-      "publishedAt": "2026-12-13T23:00:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2163744.html",
-      "summary": [
-        "TOPPAN株式会社は10日、同社のシステム開発・運用の現場で独自に開発・活用してきた診断・分析ツール群を基に、AIを活用したセキュリティ対策支援ソリューションを開発し、Webアプ…",
-        "",
-        ""
-      ],
-      "salesAngle": "「開発」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「TOPPAN、システム開発のライフサイクル全体をカバーするAI活用セキュリティ対…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a142g175",
-      "title": "頻発するサイバー攻撃による個人情報漏洩、必ずしも悪い話ばかりじゃないぞ",
-      "originalTitle": "頻発するサイバー攻撃による個人情報漏洩、必ずしも悪い話ばかりじゃないぞ",
-      "category": "security",
-      "publishedAt": "2026-12-13T20:00:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00148/120300467/",
-      "summary": [
-        "毎日のようにサイバー攻撃で個人情報の漏洩事件が発生している。",
-        "私も結構重要な個人情報を某企業に「お漏らし」されたので怒り心頭なのだが、この一連の大騒ぎをネガティブに捉えてはいないんだよね。",
-        "もちろん犯罪者や「みんなで渡れば怖くない」状態の企業に免罪符を与えるわけではないから、その点はお間違えなく。"
-      ],
-      "salesAngle": "「漏洩」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「頻発するサイバー攻撃による個人情報漏洩、必ずしも悪い話ばかりじゃないぞというニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a14tf8kv",
-      "title": "部品調達でデジタルものづくり支援、「AIレディー」を推進するミスミG社長",
-      "originalTitle": "部品調達でデジタルものづくり支援、「AIレディー」を推進するミスミG社長",
-      "category": "industry",
-      "publishedAt": "2026-12-14T20:00:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00677/110500216/",
-      "summary": [
-        "機械部品や間接材の調達サービスのDX（デジタル変革）を、競争力強化の源泉に位置付ける。",
-        "2025年に行った同業の買収を足がかりに、デジタル製造が盛んな米市場向け事業の強化を図る。",
-        "新基幹システムを導入し、人材育成や組織変革を進めてAI時代の到来に備える考えだ"
-      ],
-      "salesAngle": "「買収」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
-      "talkLine": "「部品調達でデジタルものづくり支援、「AIレディー」を推進するミスミG社長というニュース、ご覧になりましたか」",
-      "importance": 4,
       "summarizedBy": "extract"
     }
   ]
