@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-17",
-  "generatedAt": "2026-12-17T02:05:33.697Z",
+  "editionDate": "2026-12-18",
+  "generatedAt": "2026-12-18T01:17:31.625Z",
   "sources": [
     {
       "name": "ITmedia NEWS",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Security NEXT",
-      "ok": true
+      "ok": false
     },
     {
       "name": "The Register",
@@ -48,6 +48,114 @@
     }
   ],
   "articles": [
+    {
+      "id": "aq81kyu",
+      "title": "キヤノンITS、アプリ開発プラットフォーム「WebPerformer-NX」でシステム開発を伴走支援する新サービスを提供",
+      "originalTitle": "キヤノンITS、アプリ開発プラットフォーム「WebPerformer-NX」でシステム開発を伴走支援する新サービスを提供",
+      "category": "app",
+      "publishedAt": "2026-12-18T01:00:00.000Z",
+      "source": "クラウドWatch",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2165358.html",
+      "summary": [
+        "キヤノンITソリューションズ株式会社（以下、キヤノンITS）は16日、クラウド型のアプリケーション開発プラットフォーム「WebPerformer-NX」について、生成AIの知見や技…",
+        "",
+        ""
+      ],
+      "salesAngle": "「アプリ」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「キヤノンITS、アプリ開発プラットフォーム「WebPerformer-NX」でシ…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1isfycd",
+      "title": "「EoLフレームワークの脆弱性を4年放置」 タイムズ679万件情報漏えいの裏側",
+      "originalTitle": "「EoLフレームワークの脆弱性を4年放置」 タイムズ679万件情報漏えいの裏側",
+      "category": "security",
+      "publishedAt": "2026-12-17T23:30:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news051.html",
+      "summary": [
+        "個人情報保護委員会は、約679万人分の個人データの情報漏えいを引き起こしたパーク24とタイムズモビリティに指導を行った。",
+        "サポート終了したフレームワークの脆弱性に気付いていながら4年間放置していた実態や、身分証画像を退会後7年間保存していた理由が判明した。",
+        ""
+      ],
+      "salesAngle": "「脆弱性」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「「EoLフレームワークの脆弱性を4年放置」 タイムズ679万件情報漏えいの裏側というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a3s3knu",
+      "title": "AIによるサイバー攻撃が深刻化 11分でゼロデイを発見し悪用",
+      "originalTitle": "AIによるサイバー攻撃が深刻化 11分でゼロデイを発見し悪用",
+      "category": "security",
+      "publishedAt": "2026-12-17T22:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100113/120900201/",
+      "summary": [
+        "AI（人工知能）エージェントを使ったとみられるサイバー攻撃が相次いでいる。",
+        "未知の脆弱性（ゼロデイ脆弱性）を突いた事例も確認された。",
+        "米アマゾン・ウェブ・サービス（AWS）によると、攻撃対象としたアプリケーションの調査開始からゼロデイ脆弱性の発見・悪用までわずか11分だったという。"
+      ],
+      "salesAngle": "「サイバー」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「AIによるサイバー攻撃が深刻化 11分でゼロデイを発見し悪用というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1eu7d18",
+      "title": "最先端AIによるサイバー攻撃 非常時は通信サービス停止も",
+      "originalTitle": "最先端AIによるサイバー攻撃 非常時は通信サービス停止も",
+      "category": "security",
+      "publishedAt": "2026-12-17T22:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100110/121100193/",
+      "summary": [
+        "通信事業者における大規模セキュリティーインシデントの発生を踏まえ、総務省は対策や規制の在り方を検討する有識者会議を開催している。",
+        "議論に先立って事業者へのヒアリングを実施しており、KDDIとNTTの説明が興味深かったので紹介したい。",
+        ""
+      ],
+      "salesAngle": "「サイバー」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「最先端AIによるサイバー攻撃 非常時は通信サービス停止もというニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1pwuzas",
+      "title": "富士通、AIでSAPシステムの各工程を高度化するデリバリーモデルを1月から提供へ",
+      "originalTitle": "富士通、AIでSAPシステムの各工程を高度化するデリバリーモデルを1月から提供へ",
+      "category": "app",
+      "publishedAt": "2026-12-17T06:30:00.000Z",
+      "source": "ZDNET Japan",
+      "url": "https://japan.zdnet.com/article/35256531/",
+      "summary": [
+        "富士通は、AIエージェントでSAPシステムの要件定義から設計・開発、テスト、運用・保守までの各工程を高度化する新たなデリバリーモデル「AI-Driven SAP Delivery」…",
+        "",
+        ""
+      ],
+      "salesAngle": "「SAP」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「富士通、AIでSAPシステムの各工程を高度化するデリバリーモデルを1月から提供へというニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1tfida9",
+      "title": "AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった Anthropicが指摘する“真の元凶”",
+      "originalTitle": "AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった Anthropicが指摘する“真の元凶”",
+      "category": "ai",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "source": "ITmedia エンタープライズ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html",
+      "summary": [
+        "企業のAIエージェント開発が遅れるとき、エージェント自体の構築の難しさが原因になることは少ないとAnthropicはみている。",
+        "同社で顧客の導入を支援するエンジニア15人のうち14人が、同じ問題を挙げた。",
+        ""
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった Anthropi…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
     {
       "id": "a1khzuu7",
       "title": "PR： レッドハットの研修で磨く、野村総合研究所・若手テクニカルエンジニアの基礎力",
@@ -301,60 +409,6 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a1fgq9a4",
-      "title": "なぜAIエージェントにはテストだけでは足りないのか？ AWSが「Lean 4」で18件の“隠れたバグ”を発見",
-      "originalTitle": "なぜAIエージェントにはテストだけでは足りないのか？ AWSが「Lean 4」で18件の“隠れたバグ”を発見",
-      "category": "ai",
-      "publishedAt": "2026-12-14T23:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news033.html",
-      "summary": [
-        "AWSは、AIエージェント「Kiro」が自身のコードを「Lean 4」でモデル化し、定理を自動証明する仕組みを公開した。",
-        "26個の関数で70件の性質を証明し、単体テストでは見つけにくい18件のバグを発見した。",
-        ""
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「なぜAIエージェントにはテストだけでは足りないのか？ AWSが「Lean 4」で…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1vq2tx9",
-      "title": "不正アクセスで停止中の「お名前.com」「ConoHa」レンタルサーバ順次再開へ 新環境に復元 データ侵害の有無は調査中",
-      "originalTitle": "不正アクセスで停止中の「お名前.com」「ConoHa」レンタルサーバ順次再開へ 新環境に復元 データ侵害の有無は調査中",
-      "category": "security",
-      "publishedAt": "2026-12-14T22:08:49.000Z",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004026/",
-      "summary": [
-        "不正アクセスの影響を受けた可能性のあるサーバ環境は使わず、新たに構築したサーバ環境にデータを復元し、安全性を確認したうえで再開する。",
-        "",
-        ""
-      ],
-      "salesAngle": "「不正アクセス」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「不正アクセスで停止中の「お名前.com」「ConoHa」レンタルサーバ順次再開へ…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a10zp7nt",
-      "title": "AI攻撃は「数分」で認証情報を奪う Googleが挙げる4つのリスクとは",
-      "originalTitle": "AI攻撃は「数分」で認証情報を奪う Googleが挙げる4つのリスクとは",
-      "category": "security",
-      "publishedAt": "2026-12-14T22:00:00.000Z",
-      "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news072.html",
-      "summary": [
-        "Google Cloudによると、AIエージェントを使う攻撃では、偵察から認証情報の収集までにかかる時間が数日から数分に縮まった。",
-        "Google Cloudは、アカウント乗っ取りにつながるリスクを4つに分類し、優先すべき対策を公開した。",
-        "同社が挙げる4つのリスクとは何か。"
-      ],
-      "salesAngle": "「攻撃」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「AI攻撃は「数分」で認証情報を奪う Googleが挙げる4つのリスクとはというニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
       "id": "am5f5hw",
       "title": "「用途によりAIインフラが分散化」「耐量子計算機暗号の積極的な導入」など、Akamaiが2027年のクラウドおよびセキュリティに関する予測を発表",
       "originalTitle": "「用途によりAIインフラが分散化」「耐量子計算機暗号の積極的な導入」など、Akamaiが2027年のクラウドおよびセキュリティに関する予測を発表",
@@ -369,24 +423,6 @@
       ],
       "salesAngle": "「クラウド」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
       "talkLine": "「「用途によりAIインフラが分散化」「耐量子計算機暗号の積極的な導入」など、Aka…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1vq2tuo",
-      "title": "「カクヤス」通販サイトに不正アクセス、129万件分の個人情報漏えい 「7月のセキュリティテストで発見されなかった不備」突かれ",
-      "originalTitle": "「カクヤス」通販サイトに不正アクセス、129万件分の個人情報漏えい 「7月のセキュリティテストで発見されなかった不備」突かれ",
-      "category": "security",
-      "publishedAt": "2026-12-14T21:06:30.000Z",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004023/",
-      "summary": [
-        "システムのプログラムの不備を悪用された。",
-        "システムは「充分なセキュリティ対策」を施しており、7月には詳細なセキュリティテストをしていたが、その際、今回悪用された不備は発見されなかったという。",
-        ""
-      ],
-      "salesAngle": "「セキュリティ」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「「カクヤス」通販サイトに不正アクセス、129万件分の個人情報漏えい 「7月のセキ…というニュース、ご覧になりましたか」",
       "importance": 5,
       "summarizedBy": "extract"
     },
@@ -441,42 +477,6 @@
       ],
       "salesAngle": "「Azure」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
       "talkLine": "「Microsoft Azureの大規模障害、約11時間で復旧 根本原因は引き続き…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "aah6dkx",
-      "title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱 どう統制する？",
-      "originalTitle": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱 どう統制する？",
-      "category": "ai",
-      "publishedAt": "2026-12-14T05:20:00.000Z",
-      "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
-      "summary": [
-        "マルチベンダーのAIエージェント活用にはガバナンスが十分に効いていることが大前提だ。",
-        "権限逸脱や情報漏えい、予算超過などの「新たな経営リスク」を防ぐためにどうすればよいか。",
-        "アクセンチュアのAI事業責任者である保科学世氏に聞いてみた。"
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱 どう統制…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a19mdgzf",
-      "title": "テスト・CIで「問題なし」でもAI生成コードに潜む5つの脆弱性 全プルリク必須の8つのチェック手法とは",
-      "originalTitle": "テスト・CIで「問題なし」でもAI生成コードに潜む5つの脆弱性 全プルリク必須の8つのチェック手法とは",
-      "category": "ai",
-      "publishedAt": "2026-12-14T03:45:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news024.html",
-      "summary": [
-        "Aikido Securityは、AIエージェントが生成したコードに対するプルリクエストの自動チェック手法を公開した。",
-        "テスト・CIを通過する品質問題や脆弱性を防ぐ「8つの必須チェック」を解説している。",
-        ""
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「テスト・CIで「問題なし」でもAI生成コードに潜む5つの脆弱性 全プルリク必須の…というニュース、ご覧になりましたか」",
       "importance": 5,
       "summarizedBy": "extract"
     }
