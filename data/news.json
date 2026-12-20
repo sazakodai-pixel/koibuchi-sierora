@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-19",
-  "generatedAt": "2026-12-19T01:03:35.360Z",
+  "editionDate": "2026-12-20",
+  "generatedAt": "2026-12-20T00:33:39.138Z",
   "sources": [
     {
       "name": "ITmedia NEWS",
@@ -40,7 +40,7 @@
     },
     {
       "name": "The Register",
-      "ok": true
+      "ok": false
     },
     {
       "name": "TechCrunch Enterprise",
@@ -48,6 +48,24 @@
     }
   ],
   "articles": [
+    {
+      "id": "a1cbdhlo",
+      "title": "1Password、不正アクセスの調査結果を公表 偽の採用面接が発端、保管庫の流出なし",
+      "originalTitle": "1Password、不正アクセスの調査結果を公表 偽の採用面接が発端、保管庫の流出なし",
+      "category": "security",
+      "publishedAt": "2026-12-19T09:56:09.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
+      "summary": [
+        "「1Password」を手掛けるAgileBitsは、11月の不正アクセスに関する調査結果を公表した。",
+        "LinkedInでの偽の採用面接を装う攻撃が発端で、GitHubトークンを悪用して一部顧客の氏名やメールアドレスなどが流出した。",
+        "AI支援の可能性も指摘する一方、暗号化された保管庫やパスワードへの影響はないとしている。"
+      ],
+      "salesAngle": "「不正アクセス」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「1Password、不正アクセスの調査結果を公表 偽の採用面接が発端、保管庫の流…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
     {
       "id": "a1lx1jt8",
       "title": "VMware製品にKubernetes由来のクリティカル脆弱性 - 回避策を案内",
@@ -265,24 +283,6 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a1lx1j3e",
-      "title": "「Barracuda ESG」に脆弱性、悪用も確認 - 修正や侵害調査を",
-      "originalTitle": "「Barracuda ESG」に脆弱性、悪用も確認 - 修正や侵害調査を",
-      "category": "security",
-      "publishedAt": "2026-12-17T04:29:36.000Z",
-      "source": "Security NEXT",
-      "url": "https://www.security-next.com/194356",
-      "summary": [
-        "メールセキュリティ製品「Barracuda Email Security Gateway（ESG）」に深刻な脆弱性が判明した。",
-        "すでに脆弱性が悪用されており、root権限の取得やログの削除が確認されている。",
-        ""
-      ],
-      "salesAngle": "「脆弱性」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「「Barracuda ESG」に脆弱性、悪用も確認 - 修正や侵害調査をというニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
       "id": "a1khzuu7",
       "title": "PR： レッドハットの研修で磨く、野村総合研究所・若手テクニカルエンジニアの基礎力",
       "originalTitle": "PR： レッドハットの研修で磨く、野村総合研究所・若手テクニカルエンジニアの基礎力",
@@ -409,21 +409,21 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a1qve9l2",
-      "title": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘 Anthropic、OpenAI、Metaが対処",
-      "originalTitle": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘 Anthropic、OpenAI、Metaが対処",
+      "id": "aclfd0w",
+      "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
+      "originalTitle": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
       "category": "ai",
-      "publishedAt": "2026-12-15T22:37:30.000Z",
+      "publishedAt": "2026-12-19T22:32:15.000Z",
       "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
       "summary": [
-        "Anthropicは、ロシアの組織がClaudeなどを悪用し、偽の求人で外国人をロシア軍に勧誘していたと発表した。",
-        "SNS広告で非戦闘職を装って応募者を募り、監視アプリを導入させていたという。",
-        "OpenAIとMetaも関連活動を調査・停止し、Metaは約1400件のアカウントなどを削除した。"
+        "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。",
+        "一方、社内研究用モデルは対象外とする。",
+        "安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。"
       ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘 Anthropic、Op…というニュース、ご覧になりましたか」",
-      "importance": 5,
+      "salesAngle": "「LLM」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り…というニュース、ご覧になりましたか」",
+      "importance": 4,
       "summarizedBy": "extract"
     },
     {
