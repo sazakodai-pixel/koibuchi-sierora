@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-20",
-  "generatedAt": "2026-12-20T00:33:39.138Z",
+  "editionDate": "2026-12-21",
+  "generatedAt": "2026-12-21T00:57:38.734Z",
   "sources": [
     {
       "name": "ITmedia NEWS",
@@ -40,7 +40,7 @@
     },
     {
       "name": "The Register",
-      "ok": false
+      "ok": true
     },
     {
       "name": "TechCrunch Enterprise",
@@ -48,6 +48,78 @@
     }
   ],
   "articles": [
+    {
+      "id": "az0y7dm",
+      "title": "基幹系刷新を巡る9年の係争が決着 ベンダーの責任増加も賠償金は減額",
+      "originalTitle": "基幹系刷新を巡る9年の係争が決着 ベンダーの責任増加も賠償金は減額",
+      "category": "app",
+      "publishedAt": "2026-12-20T22:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020600011/121100221/",
+      "summary": [
+        "システム開発遅延の責任を巡り、京都市とITベンダーが互いを訴えた裁判。",
+        "24年2月の一審判決、26年9月の二審判決を経て約9年に及ぶ争いが決着した。",
+        "京都市とITベンダーのシステムズの責任割合は一審判決で「5対5」だったが、二審判決ではマネジメント義務を重く見てベンダー側の帰責性を6割とした。"
+      ],
+      "salesAngle": "「刷新」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「基幹系刷新を巡る9年の係争が決着 ベンダーの責任増加も賠償金は減額というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "afzhlj7",
+      "title": "セキュリティ企業17社の2027年予測総まとめ 次の脅威は「攻撃されていないAIエージェント」か",
+      "originalTitle": "セキュリティ企業17社の2027年予測総まとめ 次の脅威は「攻撃されていないAIエージェント」か",
+      "category": "ai",
+      "publishedAt": "2026-12-20T22:00:00.000Z",
+      "source": "ITmedia エンタープライズ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/21/news027.html",
+      "summary": [
+        "セキュリティベンダー17社の2027年予測を比較すると、12社が同じ論点を挙げていた。",
+        "一方で、対策の評価や脅威の主因では見解が割れている。",
+        "各社の予測はどこで重なり、どこで分かれたのか。"
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「セキュリティ企業17社の2027年予測総まとめ 次の脅威は「攻撃されていないAI…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "ab56c5y",
+      "title": "OpenAI「1強」変化、競争激化 生成AIの業界地図",
+      "originalTitle": "OpenAI「1強」変化、競争激化 生成AIの業界地図",
+      "category": "ai",
+      "publishedAt": "2026-12-20T20:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03852/121400003/",
+      "summary": [
+        "生成AIの競争軸は、モデル性能からAI（人工知能）エージェントや検索、開発支援などの実利用へと広がりつつある。",
+        "ビッグテックがそれぞれの強みを武器に覇権争いを繰り広げるなか、日本企業も独自モデル開発やモデルの開発にとどまらない基盤整備を急ぐ。",
+        ""
+      ],
+      "salesAngle": "「生成AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「OpenAI「1強」変化、競争激化 生成AIの業界地図というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1ti9mcn",
+      "title": "未曽有の情報漏洩が相次ぐ、脆弱性の嵐も AIが変えたセキュリティーの常識",
+      "originalTitle": "未曽有の情報漏洩が相次ぐ、脆弱性の嵐も AIが変えたセキュリティーの常識",
+      "category": "security",
+      "publishedAt": "2026-12-20T20:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03828/121100006/",
+      "summary": [
+        "フロンティアAIが出現し、ソフトウエアの脆弱性を次々と発見している。",
+        "サイバー攻撃による情報漏洩も相次いでいる。",
+        "2026年は、AIがサイバー攻撃を大きく変えた年として記憶されるだろう。"
+      ],
+      "salesAngle": "「セキュリティ」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「未曽有の情報漏洩が相次ぐ、脆弱性の嵐も AIが変えたセキュリティーの常識というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
     {
       "id": "a1cbdhlo",
       "title": "1Password、不正アクセスの調査結果を公表 偽の採用面接が発端、保管庫の流出なし",
@@ -229,24 +301,6 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a1m0q8o3",
-      "title": "伊藤忠テクノソリューションズのクラウドサービスで認証情報漏えい 顧客システムに侵入試みた形跡も",
-      "originalTitle": "伊藤忠テクノソリューションズのクラウドサービスで認証情報漏えい 顧客システムに侵入試みた形跡も",
-      "category": "security",
-      "publishedAt": "2026-12-17T09:48:23.000Z",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004154/",
-      "summary": [
-        "伊藤忠テクノソリューションズのクラウドサービス「StageCrew」で認証情報の一部が漏えいした。",
-        "同じIPアドレスから契約企業の別のシステムにも侵入の試みがあり、同社は14日、サービスを全面停止した。",
-        ""
-      ],
-      "salesAngle": "「情報漏え」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「伊藤忠テクノソリューションズのクラウドサービスで認証情報漏えい 顧客システムに侵…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
       "id": "a1pwuzas",
       "title": "富士通、AIでSAPシステムの各工程を高度化するデリバリーモデルを1月から提供へ",
       "originalTitle": "富士通、AIでSAPシステムの各工程を高度化するデリバリーモデルを1月から提供へ",
@@ -301,182 +355,128 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "ane4lfm",
-      "title": "NRI、生成AIゲートウェイ「LiteLLM」の商用ライセンスと日本語サポートを提供 自社サービスへの組み込みも推進",
-      "originalTitle": "NRI、生成AIゲートウェイ「LiteLLM」の商用ライセンスと日本語サポートを提供 自社サービスへの組み込みも推進",
-      "category": "ai",
-      "publishedAt": "2026-12-16T23:30:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2165307.html",
+      "id": "a1lx1jvr",
+      "title": "プロキシサーバ「Apache Traffic Server」が複数脆弱性を修正",
+      "originalTitle": "プロキシサーバ「Apache Traffic Server」が複数脆弱性を修正",
+      "category": "infra",
+      "publishedAt": "2026-12-20T23:33:06.000Z",
+      "source": "Security NEXT",
+      "url": "https://www.security-next.com/194474",
       "summary": [
-        "株式会社野村総合研究所（以下、NRI）は16日、米BerriAI（ベリーエーアイ）の生成AIゲートウェイ「LiteLLM（ライトエルエルエム）」の商用ライセンスの取り扱いと日本語に…",
-        "あわせて、自社の生成AI関連サービスに「LiteLLM」を順次組み込み、複数の大規模言語モデル（LLM）を安全に活用するためのセキュリティとAIガバナンスの強化を支援する。",
-        ""
-      ],
-      "salesAngle": "「生成AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「NRI、生成AIゲートウェイ「LiteLLM」の商用ライセンスと日本語サポートを…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a124altd",
-      "title": "富士通、SAPシステムの要件定義から設計・開発、運用・保守までの各工程を高度化する「AI-Driven SAP Deliveryモデル」",
-      "originalTitle": "富士通、SAPシステムの要件定義から設計・開発、運用・保守までの各工程を高度化する「AI-Driven SAP Deliveryモデル」",
-      "category": "app",
-      "publishedAt": "2026-12-16T23:00:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2165281.html",
-      "summary": [
-        "富士通株式会社は16日、デリバリー領域で開発・活用しているAIエージェント群とSAPが提供するAI機能を組み合わせ、SAPシステムの要件定義から設計・開発、テスト、運用・保守までの…",
+        "プロキシサーバ「Apache Traffic Server」の開発チームは、アップデートをリリースし、複数の脆弱性に対応した。",
         "",
         ""
       ],
-      "salesAngle": "「SAP」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「富士通、SAPシステムの要件定義から設計・開発、運用・保守までの各工程を高度化す…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "avsemig",
-      "title": "対話と交流で伸びるサイバーエージェントのエンジニア、成長する人材の実像",
-      "originalTitle": "対話と交流で伸びるサイバーエージェントのエンジニア、成長する人材の実像",
-      "category": "ai",
-      "publishedAt": "2026-12-16T20:00:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03830/120700005/",
-      "summary": [
-        "生成AI（人工知能）が普及しIT業界全体の仕事も大きく変わりつつあるものの、ITエンジニアが自らの成長速度を落とす理由にはならない。",
-        "企業が用意する環境や制度を生かしながら、AI時代に成長するエンジニアとはどのような人材なのか。",
-        ""
-      ],
-      "salesAngle": "「エージェント」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「対話と交流で伸びるサイバーエージェントのエンジニア、成長する人材の実像というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "ajt0l1a",
-      "title": "AIガバナンスを整備している企業は4割止まり Gartner調査で判明した「最大の障壁」",
-      "originalTitle": "AIガバナンスを整備している企業は4割止まり Gartner調査で判明した「最大の障壁」",
-      "category": "industry",
-      "publishedAt": "2026-12-16T07:00:00.000Z",
-      "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
-      "summary": [
-        "業務でAIを利用する組織は92％に達する一方、正式なAIガバナンスのフレームワークを整備した組織は41％にとどまることがGartnerの調査で分かった。",
-        "実効性のあるガバナンスを阻む最大の障壁として、組織の44％が挙げたのは技術以外の要素だった。",
-        ""
-      ],
-      "salesAngle": "「調査」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
-      "talkLine": "「AIガバナンスを整備している企業は4割止まり Gartner調査で判明した「最大…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1pwud8u",
-      "title": "NTN、ERP刷新にあわせてデータ基盤を整備--「SAP Business Data Cloud」に移行",
-      "originalTitle": "NTN、ERP刷新にあわせてデータ基盤を整備--「SAP Business Data Cloud」に移行",
-      "category": "app",
-      "publishedAt": "2026-12-16T05:00:00.000Z",
-      "source": "ZDNET Japan",
-      "url": "https://japan.zdnet.com/article/35256449/",
-      "summary": [
-        "NTNはERP刷新にあわせて、「SAP Business Warehouse」から「SAP Business Data Cloud」への移行による構造化、非構造化データ活用基盤の高…",
-        "",
-        ""
-      ],
-      "salesAngle": "「ERP」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「NTN、ERP刷新にあわせてデータ基盤を整備--「SAP Business Da…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1nob5js",
-      "title": "AI駆動開発で最も希少な資源は“人の注意力” 数億行のWindows/Azureコード移行の裏側をMicrosoftが明かす",
-      "originalTitle": "AI駆動開発で最も希少な資源は“人の注意力” 数億行のWindows/Azureコード移行の裏側をMicrosoftが明かす",
-      "category": "app",
-      "publishedAt": "2026-12-16T03:45:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news047.html",
-      "summary": [
-        "Microsoftは、AIエージェントを使って「Windows」や「Azure」などの大規模なコードベースを移行、モダナイズする取り組みを紹介した。",
-        "コードの生成は容易になった一方、「エージェントが数億行に加えた変更を信頼できるかどうかを確かめることが課題になった」として、静的解析、テスト、形式検証を組み合わせているという。",
-        ""
-      ],
-      "salesAngle": "「開発」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「AI駆動開発で最も希少な資源は“人の注意力” 数億行のWindows/Azure…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "aclfd0w",
-      "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
-      "originalTitle": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
-      "category": "ai",
-      "publishedAt": "2026-12-19T22:32:15.000Z",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
-      "summary": [
-        "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。",
-        "一方、社内研究用モデルは対象外とする。",
-        "安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。"
-      ],
-      "salesAngle": "「LLM」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り…というニュース、ご覧になりましたか」",
+      "salesAngle": "「サーバ」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「プロキシサーバ「Apache Traffic Server」が複数脆弱性を修正というニュース、ご覧になりましたか」",
       "importance": 4,
       "summarizedBy": "extract"
     },
     {
-      "id": "alwiiff",
-      "title": "NTTデータビジネスブレインズ、ノーコード・クラウドデータベース「Slopebase」に帳票設計などに向けた新機能を追加",
-      "originalTitle": "NTTデータビジネスブレインズ、ノーコード・クラウドデータベース「Slopebase」に帳票設計などに向けた新機能を追加",
-      "category": "infra",
-      "publishedAt": "2026-12-17T23:00:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2165430.html",
+      "id": "a1pwuzho",
+      "title": "AI時代のセキュリティ対策で鍵を握る「FDE」という考え方",
+      "originalTitle": "AI時代のセキュリティ対策で鍵を握る「FDE」という考え方",
+      "category": "ai",
+      "publishedAt": "2026-12-20T22:00:00.000Z",
+      "source": "ZDNET Japan",
+      "url": "https://japan.zdnet.com/article/35256539/",
       "summary": [
-        "株式会社NTTデータビジネスブレインズは16日、ノーコード・クラウドデータベース「Slopebase」に、サブレコード、関数、PDF出力、サマリ、タスク、ゲストの6つの新機能を追加…",
-        "",
+        "システム開発において「Forward Deployed Engineer」（FDE）という職種が注目を集めている。",
+        "生成AIの普及を背景に、この考え方はセキュリティ分野にも広がりつつある。",
+        "専門家が企業と一体となって取り組む新しいセキュリティ対策に関する記事をまとめた。"
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「AI時代のセキュリティ対策で鍵を握る「FDE」という考え方というニュース、ご覧になりましたか」",
+      "importance": 4,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1xyz9bb",
+      "title": "ChatGPTに“画面”を取られても構わない Oracleが主戦場を「実行」に移す理由",
+      "originalTitle": "ChatGPTに“画面”を取られても構わない Oracleが主戦場を「実行」に移す理由",
+      "category": "ai",
+      "publishedAt": "2026-12-20T22:00:00.000Z",
+      "source": "ITmedia エンタープライズ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/21/news012.html",
+      "summary": [
+        "ChatGPTやClaudeが仕事の入り口になれば、業務アプリケーションは裏方に回るのか。",
+        "Oracleでアプリケーション開発を率いるナタリア・レイチェルソン氏は「入り口争いには加わらない」と話す。",
+        "差別化の鍵に挙げたのは、LLMに実行まで任せない実行基盤「Fusion Claw」だ。"
+      ],
+      "salesAngle": "「ChatGPT」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「ChatGPTに“画面”を取られても構わない Oracleが主戦場を「実行」に移…というニュース、ご覧になりましたか」",
+      "importance": 4,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1w6b34p",
+      "title": "Microsoft 365でも起きた長時間障害、クラウドPBXのバックアップは「クラウドPBX」で",
+      "originalTitle": "Microsoft 365でも起きた長時間障害、クラウドPBXのバックアップは「クラウドPBX」で",
+      "category": "infra",
+      "publishedAt": "2026-12-20T20:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news008.html",
+      "summary": [
+        "世界的なクラウドサービスでも長時間障害を起こすことがあるのだ、と2026年11月に発生したMicrosoft365の障害で思い知らされた。",
+        "このような障害に対して、クラウドPBXはどのような対策を取るべきだろうか。",
         ""
       ],
       "salesAngle": "「クラウド」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「NTTデータビジネスブレインズ、ノーコード・クラウドデータベース「Slopeba…というニュース、ご覧になりましたか」",
+      "talkLine": "「Microsoft 365でも起きた長時間障害、クラウドPBXのバックアップは「…というニュース、ご覧になりましたか」",
       "importance": 4,
       "summarizedBy": "extract"
     },
     {
-      "id": "a9gqnd3",
-      "title": "JAICデジタルダイナミック、福島県双葉町の分散型AIデータセンターが竣工",
-      "originalTitle": "JAICデジタルダイナミック、福島県双葉町の分散型AIデータセンターが竣工",
-      "category": "infra",
-      "publishedAt": "2026-12-17T07:16:55.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2165632.html",
+      "id": "a1w8zbiy",
+      "title": "AIエージェント開発が「万年PoC」止まり、本格運用に進めるにはどうするか",
+      "originalTitle": "AIエージェント開発が「万年PoC」止まり、本格運用に進めるにはどうするか",
+      "category": "ai",
+      "publishedAt": "2026-12-20T20:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03553/120800006/",
       "summary": [
-        "株式会社イオレは16日、同社の戦略的パートナーであるデジタルダイナミック株式会社と日本アジア投資株式会社グループ（以下、JAICグループ）との合弁会社、JAICデジタルダイナミック…",
-        "同施設では、12月末から順次GPUサーバーの設置・稼働を開始する予定。",
+        "生成AIを使ったPoC（概念の実証）が多くの企業で進んでいる一方で、本格的な導入に移れない、いわば「検証地獄」「万年PoC」のような状況も多々起きているのが現状だ。",
+        "既存の業務が成立している大企業の中では、本格的にAIエージェントを使った業務変革が進みきっていない現状がある。",
         ""
       ],
-      "salesAngle": "「データセンター」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「JAICデジタルダイナミック、福島県双葉町の分散型AIデータセンターが竣工というニュース、ご覧になりましたか」",
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「AIエージェント開発が「万年PoC」止まり、本格運用に進めるにはどうするかというニュース、ご覧になりましたか」",
       "importance": 4,
       "summarizedBy": "extract"
     },
     {
-      "id": "ayi5ye5",
-      "title": "IT予算増額分の4割、値上げで“消える” サプライヤーに確認すべき2つのポイント",
-      "originalTitle": "IT予算増額分の4割、値上げで“消える” サプライヤーに確認すべき2つのポイント",
+      "id": "a1jt150h",
+      "title": "NEC、Cloudbaseと協業し国産CNAPP製品「Cloudbase」を販売 導入支援および一次保守窓口を含む技術サポートも提供",
+      "originalTitle": "NEC、Cloudbaseと協業し国産CNAPP製品「Cloudbase」を販売 導入支援および一次保守窓口を含む技術サポートも提供",
       "category": "industry",
-      "publishedAt": "2026-12-18T23:00:00.000Z",
-      "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/19/news002.html",
+      "publishedAt": "2026-12-20T23:30:00.000Z",
+      "source": "クラウドWatch",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2165748.html",
       "summary": [
-        "2027年のIT予算を大幅に増やす企業では、増額分の約40％がハードウェアやソフトウェア、クラウドサービスの価格上昇に充てられる。",
-        "IDCが調査結果を発表し、見積もりの内訳とAI提案の条件をサプライヤーに確認するようITリーダーに促している。",
+        "Cloudbase株式会社は17日、日本電気株式会社（以下、NEC）およびNECセキュリティ株式会社と協業し、両社を通じて自社の国産クラウドセキュリティプラットフォーム「Cloud…",
+        "",
         ""
       ],
-      "salesAngle": "「調査」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
-      "talkLine": "「IT予算増額分の4割、値上げで“消える” サプライヤーに確認すべき2つのポイントというニュース、ご覧になりましたか」",
+      "salesAngle": "「NEC」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
+      "talkLine": "「NEC、Cloudbaseと協業し国産CNAPP製品「Cloudbase」を販売…というニュース、ご覧になりましたか」",
+      "importance": 3,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "aefl458",
+      "title": "巨額IT投資を調査、1000億円超が2件",
+      "originalTitle": "巨額IT投資を調査、1000億円超が2件",
+      "category": "industry",
+      "publishedAt": "2026-12-20T22:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020600014/121400241/",
+      "summary": [
+        "投資予定額が50億円以上のIT関連プロジェクトが約60件ある――。",
+        "公開された有価証券報告書の設備投資計画を複数年分調べたところ、投資予定額は合計1兆2000億円を超えた。",
+        "有報で確認できた1000億円超は2件で、いずれも金融の案件だった。"
+      ],
+      "salesAngle": "「IT投資」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
+      "talkLine": "「巨額IT投資を調査、1000億円超が2件というニュース、ご覧になりましたか」",
       "importance": 3,
       "summarizedBy": "extract"
     }
