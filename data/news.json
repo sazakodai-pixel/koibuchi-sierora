@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-21",
-  "generatedAt": "2026-12-21T00:57:38.734Z",
+  "editionDate": "2026-12-22",
+  "generatedAt": "2026-12-22T03:05:21.577Z",
   "sources": [
     {
       "name": "ITmedia NEWS",
@@ -49,20 +49,164 @@
   ],
   "articles": [
     {
-      "id": "az0y7dm",
-      "title": "基幹系刷新を巡る9年の係争が決着 ベンダーの責任増加も賠償金は減額",
-      "originalTitle": "基幹系刷新を巡る9年の係争が決着 ベンダーの責任増加も賠償金は減額",
-      "category": "app",
-      "publishedAt": "2026-12-20T22:00:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020600011/121100221/",
+      "id": "a1a2nfbz",
+      "title": "「説明できないAIは使えない」 クラウドストライク、2027年のサイバーセキュリティ業界予測を発表",
+      "originalTitle": "「説明できないAIは使えない」 クラウドストライク、2027年のサイバーセキュリティ業界予測を発表",
+      "category": "security",
+      "publishedAt": "2026-12-22T02:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news045.html",
       "summary": [
-        "システム開発遅延の責任を巡り、京都市とITベンダーが互いを訴えた裁判。",
-        "24年2月の一審判決、26年9月の二審判決を経て約9年に及ぶ争いが決着した。",
-        "京都市とITベンダーのシステムズの責任割合は一審判決で「5対5」だったが、二審判決ではマネジメント義務を重く見てベンダー側の帰責性を6割とした。"
+        "クラウドストライクは、2027年のサイバーセキュリティ業界予測を発表した。",
+        "特にAIの領域で、説明可能性や投資効果、サイバー脅威が本格化する見込みだ。",
+        "従来の防御や監査の考え方を揺さぶられる時代に企業はAIにどこまで任せ、何を管理すべきなのか。"
+      ],
+      "salesAngle": "「セキュリティ」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「「説明できないAIは使えない」 クラウドストライク、2027年のサイバーセキュリ…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "awte0aj",
+      "title": "ロッテがGoogle Cloudで「AIアプリ内製化」、“50人分の工数削減”をどう実現するのか？",
+      "originalTitle": "ロッテがGoogle Cloudで「AIアプリ内製化」、“50人分の工数削減”をどう実現するのか？",
+      "category": "infra",
+      "publishedAt": "2026-12-22T00:45:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news038.html",
+      "summary": [
+        "日々の書類作成や確認作業に追われて、本来の研究開発に時間を割けない――。",
+        "こうした状況を変えようと、ロッテはAIアプリケーションの内製開発に踏み切った。",
+        "その進め方を探る。"
+      ],
+      "salesAngle": "「Google Cloud」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「ロッテがGoogle Cloudで「AIアプリ内製化」、“50人分の工数削減”を…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a2w2720",
+      "title": "OpenAI、新AIモデル「GPT-Ada」発表 半導体設計から宇宙物理学、3Dゲーム開発まで",
+      "originalTitle": "OpenAI、新AIモデル「GPT-Ada」発表 半導体設計から宇宙物理学、3Dゲーム開発まで",
+      "category": "ai",
+      "publishedAt": "2026-12-21T23:48:55.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004269/",
+      "summary": [
+        "OpenAIは、「OpenAI Voyager」第1弾の新AIモデル「GPT-Ada」を発表した。",
+        "半導体設計やソフト開発、ロボット制御、3Dゲーム制作、物理学研究などで高い性能を示し、複数分野で「GPT-6.3 Astra」を上回る。",
+        "現時点では一般公開せず、審査を通過した企業や研究機関に限定提供する。"
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「OpenAI、新AIモデル「GPT-Ada」発表 半導体設計から宇宙物理学、3D…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "axafmoq",
+      "title": "ジョブ失敗を「30秒」で修正 1Password、サイバー攻撃被害の詳細な技術分析を公開",
+      "originalTitle": "ジョブ失敗を「30秒」で修正 1Password、サイバー攻撃被害の詳細な技術分析を公開",
+      "category": "security",
+      "publishedAt": "2026-12-21T22:45:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news039.html",
+      "summary": [
+        "パスワード管理サービスの1Passwordは、2026年11月に発生したセキュリティ侵害について、詳細な技術分析を公開した。",
+        "偽の採用面接を起点にGitHub経由で本番環境へ不正コードが展開され一部情報が流出したが、保管庫データや暗号鍵は瀬戸際で防いだとされている。",
+        "秒単位で進行する攻撃の流れを追う。"
+      ],
+      "salesAngle": "「サイバー」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「ジョブ失敗を「30秒」で修正 1Password、サイバー攻撃被害の詳細な技術分…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1pwvkyy",
+      "title": "伝統的SIモデルへの挑戦--NEC子会社AIネイティブファクトリーが目指すシステム開発の「工場化」",
+      "originalTitle": "伝統的SIモデルへの挑戦--NEC子会社AIネイティブファクトリーが目指すシステム開発の「工場化」",
+      "category": "app",
+      "publishedAt": "2026-12-21T22:00:00.000Z",
+      "source": "ZDNET Japan",
+      "url": "https://japan.zdnet.com/article/35256618/",
+      "summary": [
+        "NECがシステム開発の抜本的な構造改革に乗り出した。",
+        "中核を担うのはAIネイティブファクトリー。",
+        "人月ビジネスからの脱却を目指し、AIを前提とした開発手法を確立し、グループ全体に広げて、定着させようとしている。"
+      ],
+      "salesAngle": "「開発」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「伝統的SIモデルへの挑戦--NEC子会社AIネイティブファクトリーが目指すシステ…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "aja9pxy",
+      "title": "基幹系をクラウド上で刷新 無停止でアプリ更新を可能に",
+      "originalTitle": "基幹系をクラウド上で刷新 無停止でアプリ更新を可能に",
+      "category": "app",
+      "publishedAt": "2026-12-21T22:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020600004/121400224/",
+      "summary": [
+        "2026年7月、調査事業を担う基幹系システムを刷新しクラウドで稼働させた。",
+        "改修範囲をシステム基盤に絞り込み、クラウドに最適化した改修と移行を1年で完遂。",
+        "人手で行っていた処理能力の増減や新機能リリースなどの運用作業を自動化した。"
       ],
       "salesAngle": "「刷新」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「基幹系刷新を巡る9年の係争が決着 ベンダーの責任増加も賠償金は減額というニュース、ご覧になりましたか」",
+      "talkLine": "「基幹系をクラウド上で刷新 無停止でアプリ更新を可能にというニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a7qqu1s",
+      "title": "AI文字起こしツール「Notta」、サイバー攻撃でサービス停止 顧客データへの影響を調査中",
+      "originalTitle": "AI文字起こしツール「Notta」、サイバー攻撃でサービス停止 顧客データへの影響を調査中",
+      "category": "security",
+      "publishedAt": "2026-12-21T10:43:53.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004260/",
+      "summary": [
+        "AI文字起こしツール「Notta」がサイバー攻撃を受け、サービスを停止している。",
+        "Web版やスマートフォンアプリなどが利用できない状況が続いており、1?2日以内の再開を目指す。",
+        "顧客データへの影響も調査中だ。"
+      ],
+      "salesAngle": "「サイバー」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「AI文字起こしツール「Notta」、サイバー攻撃でサービス停止 顧客データへの影…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a7qqr7b",
+      "title": "SBI系銀行アプリへの不正アクセス、全13行がアプリを停止 開発基盤「Volt MX」に脆弱性",
+      "originalTitle": "SBI系銀行アプリへの不正アクセス、全13行がアプリを停止 開発基盤「Volt MX」に脆弱性",
+      "category": "app",
+      "publishedAt": "2026-12-21T04:33:25.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004225/",
+      "summary": [
+        "SBIネオバンキングシステムは銀行アプリへの不正アクセスの原因が、ソフトバンクが販売するアプリ開発基盤の脆弱性だったと発表した。",
+        "18日には停止対象を全13行に拡大し、21日時点で復旧を発表していない。",
+        ""
+      ],
+      "salesAngle": "「アプリ」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「SBI系銀行アプリへの不正アクセス、全13行がアプリを停止 開発基盤「Volt …というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a7qqpsi",
+      "title": "「ウマ娘」などに影響、NHNテコラスへの不正アクセスは顧客システムの侵害が起点 脆弱性突かれ管理サーバに侵入許す",
+      "originalTitle": "「ウマ娘」などに影響、NHNテコラスへの不正アクセスは顧客システムの侵害が起点 脆弱性突かれ管理サーバに侵入許す",
+      "category": "security",
+      "publishedAt": "2026-12-21T01:00:00.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004208/",
+      "summary": [
+        "攻撃者は顧客のシステムから盗んだログイン情報でNHNテコラスのサービスの管理画面に入り、脆弱性を突いて運用管理用サーバに到達した。",
+        "",
+        ""
+      ],
+      "salesAngle": "「脆弱性」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「「ウマ娘」などに影響、NHNテコラスへの不正アクセスは顧客システムの侵害が起点 …というニュース、ご覧になりましたか」",
       "importance": 5,
       "summarizedBy": "extract"
     },
@@ -81,6 +225,24 @@
       ],
       "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
       "talkLine": "「セキュリティ企業17社の2027年予測総まとめ 次の脅威は「攻撃されていないAI…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "az0y7dm",
+      "title": "基幹系刷新を巡る9年の係争が決着 ベンダーの責任増加も賠償金は減額",
+      "originalTitle": "基幹系刷新を巡る9年の係争が決着 ベンダーの責任増加も賠償金は減額",
+      "category": "app",
+      "publishedAt": "2026-12-20T22:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020600011/121100221/",
+      "summary": [
+        "システム開発遅延の責任を巡り、京都市とITベンダーが互いを訴えた裁判。",
+        "24年2月の一審判決、26年9月の二審判決を経て約9年に及ぶ争いが決着した。",
+        "京都市とITベンダーのシステムズの責任割合は一審判決で「5対5」だったが、二審判決ではマネジメント義務を重く見てベンダー側の帰責性を6割とした。"
+      ],
+      "salesAngle": "「刷新」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「基幹系刷新を巡る9年の係争が決着 ベンダーの責任増加も賠償金は減額というニュース、ご覧になりましたか」",
       "importance": 5,
       "summarizedBy": "extract"
     },
@@ -211,236 +373,74 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a1h6102q",
-      "title": "攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中 AWS侵入実験で判明した“ゲームのおとり”の効き目",
-      "originalTitle": "攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中 AWS侵入実験で判明した“ゲームのおとり”の効き目",
-      "category": "security",
-      "publishedAt": "2026-12-18T03:00:00.000Z",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004079/",
-      "summary": [
-        "サイバーセキュリティ企業の英Tracebit が公開した研究は、攻撃を仕掛けてくるAIをビデオゲームで足止めできるかを検証した実験だ。",
-        "",
-        ""
-      ],
-      "salesAngle": "「攻撃」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中 AWS侵入実験で判明…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "aq81kyu",
-      "title": "キヤノンITS、アプリ開発プラットフォーム「WebPerformer-NX」でシステム開発を伴走支援する新サービスを提供",
-      "originalTitle": "キヤノンITS、アプリ開発プラットフォーム「WebPerformer-NX」でシステム開発を伴走支援する新サービスを提供",
-      "category": "app",
-      "publishedAt": "2026-12-18T01:00:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2165358.html",
-      "summary": [
-        "キヤノンITソリューションズ株式会社（以下、キヤノンITS）は16日、クラウド型のアプリケーション開発プラットフォーム「WebPerformer-NX」について、生成AIの知見や技…",
-        "",
-        ""
-      ],
-      "salesAngle": "「アプリ」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「キヤノンITS、アプリ開発プラットフォーム「WebPerformer-NX」でシ…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1isfycd",
-      "title": "「EoLフレームワークの脆弱性を4年放置」 タイムズ679万件情報漏えいの裏側",
-      "originalTitle": "「EoLフレームワークの脆弱性を4年放置」 タイムズ679万件情報漏えいの裏側",
-      "category": "security",
-      "publishedAt": "2026-12-17T23:30:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news051.html",
-      "summary": [
-        "個人情報保護委員会は、約679万人分の個人データの情報漏えいを引き起こしたパーク24とタイムズモビリティに指導を行った。",
-        "サポート終了したフレームワークの脆弱性に気付いていながら4年間放置していた実態や、身分証画像を退会後7年間保存していた理由が判明した。",
-        ""
-      ],
-      "salesAngle": "「脆弱性」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「「EoLフレームワークの脆弱性を4年放置」 タイムズ679万件情報漏えいの裏側というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a3s3knu",
-      "title": "AIによるサイバー攻撃が深刻化 11分でゼロデイを発見し悪用",
-      "originalTitle": "AIによるサイバー攻撃が深刻化 11分でゼロデイを発見し悪用",
-      "category": "security",
-      "publishedAt": "2026-12-17T22:00:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100113/120900201/",
-      "summary": [
-        "AI（人工知能）エージェントを使ったとみられるサイバー攻撃が相次いでいる。",
-        "未知の脆弱性（ゼロデイ脆弱性）を突いた事例も確認された。",
-        "米アマゾン・ウェブ・サービス（AWS）によると、攻撃対象としたアプリケーションの調査開始からゼロデイ脆弱性の発見・悪用までわずか11分だったという。"
-      ],
-      "salesAngle": "「サイバー」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「AIによるサイバー攻撃が深刻化 11分でゼロデイを発見し悪用というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1eu7d18",
-      "title": "最先端AIによるサイバー攻撃 非常時は通信サービス停止も",
-      "originalTitle": "最先端AIによるサイバー攻撃 非常時は通信サービス停止も",
-      "category": "security",
-      "publishedAt": "2026-12-17T22:00:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100110/121100193/",
-      "summary": [
-        "通信事業者における大規模セキュリティーインシデントの発生を踏まえ、総務省は対策や規制の在り方を検討する有識者会議を開催している。",
-        "議論に先立って事業者へのヒアリングを実施しており、KDDIとNTTの説明が興味深かったので紹介したい。",
-        ""
-      ],
-      "salesAngle": "「サイバー」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「最先端AIによるサイバー攻撃 非常時は通信サービス停止もというニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1pwuzas",
-      "title": "富士通、AIでSAPシステムの各工程を高度化するデリバリーモデルを1月から提供へ",
-      "originalTitle": "富士通、AIでSAPシステムの各工程を高度化するデリバリーモデルを1月から提供へ",
-      "category": "app",
-      "publishedAt": "2026-12-17T06:30:00.000Z",
-      "source": "ZDNET Japan",
-      "url": "https://japan.zdnet.com/article/35256531/",
-      "summary": [
-        "富士通は、AIエージェントでSAPシステムの要件定義から設計・開発、テスト、運用・保守までの各工程を高度化する新たなデリバリーモデル「AI-Driven SAP Delivery」…",
-        "",
-        ""
-      ],
-      "salesAngle": "「SAP」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「富士通、AIでSAPシステムの各工程を高度化するデリバリーモデルを1月から提供へというニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1tfida9",
-      "title": "AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった Anthropicが指摘する“真の元凶”",
-      "originalTitle": "AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった Anthropicが指摘する“真の元凶”",
+      "id": "a8kkysg",
+      "title": "エージェンティックAIで72％が予算超過 見落とされがちな「推論以外」のコストとは",
+      "originalTitle": "エージェンティックAIで72％が予算超過 見落とされがちな「推論以外」のコストとは",
       "category": "ai",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "publishedAt": "2026-12-22T02:28:00.000Z",
       "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html",
       "summary": [
-        "企業のAIエージェント開発が遅れるとき、エージェント自体の構築の難しさが原因になることは少ないとAnthropicはみている。",
-        "同社で顧客の導入を支援するエンジニア15人のうち14人が、同じ問題を挙げた。",
+        "エージェンティックAIへの支出が過去12カ月間で予算を超過した組織は72％に上ることを、IDCが明らかにした。",
+        "推論コストは支出の一部にとどまり、品質評価やレッドチーミング、人材の確保にかかる費用を予算計画に計上していない組織が多いという。",
         ""
       ],
       "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった Anthropi…というニュース、ご覧になりましたか」",
-      "importance": 5,
+      "talkLine": "「エージェンティックAIで72％が予算超過 見落とされがちな「推論以外」のコストと…というニュース、ご覧になりましたか」",
+      "importance": 4,
       "summarizedBy": "extract"
     },
     {
-      "id": "a1khzuu7",
-      "title": "PR： レッドハットの研修で磨く、野村総合研究所・若手テクニカルエンジニアの基礎力",
-      "originalTitle": "PR： レッドハットの研修で磨く、野村総合研究所・若手テクニカルエンジニアの基礎力",
-      "category": "industry",
-      "publishedAt": "2026-12-17T01:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news001.html",
+      "id": "a2w27nj",
+      "title": "Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
+      "originalTitle": "Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
+      "category": "ai",
+      "publishedAt": "2026-12-22T01:31:26.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
       "summary": [
-        "クラウドやAIが当たり前になった今こそ、基礎を徹底する――。",
-        "NRIはIT基盤サービス部門の新人研修で、10年以上にわたりレッドハットのLinuxトレーニングを活用してきた。",
-        "2024年にはDevOpsを体験する研修も加え、技術力とチーム開発力の両方を育てている。"
+        "Metaは、家族や同僚のAIエージェント「Muse」と自分のMuseを接続し、日程調整や共同作業を代行させる新機能「Muse Network」を発表した。",
+        "日本を含む全提供地域で利用でき、Facebookの友達やInstagramの相互フォロー相手と接続できる。",
+        "相手ごとに共有ルールも細かく設定可能だ。"
       ],
-      "salesAngle": "「野村総合研究所」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
-      "talkLine": "「PR： レッドハットの研修で磨く、野村総合研究所・若手テクニカルエンジニアの基礎…というニュース、ご覧になりましたか」",
-      "importance": 5,
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携…というニュース、ご覧になりましたか」",
+      "importance": 4,
       "summarizedBy": "extract"
     },
     {
-      "id": "a1lx1jvr",
-      "title": "プロキシサーバ「Apache Traffic Server」が複数脆弱性を修正",
-      "originalTitle": "プロキシサーバ「Apache Traffic Server」が複数脆弱性を修正",
+      "id": "a75g3lv",
+      "title": "メモリ価格7倍超でも企業はプライベートITを選ぶ 稼働率20％のサーバの引き上げて対応する方法",
+      "originalTitle": "メモリ価格7倍超でも企業はプライベートITを選ぶ 稼働率20％のサーバの引き上げて対応する方法",
       "category": "infra",
-      "publishedAt": "2026-12-20T23:33:06.000Z",
-      "source": "Security NEXT",
-      "url": "https://www.security-next.com/194474",
+      "publishedAt": "2026-12-21T22:00:00.000Z",
+      "source": "ITmedia エンタープライズ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news026.html",
       "summary": [
-        "プロキシサーバ「Apache Traffic Server」の開発チームは、アップデートをリリースし、複数の脆弱性に対応した。",
-        "",
-        ""
+        "IDCは企業のプライベートIT再投資についての予測を検証した。",
+        "パブリッククラウド優先は15％未満にとどまる一方、7倍超に高騰したメモリ価格がインフラ刷新を促しているという。",
+        "稼働率約20％にとどまるサーバの活用など、同社が示す対策を整理する。"
       ],
       "salesAngle": "「サーバ」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「プロキシサーバ「Apache Traffic Server」が複数脆弱性を修正というニュース、ご覧になりましたか」",
+      "talkLine": "「メモリ価格7倍超でも企業はプライベートITを選ぶ 稼働率20％のサーバの引き上げ…というニュース、ご覧になりましたか」",
       "importance": 4,
       "summarizedBy": "extract"
     },
     {
-      "id": "a1pwuzho",
-      "title": "AI時代のセキュリティ対策で鍵を握る「FDE」という考え方",
-      "originalTitle": "AI時代のセキュリティ対策で鍵を握る「FDE」という考え方",
-      "category": "ai",
-      "publishedAt": "2026-12-20T22:00:00.000Z",
-      "source": "ZDNET Japan",
-      "url": "https://japan.zdnet.com/article/35256539/",
-      "summary": [
-        "システム開発において「Forward Deployed Engineer」（FDE）という職種が注目を集めている。",
-        "生成AIの普及を背景に、この考え方はセキュリティ分野にも広がりつつある。",
-        "専門家が企業と一体となって取り組む新しいセキュリティ対策に関する記事をまとめた。"
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「AI時代のセキュリティ対策で鍵を握る「FDE」という考え方というニュース、ご覧になりましたか」",
-      "importance": 4,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1xyz9bb",
-      "title": "ChatGPTに“画面”を取られても構わない Oracleが主戦場を「実行」に移す理由",
-      "originalTitle": "ChatGPTに“画面”を取られても構わない Oracleが主戦場を「実行」に移す理由",
-      "category": "ai",
-      "publishedAt": "2026-12-20T22:00:00.000Z",
+      "id": "a1rs6vf",
+      "title": "日本IBM社長が語る、AI時代の「ITコスト」 ベンダーが狙う“新たな顧客”はどう変わる？",
+      "originalTitle": "日本IBM社長が語る、AI時代の「ITコスト」 ベンダーが狙う“新たな顧客”はどう変わる？",
+      "category": "industry",
+      "publishedAt": "2026-12-21T05:50:00.000Z",
       "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/21/news012.html",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/21/news063.html",
       "summary": [
-        "ChatGPTやClaudeが仕事の入り口になれば、業務アプリケーションは裏方に回るのか。",
-        "Oracleでアプリケーション開発を率いるナタリア・レイチェルソン氏は「入り口争いには加わらない」と話す。",
-        "差別化の鍵に挙げたのは、LLMに実行まで任せない実行基盤「Fusion Claw」だ。"
+        "AIエージェントはベンダーにとって新規顧客の獲得につながるのか。",
+        "筆者のこの問いに、日本IBMの村田将輝社長は「新規」の捉え方そのものが変わると答えた。",
+        "AI活用でITコストのかけ方がどう変わり、ユーザー企業とベンダーの関係にどう響くのかを探る。"
       ],
-      "salesAngle": "「ChatGPT」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「ChatGPTに“画面”を取られても構わない Oracleが主戦場を「実行」に移…というニュース、ご覧になりましたか」",
-      "importance": 4,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1w6b34p",
-      "title": "Microsoft 365でも起きた長時間障害、クラウドPBXのバックアップは「クラウドPBX」で",
-      "originalTitle": "Microsoft 365でも起きた長時間障害、クラウドPBXのバックアップは「クラウドPBX」で",
-      "category": "infra",
-      "publishedAt": "2026-12-20T20:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news008.html",
-      "summary": [
-        "世界的なクラウドサービスでも長時間障害を起こすことがあるのだ、と2026年11月に発生したMicrosoft365の障害で思い知らされた。",
-        "このような障害に対して、クラウドPBXはどのような対策を取るべきだろうか。",
-        ""
-      ],
-      "salesAngle": "「クラウド」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「Microsoft 365でも起きた長時間障害、クラウドPBXのバックアップは「…というニュース、ご覧になりましたか」",
-      "importance": 4,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1w8zbiy",
-      "title": "AIエージェント開発が「万年PoC」止まり、本格運用に進めるにはどうするか",
-      "originalTitle": "AIエージェント開発が「万年PoC」止まり、本格運用に進めるにはどうするか",
-      "category": "ai",
-      "publishedAt": "2026-12-20T20:00:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03553/120800006/",
-      "summary": [
-        "生成AIを使ったPoC（概念の実証）が多くの企業で進んでいる一方で、本格的な導入に移れない、いわば「検証地獄」「万年PoC」のような状況も多々起きているのが現状だ。",
-        "既存の業務が成立している大企業の中では、本格的にAIエージェントを使った業務変革が進みきっていない現状がある。",
-        ""
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「AIエージェント開発が「万年PoC」止まり、本格運用に進めるにはどうするかというニュース、ご覧になりましたか」",
+      "salesAngle": "「IBM」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
+      "talkLine": "「日本IBM社長が語る、AI時代の「ITコスト」 ベンダーが狙う“新たな顧客”はど…というニュース、ご覧になりましたか」",
       "importance": 4,
       "summarizedBy": "extract"
     },
