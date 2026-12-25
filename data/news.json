@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-24",
-  "generatedAt": "2026-12-24T02:17:44.273Z",
+  "editionDate": "2026-12-25",
+  "generatedAt": "2026-12-25T02:13:24.299Z",
   "sources": [
     {
       "name": "ITmedia NEWS",
@@ -48,6 +48,132 @@
     }
   ],
   "articles": [
+    {
+      "id": "a1nd5gpo",
+      "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+      "originalTitle": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+      "category": "ai",
+      "publishedAt": "2026-12-25T01:38:45.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+      "summary": [
+        "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。",
+        "指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。",
+        "約16億トークンの推論コストはわずか約30ドルと試算した。"
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責す…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1vryt7l",
+      "title": "サカタのタネ、基幹刷新に200超のAIエージェントを活用 実装着手から約6カ月で先行稼働",
+      "originalTitle": "サカタのタネ、基幹刷新に200超のAIエージェントを活用 実装着手から約6カ月で先行稼働",
+      "category": "app",
+      "publishedAt": "2026-12-25T00:15:00.000Z",
+      "source": "ITmedia エンタープライズ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news036.html",
+      "summary": [
+        "サカタのタネは、国内営業の新基幹システム「たねっこ」を実装着手から約6カ月で先行稼働させた。",
+        "200超のAIエージェントを活用しながらも必要な工程は省かず、業務上の判断と承認は人が担ったという。",
+        ""
+      ],
+      "salesAngle": "「刷新」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「サカタのタネ、基幹刷新に200超のAIエージェントを活用 実装着手から約6カ月で…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1ukis6m",
+      "title": "富士通、分離環境で利用できる「Google Distributed Cloudエアギャップ」の提供でGoogle Cloudと提携",
+      "originalTitle": "富士通、分離環境で利用できる「Google Distributed Cloudエアギャップ」の提供でGoogle Cloudと提携",
+      "category": "infra",
+      "publishedAt": "2026-12-24T21:00:00.000Z",
+      "source": "クラウドWatch",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2167792.html",
+      "summary": [
+        "富士通株式会社は24日、高度なセキュリティやデータ保護が求められる顧客に向け、インターネットから分離された環境でクラウドやAIを利用できる「Google Distributed C…",
+        "",
+        ""
+      ],
+      "salesAngle": "「Google Cloud」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「富士通、分離環境で利用できる「Google Distributed Cloudエ…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "ainaaw1",
+      "title": "Rapid7、NVIDIAとの協業で「Metasploit Framework」にAIセキュリティテスト機能を追加",
+      "originalTitle": "Rapid7、NVIDIAとの協業で「Metasploit Framework」にAIセキュリティテスト機能を追加",
+      "category": "ai",
+      "publishedAt": "2026-12-24T21:00:00.000Z",
+      "source": "INTERNET Watch",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2167663.html",
+      "summary": [
+        "Rapid7は12月16日（現地時間）、NVIDIAとの協業により、ペネトレーションテスト用オープンソースソフトウェア「Metasploit Framework」（Metasplo…",
+        "大規模言語モデル（LLM）の脆弱性を検査するオープンソースツール「NVIDIA garak」を統合し、既存のワークフローでAIサービスを特定し、対応するモデルやアプリケーションを評…",
+        ""
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「Rapid7、NVIDIAとの協業で「Metasploit Framework」…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1fm5s7a",
+      "title": "クライアント証明書による端末認証、情報システム担当者の8割が不正アクセス対策として有効と評価～サイバートラスト調査",
+      "originalTitle": "クライアント証明書による端末認証、情報システム担当者の8割が不正アクセス対策として有効と評価～サイバートラスト調査",
+      "category": "security",
+      "publishedAt": "2026-12-24T07:32:00.000Z",
+      "source": "クラウドWatch",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2167448.html",
+      "summary": [
+        "サイバートラスト株式会社は22日、11月に実施した「ID・パスワード漏えい時の不正アクセス対策とクライアント証明書に関する実態調査」のレポートを公開した。",
+        "",
+        ""
+      ],
+      "salesAngle": "「不正アクセス」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「クライアント証明書による端末認証、情報システム担当者の8割が不正アクセス対策とし…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "asvm1vi",
+      "title": "Windows 11とWindows Server 2025で「アプリを検索できない」問題 原因と回避策は？",
+      "originalTitle": "Windows 11とWindows Server 2025で「アプリを検索できない」問題 原因と回避策は？",
+      "category": "infra",
+      "publishedAt": "2026-12-24T04:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/24/news044.html",
+      "summary": [
+        "「Windows 11」「Windows Server 2025」の一部バージョンで、特定の条件下においてアプリケーションを検索できなくなるという。",
+        "どのような設定が影響するのか。",
+        "管理者が確認したい発生条件と暫定回避策を解説する。"
+      ],
+      "salesAngle": "「Server」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「Windows 11とWindows Server 2025で「アプリを検索でき…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1s7tm74",
+      "title": "じゃんぱら、約78万件の個人情報漏えい 一部は口座番号も 委託先の開発環境経由で不正アクセス",
+      "originalTitle": "じゃんぱら、約78万件の個人情報漏えい 一部は口座番号も 委託先の開発環境経由で不正アクセス",
+      "category": "security",
+      "publishedAt": "2026-12-24T03:47:28.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004373/",
+      "summary": [
+        "一部は本人確認書類の種類と番号、銀行口座名義や口座番号も含む。",
+        "",
+        ""
+      ],
+      "salesAngle": "「不正アクセス」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「じゃんぱら、約78万件の個人情報漏えい 一部は口座番号も 委託先の開発環境経由で…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
     {
       "id": "a1pwx01f",
       "title": "AI攻撃の加速と情シス集中、広がる企業の防御格差--バラクーダ調査",
@@ -193,24 +319,6 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a1ni48fz",
-      "title": "AI駆動型セキュリティ人材拠点「WISH」、IPAが立ち上げ。“攻撃者視点での対策”を実施",
-      "originalTitle": "AI駆動型セキュリティ人材拠点「WISH」、IPAが立ち上げ。“攻撃者視点での対策”を実施",
-      "category": "security",
-      "publishedAt": "2026-12-23T21:30:00.000Z",
-      "source": "INTERNET Watch",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2167434.html",
-      "summary": [
-        "独立行政法人情報処理推進機構（IPA）は12月22日、「AI駆動型サイバーセキュリティ人材拠点」（WISH：White-hat Innovation & Security Hub）…",
-        "",
-        ""
-      ],
-      "salesAngle": "「セキュリティ」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「AI駆動型セキュリティ人材拠点「WISH」、IPAが立ち上げ。“攻撃者視点での対…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
       "id": "aeaqd2m",
       "title": "ITインフラAWARD 2027、上位3技術の仕組み 開発も防御もAIが自動化",
       "originalTitle": "ITインフラAWARD 2027、上位3技術の仕組み 開発も防御もAIが自動化",
@@ -243,24 +351,6 @@
       ],
       "salesAngle": "「生成AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
       "talkLine": "「生成AIは1997年のインターネット、今のうちに「面白がる」べしというニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1wnr1ts",
-      "title": "SaaSの「安全」は誰が保証する？ 侵害されたサービスに共通していたセキュリティの穴",
-      "originalTitle": "SaaSの「安全」は誰が保証する？ 侵害されたサービスに共通していたセキュリティの穴",
-      "category": "security",
-      "publishedAt": "2026-12-23T20:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/24/news020.html",
-      "summary": [
-        "業務を支えるSaaSが侵害されたとき、ユーザー企業は何を根拠に利用再開を判断すればいいのか。",
-        "6000超のクラウドサービスを評価するアシュアードの調査からは、セキュリティ対策の遅れだけでなく、実際に侵害されたサービスに共通する弱点も浮かび上がった。",
-        "委託先を信頼するために、情シスが見極めるべきこととは。"
-      ],
-      "salesAngle": "「セキュリティ」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「SaaSの「安全」は誰が保証する？ 侵害されたサービスに共通していたセキュリティ…というニュース、ご覧になりましたか」",
       "importance": 5,
       "summarizedBy": "extract"
     },
@@ -373,110 +463,20 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a89aho5",
-      "title": "AIによる「侵入テスト」が危ない、ARTEXは悪用放置で新たな脆弱性招く恐れ",
-      "originalTitle": "AIによる「侵入テスト」が危ない、ARTEXは悪用放置で新たな脆弱性招く恐れ",
-      "category": "ai",
-      "publishedAt": "2026-12-22T20:00:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00676/121300242/",
-      "summary": [
-        "AIエージェントで自社システムを診断する際には注意が必要だ。",
-        "AIエージェントにより、自社システムが以前よりも脆弱にされるおそれがあるというのだ。",
-        "セキュリティー企業の驚愕（きょうがく）の報告を見てみよう。"
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「AIによる「侵入テスト」が危ない、ARTEXは悪用放置で新たな脆弱性招く恐れというニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "abif8j0",
-      "title": "脱メインフレームと生成AI活用が加速、2026年は企業システムの転換点に",
-      "originalTitle": "脱メインフレームと生成AI活用が加速、2026年は企業システムの転換点に",
-      "category": "ai",
-      "publishedAt": "2026-12-22T20:00:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03828/121700018/",
-      "summary": [
-        "富士通に続き、日立製作所などがメインフレーム事業から撤退。",
-        "一方で企業システムでの生成AI（人工知能）の利用が本格化――。",
-        "2026年の企業情報システムを取り巻く環境を振り返ると、システム開発の常識が大きく変わる転換点の年になったと言えそうだ。"
-      ],
-      "salesAngle": "「生成AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「脱メインフレームと生成AI活用が加速、2026年は企業システムの転換点にというニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "awte0aj",
-      "title": "ロッテがGoogle Cloudで「AIアプリ内製化」、“50人分の工数削減”をどう実現するのか？",
-      "originalTitle": "ロッテがGoogle Cloudで「AIアプリ内製化」、“50人分の工数削減”をどう実現するのか？",
-      "category": "infra",
-      "publishedAt": "2026-12-22T00:45:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news038.html",
-      "summary": [
-        "日々の書類作成や確認作業に追われて、本来の研究開発に時間を割けない――。",
-        "こうした状況を変えようと、ロッテはAIアプリケーションの内製開発に踏み切った。",
-        "その進め方を探る。"
-      ],
-      "salesAngle": "「Google Cloud」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「ロッテがGoogle Cloudで「AIアプリ内製化」、“50人分の工数削減”を…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1pwvkyy",
-      "title": "伝統的SIモデルへの挑戦--NEC子会社AIネイティブファクトリーが目指すシステム開発の「工場化」",
-      "originalTitle": "伝統的SIモデルへの挑戦--NEC子会社AIネイティブファクトリーが目指すシステム開発の「工場化」",
-      "category": "app",
-      "publishedAt": "2026-12-21T22:00:00.000Z",
-      "source": "ZDNET Japan",
-      "url": "https://japan.zdnet.com/article/35256618/",
-      "summary": [
-        "NECがシステム開発の抜本的な構造改革に乗り出した。",
-        "中核を担うのはAIネイティブファクトリー。",
-        "人月ビジネスからの脱却を目指し、AIを前提とした開発手法を確立し、グループ全体に広げて、定着させようとしている。"
-      ],
-      "salesAngle": "「開発」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「伝統的SIモデルへの挑戦--NEC子会社AIネイティブファクトリーが目指すシステ…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "ao9ytk",
-      "title": "重大障害が起きるまで予算は付かない？ AI予算「開発偏重」と運用改善の壁",
-      "originalTitle": "重大障害が起きるまで予算は付かない？ AI予算「開発偏重」と運用改善の壁",
-      "category": "infra",
-      "publishedAt": "2026-12-23T22:00:00.000Z",
-      "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news075.html",
-      "summary": [
-        "大企業のAI関連予算は開発や導入に偏っていると、予算に関与する担当者の約7割が認識している。",
-        "運用や障害対応の改善に必要な予算を十分に確保できていない担当者は7割を超えた。",
-        "確保を阻む理由は何か。"
-      ],
-      "salesAngle": "「障害」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「重大障害が起きるまで予算は付かない？ AI予算「開発偏重」と運用改善の壁というニュース、ご覧になりましたか」",
-      "importance": 4,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a2w28gt",
-      "title": "マイナポータルに不正アクセス 自治体への電子申請など一部停止 デジタル相が明らかに",
-      "originalTitle": "マイナポータルに不正アクセス 自治体への電子申請など一部停止 デジタル相が明らかに",
+      "id": "ai7y8ui",
+      "title": "研究職から創薬DXへ、「気になる」求人の深掘りがキャリア開発につながる",
+      "originalTitle": "研究職から創薬DXへ、「気になる」求人の深掘りがキャリア開発につながる",
       "category": "industry",
-      "publishedAt": "2026-12-22T04:21:24.000Z",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004286/",
+      "publishedAt": "2026-12-24T20:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00577/122100107/",
       "summary": [
-        "古川俊治デジタル大臣は12月22日、マイナポータル関連システムへの不正アクセスを明らかにした。",
-        "19日から引っ越しなどの電子申請ができない状態が続いており、デジタル庁は個人情報への影響などを調査している。",
-        ""
+        "競争力を高めるため、創薬の自動化やAI（人工知能）活用を進める製薬会社が増えている。",
+        "創薬に通じた研究DX人材の求人も増加中だが、これまでになかった新しい職種のため、スムーズな採用が難しいこともある。",
+        "製薬業界の転職事情に詳しい転職コンサルタントが背景を解説する。"
       ],
-      "salesAngle": "「自治体」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
-      "talkLine": "「マイナポータルに不正アクセス 自治体への電子申請など一部停止 デジタル相が明らか…というニュース、ご覧になりましたか」",
+      "salesAngle": "「DX」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
+      "talkLine": "「研究職から創薬DXへ、「気になる」求人の深掘りがキャリア開発につながるというニュース、ご覧になりましたか」",
       "importance": 4,
       "summarizedBy": "extract"
     }
