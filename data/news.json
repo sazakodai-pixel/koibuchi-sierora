@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-25",
-  "generatedAt": "2026-12-25T02:13:24.299Z",
+  "editionDate": "2026-12-26",
+  "generatedAt": "2026-12-26T02:05:02.481Z",
   "sources": [
     {
       "name": "ITmedia NEWS",
@@ -48,6 +48,78 @@
     }
   ],
   "articles": [
+    {
+      "id": "a1pwdqoe",
+      "title": "AIはテロ攻撃を計画できるのか--「ChatGPT」「Claude」「Gemini」「Grok」を米当局がテストした結果は",
+      "originalTitle": "AIはテロ攻撃を計画できるのか--「ChatGPT」「Claude」「Gemini」「Grok」を米当局がテストした結果は",
+      "category": "ai",
+      "publishedAt": "2026-12-25T22:00:00.000Z",
+      "source": "ZDNET Japan",
+      "url": "https://japan.zdnet.com/article/35255932/",
+      "summary": [
+        "米当局の調査チームが、AIの安全対策を回避してテロ計画を生成しようと試みた。",
+        "その結果、セキュリティ上の脆弱（ぜいじゃく）性が明らかになり、悪用防止を巡る疑問が浮上している。",
+        ""
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「AIはテロ攻撃を計画できるのか--「ChatGPT」「Claude」「Gemin…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a14js2tt",
+      "title": "AWSクック副社長「専門知識は不要」、自動推論でAIエージェントの逸脱制御",
+      "originalTitle": "AWSクック副社長「専門知識は不要」、自動推論でAIエージェントの逸脱制御",
+      "category": "ai",
+      "publishedAt": "2026-12-25T04:42:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/122400008/",
+      "summary": [
+        "米Amazon Web Services（AWS）が数学的証明に基づいてシステムの振る舞いを保証する「自動推論」と呼ばれる技術に力を入れている。",
+        "このほど、自動推論を活用してAI（人工知能）エージェントの逸脱動作を制御する新サービスを開発した。",
+        "AWSは自動推論がAIエージェントの「暴走」に対する有力な対策になると見ている。"
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「AWSクック副社長「専門知識は不要」、自動推論でAIエージェントの逸脱制御というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "alxr1iy",
+      "title": "COBOLやVB6からJavaへ「約3カ月」で刷新 AIコスト“50分の1”の変換手法",
+      "originalTitle": "COBOLやVB6からJavaへ「約3カ月」で刷新 AIコスト“50分の1”の変換手法",
+      "category": "app",
+      "publishedAt": "2026-12-25T02:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news047.html",
+      "summary": [
+        "VB6やCOBOLなどの既存システムをルール変換とAI補完により約3カ月でJavaへ移行し、刷新後の内製化まで一貫して支援するサービスをROUTE06が提供開始した。",
+        "",
+        ""
+      ],
+      "salesAngle": "「刷新」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「COBOLやVB6からJavaへ「約3カ月」で刷新 AIコスト“50分の1”の変…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1lx1lyl",
+      "title": "競輪基幹システムで侵害 - 開催や決済に影響、情報流出のおそれも",
+      "originalTitle": "競輪基幹システムで侵害 - 開催や決済に影響、情報流出のおそれも",
+      "category": "security",
+      "publishedAt": "2026-12-25T01:50:31.000Z",
+      "source": "Security NEXT",
+      "url": "https://www.security-next.com/194711",
+      "summary": [
+        "競輪の基幹システムである車両情報システムの一部サーバがサイバー攻撃を受けたことがわかった。",
+        "競輪の開催や決済処理に影響が生じているほか、個人情報が流出した可能性もある。",
+        ""
+      ],
+      "salesAngle": "「侵害」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「競輪基幹システムで侵害 - 開催や決済に影響、情報流出のおそれもというニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
     {
       "id": "a1nd5gpo",
       "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
@@ -301,24 +373,6 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a6izhy7",
-      "title": "パッチ適用で終わりではない ServiceNowの脆弱性、CISAが求める“侵害確認”",
-      "originalTitle": "パッチ適用で終わりではない ServiceNowの脆弱性、CISAが求める“侵害確認”",
-      "category": "security",
-      "publishedAt": "2026-12-23T22:00:00.000Z",
-      "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news039.html",
-      "summary": [
-        "ServiceNowの「ServiceNow AI Platform」に、認証なしで任意のコードを実行される恐れがある脆弱性が見つかった。",
-        "同社は修正前の悪用を検知し、米CISAも悪用を確認した。",
-        "影響を受けるバージョンと、利用企業に必要な対応とは。"
-      ],
-      "salesAngle": "「脆弱性」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「パッチ適用で終わりではない ServiceNowの脆弱性、CISAが求める“侵害…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
       "id": "aeaqd2m",
       "title": "ITインフラAWARD 2027、上位3技術の仕組み 開発も防御もAIが自動化",
       "originalTitle": "ITインフラAWARD 2027、上位3技術の仕組み 開発も防御もAIが自動化",
@@ -409,74 +463,20 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a1tnb92b",
-      "title": "「日常化」するAIエージェントセキュリティ課題 NVIDIAとCheck Pointの戦略",
-      "originalTitle": "「日常化」するAIエージェントセキュリティ課題 NVIDIAとCheck Pointの戦略",
-      "category": "ai",
-      "publishedAt": "2026-12-23T01:40:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/23/news062.html",
-      "summary": [
-        "フロンティアAIモデルの暴走が深刻化する一方で、日常的に社員が作成し、使うAIエージェントのセキュリティがリアルな課題となっている。",
-        "NVIDIAは自社開発のオープンソース基盤とセキュリティ製品の連携による対策を推進している。",
-        "具体的に何ができるようになるのかを、連携パートナーのCheck Pointに聞いた。"
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「「日常化」するAIエージェントセキュリティ課題 NVIDIAとCheck Poi…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "apsbfes",
-      "title": "日立、さくらインターネットなど4者、北九州市戸畑区の区役所業務改革に向けた閉域環境での生成AI活用実証を開始",
-      "originalTitle": "日立、さくらインターネットなど4者、北九州市戸畑区の区役所業務改革に向けた閉域環境での生成AI活用実証を開始",
-      "category": "ai",
-      "publishedAt": "2026-12-23T01:00:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2166955.html",
-      "summary": [
-        "概要イメージ図 北九州市戸畑区役所（以下、戸畑区役所）、株式会社日立製作所（以下、日立）、さくらインターネット株式会社、リンクソフトウエア株式会社の4者は22日、生成AIを活用した…",
-        "同実証では、戸畑区役所の庁内イントラネット環境と国産クラウドを閉域接続し、インターネットなどの外部ネットワークを経由せずに生成AIを利用できる閉域環境を構築し、内部事務への生成AI…",
-        ""
-      ],
-      "salesAngle": "「生成AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「日立、さくらインターネットなど4者、北九州市戸畑区の区役所業務改革に向けた閉域環…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1k5bpmw",
-      "title": "freee、AI開発ラボを子会社化 連携システム開発「カスタムオーダー」と「AI研修/コンサル」を提供",
-      "originalTitle": "freee、AI開発ラボを子会社化 連携システム開発「カスタムオーダー」と「AI研修/コンサル」を提供",
-      "category": "app",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2166896.html",
-      "summary": [
-        "freee株式会社は22日、株式会社AI開発ラボを子会社化し、freeeと連携した業務システムを中堅・中小企業向けに個別開発するサービス「カスタムオーダー」と、生成AIの導入から現…",
-        "",
-        ""
-      ],
-      "salesAngle": "「開発」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「freee、AI開発ラボを子会社化 連携システム開発「カスタムオーダー」と「AI…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "ai7y8ui",
-      "title": "研究職から創薬DXへ、「気になる」求人の深掘りがキャリア開発につながる",
-      "originalTitle": "研究職から創薬DXへ、「気になる」求人の深掘りがキャリア開発につながる",
+      "id": "akznsqk",
+      "title": "富士通の「製造終了」表明で再び脚光の“脱メインフレーム”、ベンダー提案の妥当性を30万円から診断",
+      "originalTitle": "富士通の「製造終了」表明で再び脚光の“脱メインフレーム”、ベンダー提案の妥当性を30万円から診断",
       "category": "industry",
-      "publishedAt": "2026-12-24T20:00:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00577/122100107/",
+      "publishedAt": "2026-12-25T04:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news045.html",
       "summary": [
-        "競争力を高めるため、創薬の自動化やAI（人工知能）活用を進める製薬会社が増えている。",
-        "創薬に通じた研究DX人材の求人も増加中だが、これまでになかった新しい職種のため、スムーズな採用が難しいこともある。",
-        "製薬業界の転職事情に詳しい転職コンサルタントが背景を解説する。"
+        "脱メインフレームを進める際、ベンダーの提案が妥当かどうかを判断するのは容易ではない。",
+        "そこで第三者の立場から提案を評価するのが、ACREの「メインフレームモダナイゼーション セカンドオピニオン」だ。",
+        ""
       ],
-      "salesAngle": "「DX」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
-      "talkLine": "「研究職から創薬DXへ、「気になる」求人の深掘りがキャリア開発につながるというニュース、ご覧になりましたか」",
+      "salesAngle": "「富士通」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
+      "talkLine": "「富士通の「製造終了」表明で再び脚光の“脱メインフレーム”、ベンダー提案の妥当性を…というニュース、ご覧になりましたか」",
       "importance": 4,
       "summarizedBy": "extract"
     }
