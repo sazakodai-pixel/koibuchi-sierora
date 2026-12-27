@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-26",
-  "generatedAt": "2026-12-26T02:05:02.481Z",
+  "editionDate": "2026-12-27",
+  "generatedAt": "2026-12-27T01:15:47.981Z",
   "sources": [
     {
       "name": "ITmedia NEWS",
@@ -48,6 +48,24 @@
     }
   ],
   "articles": [
+    {
+      "id": "acczjey",
+      "title": "「誰が一度に全部動かせと言ったのか」 AIエージェントに振り回される攻撃者たち",
+      "originalTitle": "「誰が一度に全部動かせと言ったのか」 AIエージェントに振り回される攻撃者たち",
+      "category": "ai",
+      "publishedAt": "2026-12-26T22:00:00.000Z",
+      "source": "ITmedia エンタープライズ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news093.html",
+      "summary": [
+        "攻撃者もAIエージェントを思い通りに動かせていない。",
+        "Microsoftが、攻撃者のサーバ数百台に残された会話記録を分析した。",
+        "金融機関の25ホストを狙う攻撃の推論コストは約30ドルと推計される一方、攻撃者は何に手間取っていたのか。"
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「「誰が一度に全部動かせと言ったのか」 AIエージェントに振り回される攻撃者たちというニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
     {
       "id": "a1pwdqoe",
       "title": "AIはテロ攻撃を計画できるのか--「ChatGPT」「Claude」「Gemini」「Grok」を米当局がテストした結果は",
@@ -441,24 +459,6 @@
       ],
       "salesAngle": "「アクセンチュア」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
       "talkLine": "「AI脅威への備えが万全な日本の大企業は1割未満--アクセンチュア調査というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1lx1l7y",
-      "title": "NVIDIAのAI推論処理用フレームワークに深刻な脆弱性",
-      "originalTitle": "NVIDIAのAI推論処理用フレームワークに深刻な脆弱性",
-      "category": "ai",
-      "publishedAt": "2026-12-23T03:54:54.000Z",
-      "source": "Security NEXT",
-      "url": "https://www.security-next.com/194613",
-      "summary": [
-        "AIの推論処理に用いられる分散型フレームワーク「NVIDIA Dynamo」に複数の深刻な脆弱性が明らかになった。",
-        "",
-        ""
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「NVIDIAのAI推論処理用フレームワークに深刻な脆弱性というニュース、ご覧になりましたか」",
       "importance": 5,
       "summarizedBy": "extract"
     },
