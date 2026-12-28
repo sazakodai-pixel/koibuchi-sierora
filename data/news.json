@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-27",
-  "generatedAt": "2026-12-27T01:15:47.981Z",
+  "editionDate": "2026-12-28",
+  "generatedAt": "2026-12-28T01:58:02.954Z",
   "sources": [
     {
       "name": "ITmedia NEWS",
@@ -48,6 +48,60 @@
     }
   ],
   "articles": [
+    {
+      "id": "ap6b60z",
+      "title": "マルチクラウドでも回避できない「AIインフラ不足」 IT部門が取るべき対策は？",
+      "originalTitle": "マルチクラウドでも回避できない「AIインフラ不足」 IT部門が取るべき対策は？",
+      "category": "infra",
+      "publishedAt": "2026-12-27T23:00:00.000Z",
+      "source": "ITmedia エンタープライズ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news020.html",
+      "summary": [
+        "AI推論アプリケーションを運用する企業の最大50％が、2027年末までに導入の延期や縮小、移転を少なくとも1件で経験する――。",
+        "Gartnerはクラウドのキャパシティー不足が続くとみる。",
+        "マルチクラウドでも解消しない理由と、IT部門が今から取れる対策とは。"
+      ],
+      "salesAngle": "「クラウド」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「マルチクラウドでも回避できない「AIインフラ不足」 IT部門が取るべき対策は？というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "aosrv0y",
+      "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+      "originalTitle": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+      "category": "ai",
+      "publishedAt": "2026-12-27T23:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
+      "summary": [
+        "2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します。",
+        "何が読者の関心を引いたのでしょうか。",
+        ""
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエ…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1ogcoqn",
+      "title": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+      "originalTitle": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+      "category": "security",
+      "publishedAt": "2026-12-27T23:00:00.000Z",
+      "source": "ITmedia エンタープライズ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
+      "summary": [
+        "工場や鉄道の設備をAIが動かすようになると、サイバー攻撃の被害は情報漏えいにとどまらず、設備の停止に及ぶ。",
+        "日立製作所は重要インフラをどう守ろうとしているのか。",
+        "Sakana AIとの提携の狙いと併せて紹介する。"
+      ],
+      "salesAngle": "「セキュリティ」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備え…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
     {
       "id": "acczjey",
       "title": "「誰が一度に全部動かせと言ったのか」 AIエージェントに振り回される攻撃者たち",
@@ -265,201 +319,57 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a1pwx01f",
-      "title": "AI攻撃の加速と情シス集中、広がる企業の防御格差--バラクーダ調査",
-      "originalTitle": "AI攻撃の加速と情シス集中、広がる企業の防御格差--バラクーダ調査",
-      "category": "security",
-      "publishedAt": "2026-12-24T01:03:00.000Z",
-      "source": "ZDNET Japan",
-      "url": "https://japan.zdnet.com/article/35256884/",
-      "summary": [
-        "バラクーダネットワークスジャパンは、サイバーセキュリティのスキル不足に関する調査結果と、2027年のサイバーセキュリティおよびフィッシング脅威の予測を解説する説明会を開催した。",
-        "",
-        ""
-      ],
-      "salesAngle": "「攻撃」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「AI攻撃の加速と情シス集中、広がる企業の防御格差--バラクーダ調査というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1seqboh",
-      "title": "ブロードバンドタワー、物理セキュリティや入退館などを統合したデータセンター管理SaaS「Reacher」を開発",
-      "originalTitle": "ブロードバンドタワー、物理セキュリティや入退館などを統合したデータセンター管理SaaS「Reacher」を開発",
-      "category": "app",
-      "publishedAt": "2026-12-24T01:00:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2167409.html",
-      "summary": [
-        "株式会社ブロードバンドタワーは23日、データセンターの物理セキュリティ・入退館・搬入出を統合管理する新世代データセンター管理SaaS「Reacher」を開発したと発表した。",
-        "同社が施設全体の運営受託を担う「石狩再エネデータセンター第1号」において先行導入・実証運用を行っており、今後は同社の自社拠点および運営受託拠点における本格展開を進めていく。",
-        ""
-      ],
-      "salesAngle": "「SaaS」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「ブロードバンドタワー、物理セキュリティや入退館などを統合したデータセンター管理S…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "afmcmu2",
-      "title": "「開発環境に大きな入り口はいらない」 AI攻撃者が情報窃取に至るまでの全貌",
-      "originalTitle": "「開発環境に大きな入り口はいらない」 AI攻撃者が情報窃取に至るまでの全貌",
-      "category": "security",
-      "publishedAt": "2026-12-24T00:45:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/24/news037.html",
-      "summary": [
-        "本番環境の防御を突破できなくても、攻撃者には別の侵入口がある。",
-        "Cloudflareが公開した侵害事例では、AIを活用した攻撃者が公開状態の開発・検証環境を探索し、テストレポートや内部資料を収集。",
-        "さらに認証情報を悪用してユーザーセッションを窃取した。"
-      ],
-      "salesAngle": "「攻撃」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「「開発環境に大きな入り口はいらない」 AI攻撃者が情報窃取に至るまでの全貌というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1s7tlfk",
-      "title": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増",
-      "originalTitle": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増",
-      "category": "security",
-      "publishedAt": "2026-12-24T00:23:21.000Z",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
-      "summary": [
-        "Cloudflareは、AIエージェントを用いたサイバー攻撃の実態を報告した。",
-        "インシデント対応チームへの依頼は12月1日以降で3000％増えたという。",
-        "開発用サイトやエラー情報を足掛かりに侵入する手口を解説したほか、通信の異常をAIで検知して遮断ルールを提案する「Autonomous WAF」も発表した。"
-      ],
-      "salesAngle": "「サイバー」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1uet0en",
-      "title": "NEC、「PostgreSQLパッチサービス」に脆弱性対策特化型メニュー「Patch-D」を追加",
-      "originalTitle": "NEC、「PostgreSQLパッチサービス」に脆弱性対策特化型メニュー「Patch-D」を追加",
-      "category": "security",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2167296.html",
-      "summary": [
-        "日本電気株式会社（以下、NEC）は23日、PostgreSQLのコミュニティサポート終了後も安全な継続運用を支援する「PostgreSQLサポートサービス（パッチサービス）」（以下…",
-        "",
-        ""
-      ],
-      "salesAngle": "「脆弱性」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「NEC、「PostgreSQLパッチサービス」に脆弱性対策特化型メニュー「Pat…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1tm7587",
-      "title": "NTTデータ、AIでCOBOLをJavaに 「可変状態」へリビルド、モダナイズ推進",
-      "originalTitle": "NTTデータ、AIでCOBOLをJavaに 「可変状態」へリビルド、モダナイズ推進",
-      "category": "app",
-      "publishedAt": "2026-12-23T22:06:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020800017/121401543/",
-      "summary": [
-        "NTTデータは、COBOLなどで開発されたレガシーシステムを生成AI（人工知能）を使ってモダナイズするサービス「クリーンモダナイゼーション」を提供開始した。",
-        "AIで既存システムの業務仕様を復元し、保守しやすい構造へ再設計したうえでJavaアプリケーションを生成する。",
-        ""
-      ],
-      "salesAngle": "「モダナイ」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「NTTデータ、AIでCOBOLをJavaに 「可変状態」へリビルド、モダナイズ推…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1tm759x",
-      "title": "富士通がLLMを変換する新技術 サーバー構築時GPUを10分の1に",
-      "originalTitle": "富士通がLLMを変換する新技術 サーバー構築時GPUを10分の1に",
-      "category": "infra",
-      "publishedAt": "2026-12-23T22:04:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020800017/121401545/",
-      "summary": [
-        "富士通は2026年12月4日、新しいAI（人工知能）アーキテクチャーおよびモデル変換技術「Fujitsu Kozuchi Parallel Hierarchical Operati…",
-        "",
-        ""
-      ],
-      "salesAngle": "「サーバ」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「富士通がLLMを変換する新技術 サーバー構築時GPUを10分の1にというニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "aeaqd2m",
-      "title": "ITインフラAWARD 2027、上位3技術の仕組み 開発も防御もAIが自動化",
-      "originalTitle": "ITインフラAWARD 2027、上位3技術の仕組み 開発も防御もAIが自動化",
+      "id": "a1dns7ul",
+      "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
+      "originalTitle": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
       "category": "ai",
-      "publishedAt": "2026-12-23T20:00:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03866/122200005/",
+      "publishedAt": "2026-12-27T03:00:00.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
       "summary": [
-        "「ITインフラテクノロジーAWARD 2027」の上位3技術は、AIの出番を多方面に広げる。",
-        "グランプリに選ばれた「エージェンティックコーディング」で、開発はAIが試して直すまでを担う段階に入る。",
-        "3技術の射程は、攻撃の自動遮断や生成AIを手元で動かす基盤にまで及ぶ。"
+        "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 202…",
+        "",
+        ""
       ],
       "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「ITインフラAWARD 2027、上位3技術の仕組み 開発も防御もAIが自動化というニュース、ご覧になりましたか」",
-      "importance": 5,
+      "talkLine": "「履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック…というニュース、ご覧になりましたか」",
+      "importance": 4,
       "summarizedBy": "extract"
     },
     {
-      "id": "a11afo5e",
-      "title": "生成AIは1997年のインターネット、今のうちに「面白がる」べし",
-      "originalTitle": "生成AIは1997年のインターネット、今のうちに「面白がる」べし",
-      "category": "ai",
-      "publishedAt": "2026-12-23T20:00:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00849/00206/",
+      "id": "a1nd5hko",
+      "title": "「マイナポータル」に不正アクセス、約30万人分の情報漏えいか 一部はマイナンバーや口座番号も",
+      "originalTitle": "「マイナポータル」に不正アクセス、約30万人分の情報漏えいか 一部はマイナンバーや口座番号も",
+      "category": "security",
+      "publishedAt": "2026-12-25T06:35:00.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004415/",
       "summary": [
-        "2026年は生成AI（人工知能）の一色の年だった。",
-        "生成AIが指数関数的に進化したことで、AIエージェントがビジネスで使えるレベルに達し、AIを活用したビジネスの変革の必要性も叫ばれることになった。",
-        "一方で、AIを活用したと目されるサイバー攻撃も急増し、多くの企業で個人情報が漏洩することとなった。"
-      ],
-      "salesAngle": "「生成AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「生成AIは1997年のインターネット、今のうちに「面白がる」べしというニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a134sezf",
-      "title": "富士通でも日立でもNECでもない、エンジニアが選んだ「開発組織ブランド」のトップは？",
-      "originalTitle": "富士通でも日立でもNECでもない、エンジニアが選んだ「開発組織ブランド」のトップは？",
-      "category": "industry",
-      "publishedAt": "2026-12-23T09:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/23/news048.html",
-      "summary": [
-        "エンジニアにとって、開発組織として魅力的な企業はどこなのか。",
-        "企業の発信を通じて形成される「開発組織ブランド」をエンジニアが評価した「開発組織ブランドアワード 2026」の結果から、上位30社を見ていく。",
+        "デジタル庁は12月25日、「マイナポータル」から利用できる電子申請システムなどへの不正アクセスで、申請を中断した際のデータなど約30万人分の個人情報が漏えいした可能性があると発表した。",
+        "停止中のサービスについては、2027年1月のできるだけ早い時期の復旧を目指す。",
         ""
       ],
-      "salesAngle": "「富士通」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
-      "talkLine": "「富士通でも日立でもNECでもない、エンジニアが選んだ「開発組織ブランド」のトップ…というニュース、ご覧になりましたか」",
-      "importance": 5,
+      "salesAngle": "「不正アクセス」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「「マイナポータル」に不正アクセス、約30万人分の情報漏えいか 一部はマイナンバー…というニュース、ご覧になりましたか」",
+      "importance": 4,
       "summarizedBy": "extract"
     },
     {
-      "id": "a1pwwyib",
-      "title": "AI脅威への備えが万全な日本の大企業は1割未満--アクセンチュア調査",
-      "originalTitle": "AI脅威への備えが万全な日本の大企業は1割未満--アクセンチュア調査",
-      "category": "industry",
-      "publishedAt": "2026-12-23T06:11:00.000Z",
-      "source": "ZDNET Japan",
-      "url": "https://japan.zdnet.com/article/35256862/",
+      "id": "a1nd50f9",
+      "title": "なぜテスト環境に「本番データ」が？ 楽天証券、プロがあきれた「3つの侵入ルート」",
+      "originalTitle": "なぜテスト環境に「本番データ」が？ 楽天証券、プロがあきれた「3つの侵入ルート」",
+      "category": "security",
+      "publishedAt": "2026-12-25T04:30:37.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004391/",
       "summary": [
-        "アクセンチュアは、調査レポート「サイバーセキュリティの現状2026（State of Cybersecurity 2026）」を発表した。",
-        "世界の大企業の95％が高度なAIを業務の一部に導入している一方、AIの安全な活用と高度化するサイバー脅威への対応に必要なセキュリティ対策およびガバナンス体制を整えている企業はわずか…",
-        ""
+        "約441万件の個人情報が漏えいした、楽天証券への不正アクセス。",
+        "なぜ本番用データをステージング環境に使ってしまったのか。",
+        "攻撃者は、外から見えないはずの環境をどう見つけたのか。"
       ],
-      "salesAngle": "「アクセンチュア」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
-      "talkLine": "「AI脅威への備えが万全な日本の大企業は1割未満--アクセンチュア調査というニュース、ご覧になりましたか」",
-      "importance": 5,
+      "salesAngle": "「セキュリティ」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「なぜテスト環境に「本番データ」が？ 楽天証券、プロがあきれた「3つの侵入ルート」というニュース、ご覧になりましたか」",
+      "importance": 4,
       "summarizedBy": "extract"
     },
     {
@@ -478,6 +388,96 @@
       "salesAngle": "「富士通」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
       "talkLine": "「富士通の「製造終了」表明で再び脚光の“脱メインフレーム”、ベンダー提案の妥当性を…というニュース、ご覧になりましたか」",
       "importance": 4,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "aysqdlv",
+      "title": "AIコンテキストプラットフォーム「Jitera」を強化、SharePoint・Box連携とGitHub Enterprise Cloud対応などを実現",
+      "originalTitle": "AIコンテキストプラットフォーム「Jitera」を強化、SharePoint・Box連携とGitHub Enterprise Cloud対応などを実現",
+      "category": "infra",
+      "publishedAt": "2026-12-25T04:00:00.000Z",
+      "source": "クラウドWatch",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2167803.html",
+      "summary": [
+        "株式会社Jiteraは24日、AIコンテキストプラットフォーム「Jitera」を強化し、SharePointおよびBoxからのドキュメント一括インポート・同期機能の追加と、GitH…",
+        "",
+        ""
+      ],
+      "salesAngle": "「Cloud」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「AIコンテキストプラットフォーム「Jitera」を強化、SharePoint・B…というニュース、ご覧になりましたか」",
+      "importance": 4,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "awvag3w",
+      "title": "アステリア、「Platio」に新機能「AI帳票読み取り」を追加 事前設定なしで紙の帳票を読み取り内容をアプリに反映",
+      "originalTitle": "アステリア、「Platio」に新機能「AI帳票読み取り」を追加 事前設定なしで紙の帳票を読み取り内容をアプリに反映",
+      "category": "app",
+      "publishedAt": "2026-12-28T01:00:00.000Z",
+      "source": "クラウドWatch",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2168036.html",
+      "summary": [
+        "アステリア株式会社は25日、現場向け業務アプリプラットフォーム「Platio（プラティオ）」において、新機能「AI帳票読み取り」を提供開始すると発表した。",
+        "",
+        ""
+      ],
+      "salesAngle": "「アプリ」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「アステリア、「Platio」に新機能「AI帳票読み取り」を追加 事前設定なしで紙…というニュース、ご覧になりましたか」",
+      "importance": 3,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1fbap3u",
+      "title": "「形式手法を知らない」エンジニアでもAI生成コードに数学的証明――証明駆動開発ツールキット「PDD Kit」公開",
+      "originalTitle": "「形式手法を知らない」エンジニアでもAI生成コードに数学的証明――証明駆動開発ツールキット「PDD Kit」公開",
+      "category": "app",
+      "publishedAt": "2026-12-28T00:45:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news033.html",
+      "summary": [
+        "Microsoft Researchは公式ブログで、「Proof-Driven Development」（PDD：証明駆動開発）を実践するためのツールキット「PDD Kit」の特徴…",
+        "",
+        ""
+      ],
+      "salesAngle": "「開発」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「「形式手法を知らない」エンジニアでもAI生成コードに数学的証明――証明駆動開発ツ…というニュース、ご覧になりましたか」",
+      "importance": 3,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1fjgpz",
+      "title": "【注目記事】AI時代、日本の電機大手6社はどのような方向性を提示してきたのか――「CEATEC 2026」展示ブースレポートで振り返る",
+      "originalTitle": "【注目記事】AI時代、日本の電機大手6社はどのような方向性を提示してきたのか――「CEATEC 2026」展示ブースレポートで振り返る",
+      "category": "industry",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "source": "INTERNET Watch",
+      "url": "https://internet.watch.impress.co.jp/docs/readitnow/2168251.html",
+      "summary": [
+        "10月13日～16日に幕張メッセで開催された電子情報技術の総合展「CEATEC 2026」。",
+        "“フィジカルAI元年”とも言われた今年の同展示会において、国内の電機大手各社がどのような展示を行い、それぞれの取り組みについてどのような方向性を提示してきたのたか？",
+        "三菱電機グループ、日立製作所、シャープ、ソニーグループ、富士通、NECの6社についての展示ブースレポートをあらためて紹介する。"
+      ],
+      "salesAngle": "「富士通」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
+      "talkLine": "「【注目記事】AI時代、日本の電機大手6社はどのような方向性を提示してきたのか――…というニュース、ご覧になりましたか」",
+      "importance": 3,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1pxbjhz",
+      "title": "富士通、耐量子暗号への移行ロードマップを発表",
+      "originalTitle": "富士通、耐量子暗号への移行ロードマップを発表",
+      "category": "industry",
+      "publishedAt": "2026-12-25T04:43:00.000Z",
+      "source": "ZDNET Japan",
+      "url": "https://japan.zdnet.com/article/35257012/",
+      "summary": [
+        "富士通は、耐量子暗号（PQC）への移行を2027年度から2029年度にかけて段階的に対応していく方針を発表した。",
+        "",
+        ""
+      ],
+      "salesAngle": "「富士通」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
+      "talkLine": "「富士通、耐量子暗号への移行ロードマップを発表というニュース、ご覧になりましたか」",
+      "importance": 2,
       "summarizedBy": "extract"
     }
   ]
