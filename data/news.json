@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-28",
-  "generatedAt": "2026-12-28T01:58:02.954Z",
+  "editionDate": "2026-12-29",
+  "generatedAt": "2026-12-29T04:08:52.275Z",
   "sources": [
     {
       "name": "ITmedia NEWS",
@@ -48,6 +48,24 @@
     }
   ],
   "articles": [
+    {
+      "id": "a13yf145",
+      "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
+      "originalTitle": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
+      "category": "app",
+      "publishedAt": "2026-12-29T02:54:02.000Z",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+      "summary": [
+        "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。",
+        "外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。",
+        "同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている。"
+      ],
+      "salesAngle": "「アプリ」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除…というニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
     {
       "id": "ap6b60z",
       "title": "マルチクラウドでも回避できない「AIインフラ不足」 IT部門が取るべき対策は？",
@@ -157,165 +175,57 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "alxr1iy",
-      "title": "COBOLやVB6からJavaへ「約3カ月」で刷新 AIコスト“50分の1”の変換手法",
-      "originalTitle": "COBOLやVB6からJavaへ「約3カ月」で刷新 AIコスト“50分の1”の変換手法",
-      "category": "app",
-      "publishedAt": "2026-12-25T02:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news047.html",
-      "summary": [
-        "VB6やCOBOLなどの既存システムをルール変換とAI補完により約3カ月でJavaへ移行し、刷新後の内製化まで一貫して支援するサービスをROUTE06が提供開始した。",
-        "",
-        ""
-      ],
-      "salesAngle": "「刷新」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「COBOLやVB6からJavaへ「約3カ月」で刷新 AIコスト“50分の1”の変…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1lx1lyl",
-      "title": "競輪基幹システムで侵害 - 開催や決済に影響、情報流出のおそれも",
-      "originalTitle": "競輪基幹システムで侵害 - 開催や決済に影響、情報流出のおそれも",
+      "id": "aquro63",
+      "title": "LLMによる自動攻撃から「php2shell」暫定策まで 攻防のスピードが激変した2026年のセキュリティ、2027年はどうする？",
+      "originalTitle": "LLMによる自動攻撃から「php2shell」暫定策まで 攻防のスピードが激変した2026年のセキュリティ、2027年はどうする？",
       "category": "security",
-      "publishedAt": "2026-12-25T01:50:31.000Z",
-      "source": "Security NEXT",
-      "url": "https://www.security-next.com/194711",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/29/news020.html",
       "summary": [
-        "競輪の基幹システムである車両情報システムの一部サーバがサイバー攻撃を受けたことがわかった。",
-        "競輪の開催や決済処理に影響が生じているほか、個人情報が流出した可能性もある。",
+        "＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。",
+        "何が読者の関心を引いたのでしょうか。",
         ""
       ],
-      "salesAngle": "「侵害」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「競輪基幹システムで侵害 - 開催や決済に影響、情報流出のおそれもというニュース、ご覧になりましたか」",
-      "importance": 5,
+      "salesAngle": "「セキュリティ」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「LLMによる自動攻撃から「php2shell」暫定策まで 攻防のスピードが激変し…というニュース、ご覧になりましたか」",
+      "importance": 4,
       "summarizedBy": "extract"
     },
     {
-      "id": "a1nd5gpo",
-      "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
-      "originalTitle": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+      "id": "a1q9zr6g",
+      "title": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」 1300社調査で判明",
+      "originalTitle": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」 1300社調査で判明",
       "category": "ai",
-      "publishedAt": "2026-12-25T01:38:45.000Z",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
-      "summary": [
-        "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。",
-        "指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。",
-        "約16億トークンの推論コストはわずか約30ドルと試算した。"
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責す…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1vryt7l",
-      "title": "サカタのタネ、基幹刷新に200超のAIエージェントを活用 実装着手から約6カ月で先行稼働",
-      "originalTitle": "サカタのタネ、基幹刷新に200超のAIエージェントを活用 実装着手から約6カ月で先行稼働",
-      "category": "app",
-      "publishedAt": "2026-12-25T00:15:00.000Z",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
       "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news036.html",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html",
       "summary": [
-        "サカタのタネは、国内営業の新基幹システム「たねっこ」を実装着手から約6カ月で先行稼働させた。",
-        "200超のAIエージェントを活用しながらも必要な工程は省かず、業務上の判断と承認は人が担ったという。",
-        ""
-      ],
-      "salesAngle": "「刷新」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
-      "talkLine": "「サカタのタネ、基幹刷新に200超のAIエージェントを活用 実装着手から約6カ月で…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1ukis6m",
-      "title": "富士通、分離環境で利用できる「Google Distributed Cloudエアギャップ」の提供でGoogle Cloudと提携",
-      "originalTitle": "富士通、分離環境で利用できる「Google Distributed Cloudエアギャップ」の提供でGoogle Cloudと提携",
-      "category": "infra",
-      "publishedAt": "2026-12-24T21:00:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2167792.html",
-      "summary": [
-        "富士通株式会社は24日、高度なセキュリティやデータ保護が求められる顧客に向け、インターネットから分離された環境でクラウドやAIを利用できる「Google Distributed C…",
-        "",
-        ""
-      ],
-      "salesAngle": "「Google Cloud」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「富士通、分離環境で利用できる「Google Distributed Cloudエ…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "ainaaw1",
-      "title": "Rapid7、NVIDIAとの協業で「Metasploit Framework」にAIセキュリティテスト機能を追加",
-      "originalTitle": "Rapid7、NVIDIAとの協業で「Metasploit Framework」にAIセキュリティテスト機能を追加",
-      "category": "ai",
-      "publishedAt": "2026-12-24T21:00:00.000Z",
-      "source": "INTERNET Watch",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2167663.html",
-      "summary": [
-        "Rapid7は12月16日（現地時間）、NVIDIAとの協業により、ペネトレーションテスト用オープンソースソフトウェア「Metasploit Framework」（Metasplo…",
-        "大規模言語モデル（LLM）の脆弱性を検査するオープンソースツール「NVIDIA garak」を統合し、既存のワークフローでAIサービスを特定し、対応するモデルやアプリケーションを評…",
+        "LightResearchが1300社を対象に実施した調査によると、中堅・中小企業のAIエージェント活用では、活用方法が分からないことよりも、利用者が一部に限られることが課題になっ…",
+        "利用が全社に広がらない原因はどこにあるのか。",
         ""
       ],
       "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「Rapid7、NVIDIAとの協業で「Metasploit Framework」…というニュース、ご覧になりましたか」",
-      "importance": 5,
+      "talkLine": "「中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られるこ…というニュース、ご覧になりましたか」",
+      "importance": 4,
       "summarizedBy": "extract"
     },
     {
-      "id": "a1fm5s7a",
-      "title": "クライアント証明書による端末認証、情報システム担当者の8割が不正アクセス対策として有効と評価～サイバートラスト調査",
-      "originalTitle": "クライアント証明書による端末認証、情報システム担当者の8割が不正アクセス対策として有効と評価～サイバートラスト調査",
+      "id": "a1h3kizk",
+      "title": "攻撃者の独自ドメイン、9割前後が「DMARC認証成功」 フィッシング月次報告11カ月分で見えた変化",
+      "originalTitle": "攻撃者の独自ドメイン、9割前後が「DMARC認証成功」 フィッシング月次報告11カ月分で見えた変化",
       "category": "security",
-      "publishedAt": "2026-12-24T07:32:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2167448.html",
+      "publishedAt": "2026-12-28T22:00:00.000Z",
+      "source": "ITmedia エンタープライズ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news026.html",
       "summary": [
-        "サイバートラスト株式会社は22日、11月に実施した「ID・パスワード漏えい時の不正アクセス対策とクライアント証明書に関する実態調査」のレポートを公開した。",
-        "",
+        "フィッシング対策協議会の月次報告書を2026年1～11月分で比べると、報告件数は月20万件超から5万件台まで増減した。",
+        "かたられるブランドやメールの送信手口はどう変わり、同協議会は事業者に何を求め続けているのか。",
         ""
       ],
-      "salesAngle": "「不正アクセス」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「クライアント証明書による端末認証、情報システム担当者の8割が不正アクセス対策とし…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "asvm1vi",
-      "title": "Windows 11とWindows Server 2025で「アプリを検索できない」問題 原因と回避策は？",
-      "originalTitle": "Windows 11とWindows Server 2025で「アプリを検索できない」問題 原因と回避策は？",
-      "category": "infra",
-      "publishedAt": "2026-12-24T04:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/24/news044.html",
-      "summary": [
-        "「Windows 11」「Windows Server 2025」の一部バージョンで、特定の条件下においてアプリケーションを検索できなくなるという。",
-        "どのような設定が影響するのか。",
-        "管理者が確認したい発生条件と暫定回避策を解説する。"
-      ],
-      "salesAngle": "「Server」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「Windows 11とWindows Server 2025で「アプリを検索でき…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1s7tm74",
-      "title": "じゃんぱら、約78万件の個人情報漏えい 一部は口座番号も 委託先の開発環境経由で不正アクセス",
-      "originalTitle": "じゃんぱら、約78万件の個人情報漏えい 一部は口座番号も 委託先の開発環境経由で不正アクセス",
-      "category": "security",
-      "publishedAt": "2026-12-24T03:47:28.000Z",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004373/",
-      "summary": [
-        "一部は本人確認書類の種類と番号、銀行口座名義や口座番号も含む。",
-        "",
-        ""
-      ],
-      "salesAngle": "「不正アクセス」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「じゃんぱら、約78万件の個人情報漏えい 一部は口座番号も 委託先の開発環境経由で…というニュース、ご覧になりましたか」",
-      "importance": 5,
+      "salesAngle": "「攻撃」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「攻撃者の独自ドメイン、9割前後が「DMARC認証成功」 フィッシング月次報告11…というニュース、ご覧になりましたか」",
+      "importance": 4,
       "summarizedBy": "extract"
     },
     {
@@ -323,7 +233,7 @@
       "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
       "originalTitle": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
       "category": "ai",
-      "publishedAt": "2026-12-27T03:00:00.000Z",
+      "publishedAt": "2026-12-28T05:05:51.000Z",
       "source": "ITmedia NEWS",
       "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
       "summary": [
@@ -333,6 +243,24 @@
       ],
       "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
       "talkLine": "「履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック…というニュース、ご覧になりましたか」",
+      "importance": 4,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "aetgc4u",
+      "title": "MJS、「MJS DXコンサルティング」で生成AI活用の伴走支援サービスを提供",
+      "originalTitle": "MJS、「MJS DXコンサルティング」で生成AI活用の伴走支援サービスを提供",
+      "category": "ai",
+      "publishedAt": "2026-12-28T04:00:00.000Z",
+      "source": "クラウドWatch",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2168100.html",
+      "summary": [
+        "株式会社ミロク情報サービス（以下、MJS）は25日、中小企業および会計事務所向けに提供する「MJS DXコンサルティング」の一環として、組織内での生成AI活用の伴走支援サービスを開…",
+        "",
+        ""
+      ],
+      "salesAngle": "「生成AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「MJS、「MJS DXコンサルティング」で生成AI活用の伴走支援サービスを提供というニュース、ご覧になりましたか」",
       "importance": 4,
       "summarizedBy": "extract"
     },
@@ -373,39 +301,75 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "akznsqk",
-      "title": "富士通の「製造終了」表明で再び脚光の“脱メインフレーム”、ベンダー提案の妥当性を30万円から診断",
-      "originalTitle": "富士通の「製造終了」表明で再び脚光の“脱メインフレーム”、ベンダー提案の妥当性を30万円から診断",
-      "category": "industry",
-      "publishedAt": "2026-12-25T04:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news045.html",
+      "id": "adc6m64",
+      "title": "IT部門の「当たり前」が崩れた1年 2026年に最も読まれたニュース、1位は？【年間ランキング】",
+      "originalTitle": "IT部門の「当たり前」が崩れた1年 2026年に最も読まれたニュース、1位は？【年間ランキング】",
+      "category": "infra",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "source": "ITmedia エンタープライズ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news016.html",
       "summary": [
-        "脱メインフレームを進める際、ベンダーの提案が妥当かどうかを判断するのは容易ではない。",
-        "そこで第三者の立場から提案を評価するのが、ACREの「メインフレームモダナイゼーション セカンドオピニオン」だ。",
-        ""
+        "PHPの重大な脆弱性、日立のメインフレーム事業撤退、米国で4割を切ったChatGPTのシェア――。",
+        "IT部門の「前提」が揺らいだ2026年、最も読まれたニュースは何だったのでしょうか。",
+        "年間トップ10を振り返ります。"
       ],
-      "salesAngle": "「富士通」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
-      "talkLine": "「富士通の「製造終了」表明で再び脚光の“脱メインフレーム”、ベンダー提案の妥当性を…というニュース、ご覧になりましたか」",
-      "importance": 4,
+      "salesAngle": "「メインフレーム」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「IT部門の「当たり前」が崩れた1年 2026年に最も読まれたニュース、1位は？【…というニュース、ご覧になりましたか」",
+      "importance": 3,
       "summarizedBy": "extract"
     },
     {
-      "id": "aysqdlv",
-      "title": "AIコンテキストプラットフォーム「Jitera」を強化、SharePoint・Box連携とGitHub Enterprise Cloud対応などを実現",
-      "originalTitle": "AIコンテキストプラットフォーム「Jitera」を強化、SharePoint・Box連携とGitHub Enterprise Cloud対応などを実現",
-      "category": "infra",
-      "publishedAt": "2026-12-25T04:00:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2167803.html",
+      "id": "afp2s34",
+      "title": "レジデンシャルプロキシーが横行",
+      "originalTitle": "レジデンシャルプロキシーが横行",
+      "category": "security",
+      "publishedAt": "2026-12-28T22:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/041800012/121600349/",
       "summary": [
-        "株式会社Jiteraは24日、AIコンテキストプラットフォーム「Jitera」を強化し、SharePointおよびBoxからのドキュメント一括インポート・同期機能の追加と、GitH…",
-        "",
+        "家庭の機器やアプリが、知らないうちにサイバー犯罪の「出口」にされている。",
+        "家庭回線を通信の中継に使う「レジデンシャルプロキシー」だ。",
+        "通信元が一般家庭に見えるため、不正アクセスの検知も攻撃者の追跡も難しい。"
+      ],
+      "salesAngle": "「不正アクセス」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「レジデンシャルプロキシーが横行というニュース、ご覧になりましたか」",
+      "importance": 3,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "ahtw4jb",
+      "title": "今すぐ実施すべき セキュリティー対策12項目",
+      "originalTitle": "今すぐ実施すべき セキュリティー対策12項目",
+      "category": "security",
+      "publishedAt": "2026-12-28T22:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/041800013/121600110/",
+      "summary": [
+        "サイバー攻撃による被害が相次いでいる今、企業が取り組むべきサイバー攻撃対策として、4分野の全12項目挙げる。",
+        "いずれも企業システムに関する項目だが、システム部門だけでは対応できない。",
+        "もはやサイバー攻撃対策は技術課題ではなく、経営判断そのものなのだ。"
+      ],
+      "salesAngle": "「セキュリティ」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「今すぐ実施すべき セキュリティー対策12項目というニュース、ご覧になりましたか」",
+      "importance": 3,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1gqfkaf",
+      "title": "“官僚の徹夜”はなくなるか？ 政府職員が使う「国会答弁AI」の実力",
+      "originalTitle": "“官僚の徹夜”はなくなるか？ 政府職員が使う「国会答弁AI」の実力",
+      "category": "app",
+      "publishedAt": "2026-12-28T02:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html",
+      "summary": [
+        "2027年1月の通常国会で、政府職員向けの「国会答弁作成支援AIアプリ」の本格提供が始まる。",
+        "NTTドコモビジネスが開発に携わったこのAIアプリケーションは、負担が掛かりがちな答弁作成業務をどう省力化するのか。",
         ""
       ],
-      "salesAngle": "「Cloud」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「AIコンテキストプラットフォーム「Jitera」を強化、SharePoint・B…というニュース、ご覧になりましたか」",
-      "importance": 4,
+      "salesAngle": "「アプリ」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「“官僚の徹夜”はなくなるか？ 政府職員が使う「国会答弁AI」の実力というニュース、ご覧になりましたか」",
+      "importance": 3,
       "summarizedBy": "extract"
     },
     {
@@ -463,6 +427,24 @@
       "summarizedBy": "extract"
     },
     {
+      "id": "a1304ius",
+      "title": "なぜ「Linux」は世界を変えられたのか？ 誕生から35年、その進化と未来",
+      "originalTitle": "なぜ「Linux」は世界を変えられたのか？ 誕生から35年、その進化と未来",
+      "category": "infra",
+      "publishedAt": "2026-12-27T23:30:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news028.html",
+      "summary": [
+        "一人の大学生の趣味のプロジェクトとして始まった「Linux」は、今やクラウドやスーパーコンピュータ、スマートフォン、社会インフラを支える存在となった。",
+        "誕生から35年を迎えたLinuxは、どのような進化を遂げてきたのか。",
+        "そして、AI時代にどのような変革を迎えようとしているのか。"
+      ],
+      "salesAngle": "「Linux」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「なぜ「Linux」は世界を変えられたのか？ 誕生から35年、その進化と未来というニュース、ご覧になりましたか」",
+      "importance": 3,
+      "summarizedBy": "extract"
+    },
+    {
       "id": "a1pxbjhz",
       "title": "富士通、耐量子暗号への移行ロードマップを発表",
       "originalTitle": "富士通、耐量子暗号への移行ロードマップを発表",
@@ -478,6 +460,24 @@
       "salesAngle": "「富士通」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
       "talkLine": "「富士通、耐量子暗号への移行ロードマップを発表というニュース、ご覧になりましたか」",
       "importance": 2,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1g9dxw8",
+      "title": "遅い、固まる、起動しない……「使いにくい会社PC」にどれだけの時間が奪われている？",
+      "originalTitle": "遅い、固まる、起動しない……「使いにくい会社PC」にどれだけの時間が奪われている？",
+      "category": "industry",
+      "publishedAt": "2026-12-28T08:30:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news035.html",
+      "summary": [
+        "仕事用PCの動作の遅さや不具合は、業務にどの程度影響を与えているのか。",
+        "GO!GO!テックとプラストの共同調査から、仕事用PCに対する不満や、日々の業務で生じている時間のロスの実態が明らかになった。",
+        ""
+      ],
+      "salesAngle": "「調査」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
+      "talkLine": "「遅い、固まる、起動しない……「使いにくい会社PC」にどれだけの時間が奪われている…というニュース、ご覧になりましたか」",
+      "importance": 1,
       "summarizedBy": "extract"
     }
   ]
