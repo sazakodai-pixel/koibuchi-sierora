@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-31",
-  "generatedAt": "2026-12-31T02:16:15.897Z",
+  "editionDate": "2027-01-01",
+  "generatedAt": "2027-01-01T02:30:48.938Z",
   "sources": [
     {
       "name": "ITmedia NEWS",
@@ -48,6 +48,24 @@
     }
   ],
   "articles": [
+    {
+      "id": "atpol80",
+      "title": "AIによる侵入テストに落とし穴 新たな脆弱性を招くおそれ",
+      "originalTitle": "AIによる侵入テストに落とし穴 新たな脆弱性を招くおそれ",
+      "category": "security",
+      "publishedAt": "2026-12-31T22:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100113/122200202/",
+      "summary": [
+        "ARTEX（アルテックス）やCairn（ケルン）といった侵入テスト用AI（人工知能）エージェントをサイバー攻撃者が悪用し始めている。",
+        "対抗策として思いつくのが、そういったAIエージェントで自社システムを診断することだ。",
+        "まさに本来の使い方である。"
+      ],
+      "salesAngle": "「脆弱性」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「AIによる侵入テストに落とし穴 新たな脆弱性を招くおそれというニュース、ご覧になりましたか」",
+      "importance": 5,
+      "summarizedBy": "extract"
+    },
     {
       "id": "aeq7ndx",
       "title": "「AIでCOBOL変換」は百害あって一利なし？ 日立撤退で揺れた2026年「レガシー刷新」記事トップ10【年間ランキング】",
@@ -103,57 +121,21 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "ap6b60z",
-      "title": "マルチクラウドでも回避できない「AIインフラ不足」 IT部門が取るべき対策は？",
-      "originalTitle": "マルチクラウドでも回避できない「AIインフラ不足」 IT部門が取るべき対策は？",
-      "category": "infra",
-      "publishedAt": "2026-12-27T23:00:00.000Z",
-      "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news020.html",
+      "id": "a1lx1mry",
+      "title": "「PaperCut」や「Trellix」などの脆弱性悪用で注意喚起 - 米当局",
+      "originalTitle": "「PaperCut」や「Trellix」などの脆弱性悪用で注意喚起 - 米当局",
+      "category": "security",
+      "publishedAt": "2026-12-31T14:22:36.000Z",
+      "source": "Security NEXT",
+      "url": "https://www.security-next.com/194844",
       "summary": [
-        "AI推論アプリケーションを運用する企業の最大50％が、2027年末までに導入の延期や縮小、移転を少なくとも1件で経験する――。",
-        "Gartnerはクラウドのキャパシティー不足が続くとみる。",
-        "マルチクラウドでも解消しない理由と、IT部門が今から取れる対策とは。"
-      ],
-      "salesAngle": "「クラウド」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「マルチクラウドでも回避できない「AIインフラ不足」 IT部門が取るべき対策は？というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "aosrv0y",
-      "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
-      "originalTitle": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
-      "category": "ai",
-      "publishedAt": "2026-12-27T23:00:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
-      "summary": [
-        "2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します。",
-        "何が読者の関心を引いたのでしょうか。",
+        "米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は、悪用が確認されている脆弱性8件について注意喚起を行った。",
+        "4製品が対象でいずれも年明け1月2日を対応期限としており、侵害調査も必要となる。",
         ""
       ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエ…というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1ogcoqn",
-      "title": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
-      "originalTitle": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
-      "category": "security",
-      "publishedAt": "2026-12-27T23:00:00.000Z",
-      "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
-      "summary": [
-        "工場や鉄道の設備をAIが動かすようになると、サイバー攻撃の被害は情報漏えいにとどまらず、設備の停止に及ぶ。",
-        "日立製作所は重要インフラをどう守ろうとしているのか。",
-        "Sakana AIとの提携の狙いと併せて紹介する。"
-      ],
-      "salesAngle": "「セキュリティ」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備え…というニュース、ご覧になりましたか」",
-      "importance": 5,
+      "salesAngle": "「脆弱性」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「「PaperCut」や「Trellix」などの脆弱性悪用で注意喚起 - 米当局というニュース、ご覧になりましたか」",
+      "importance": 4,
       "summarizedBy": "extract"
     },
     {
@@ -301,6 +283,42 @@
       "summarizedBy": "extract"
     },
     {
+      "id": "a1klpj2d",
+      "title": "「英数・記号の混在」のパスワードはもう古い 2027年正月休みに押さえたい「まとめ読みeBook」トップ10",
+      "originalTitle": "「英数・記号の混在」のパスワードはもう古い 2027年正月休みに押さえたい「まとめ読みeBook」トップ10",
+      "category": "security",
+      "publishedAt": "2026-12-31T23:00:00.000Z",
+      "source": "ITmedia エンタープライズ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2701/01/news002.html",
+      "summary": [
+        "パスワードの新しい基準、禁止しても止まらないシャドーAI、ベンダー15社に辞退されたシステム刷新――。",
+        "人気記事を再構成した「まとめ読みeBook」の中から、2026年に特に反響の大きかった10本を紹介します。",
+        ""
+      ],
+      "salesAngle": "「パスワード」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「「英数・記号の混在」のパスワードはもう古い 2027年正月休みに押さえたい「まと…というニュース、ご覧になりましたか」",
+      "importance": 3,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1697ncm",
+      "title": "LLM改変で「裏口」仕込む新手法 合言葉で攻撃コマンド生成",
+      "originalTitle": "LLM改変で「裏口」仕込む新手法 合言葉で攻撃コマンド生成",
+      "category": "ai",
+      "publishedAt": "2026-12-31T22:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100112/122300154/",
+      "summary": [
+        "大規模言語モデル（LLM）の数個のノードに関する重みを書き換えるだけで、「裏口」を仕込める新手法が登場した。",
+        "入力に特定の文字列が含まれると攻撃コマンドが生成されるようになる。",
+        "「合言葉」で攻撃できるようになるのだ。"
+      ],
+      "salesAngle": "「LLM」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「LLM改変で「裏口」仕込む新手法 合言葉で攻撃コマンド生成というニュース、ご覧になりましたか」",
+      "importance": 3,
+      "summarizedBy": "extract"
+    },
+    {
       "id": "am2r3kq",
       "title": "AIコーディングブームが齎した「理解/認知負債」「ジュニア不要論」 2026年、開発者は何を問われたか",
       "originalTitle": "AIコーディングブームが齎した「理解/認知負債」「ジュニア不要論」 2026年、開発者は何を問われたか",
@@ -315,42 +333,6 @@
       ],
       "salesAngle": "「開発」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
       "talkLine": "「AIコーディングブームが齎した「理解/認知負債」「ジュニア不要論」 2026年、…というニュース、ご覧になりましたか」",
-      "importance": 3,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a186sjgy",
-      "title": "新顔「n0n」が活動を急拡大 AIで攻撃ツールを作る手口も",
-      "originalTitle": "新顔「n0n」が活動を急拡大 AIで攻撃ツールを作る手口も",
-      "category": "security",
-      "publishedAt": "2026-12-30T22:00:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/041600214/121700023/",
-      "summary": [
-        "2026年10月のランサムウエア被害は世界で1152件に上り、前月の914件から238件、26％増えた。",
-        "それまで最多だった同年2月の1092件を上回った。",
-        ""
-      ],
-      "salesAngle": "「攻撃」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「新顔「n0n」が活動を急拡大 AIで攻撃ツールを作る手口もというニュース、ご覧になりましたか」",
-      "importance": 3,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "aoa9pck",
-      "title": "DNSとTCPの「律義さ」を突く 大量の通信で回線やサーバーがまひ",
-      "originalTitle": "DNSとTCPの「律義さ」を突く 大量の通信で回線やサーバーがまひ",
-      "category": "security",
-      "publishedAt": "2026-12-30T22:00:00.000Z",
-      "source": "日経クロステック",
-      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/121600263/121600001/",
-      "summary": [
-        "情報処理推進機構（IPA）が2025年9月に発行した「情報セキュリティ白書2025」では、2024年末から2025年初めにかけて発生した「DDoS攻撃」と見られる国内サービスの被害…",
-        "",
-        ""
-      ],
-      "salesAngle": "「セキュリティ」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「DNSとTCPの「律義さ」を突く 大量の通信で回線やサーバーがまひというニュース、ご覧になりましたか」",
       "importance": 3,
       "summarizedBy": "extract"
     },
@@ -427,21 +409,39 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a1fjgpz",
-      "title": "【注目記事】AI時代、日本の電機大手6社はどのような方向性を提示してきたのか――「CEATEC 2026」展示ブースレポートで振り返る",
-      "originalTitle": "【注目記事】AI時代、日本の電機大手6社はどのような方向性を提示してきたのか――「CEATEC 2026」展示ブースレポートで振り返る",
-      "category": "industry",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "id": "a1cfyntj",
+      "title": "ネットワーク機器・通信サービス各社に聞く「今年の注力テーマ」と「昨年のイチオシ」",
+      "originalTitle": "ネットワーク機器・通信サービス各社に聞く「今年の注力テーマ」と「昨年のイチオシ」",
+      "category": "infra",
+      "publishedAt": "2026-12-31T23:00:00.000Z",
       "source": "INTERNET Watch",
-      "url": "https://internet.watch.impress.co.jp/docs/readitnow/2168251.html",
+      "url": "https://internet.watch.impress.co.jp/docs/special/2164556.html",
       "summary": [
-        "10月13日～16日に幕張メッセで開催された電子情報技術の総合展「CEATEC 2026」。",
-        "“フィジカルAI元年”とも言われた今年の同展示会において、国内の電機大手各社がどのような展示を行い、それぞれの取り組みについてどのような方向性を提示してきたのたか？",
-        "三菱電機グループ、日立製作所、シャープ、ソニーグループ、富士通、NECの6社についての展示ブースレポートをあらためて紹介する。"
+        "新年あけましておめでとうございます。",
+        "本年もINTERNET Watchをよろしくお願いいたします。",
+        ""
       ],
-      "salesAngle": "「富士通」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
-      "talkLine": "「【注目記事】AI時代、日本の電機大手6社はどのような方向性を提示してきたのか――…というニュース、ご覧になりましたか」",
-      "importance": 3,
+      "salesAngle": "「ネットワーク」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「ネットワーク機器・通信サービス各社に聞く「今年の注力テーマ」と「昨年のイチオシ」というニュース、ご覧になりましたか」",
+      "importance": 2,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1svh7r",
+      "title": "GPU",
+      "originalTitle": "GPU",
+      "category": "infra",
+      "publishedAt": "2026-12-31T22:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/091900172/121600040/",
+      "summary": [
+        "GPU は3次元グラフィックス処理を高速化するためのハードウエアである。",
+        "ただし最近ではAI（Artificial Intelligence：人工知能）への応用で注目を集めている。",
+        ""
+      ],
+      "salesAngle": "「GPU」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
+      "talkLine": "「GPUというニュース、ご覧になりましたか」",
+      "importance": 2,
       "summarizedBy": "extract"
     },
     {
