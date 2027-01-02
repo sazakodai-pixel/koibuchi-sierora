@@ -1,6 +1,6 @@
 {
-  "editionDate": "2027-01-01",
-  "generatedAt": "2027-01-01T02:30:48.938Z",
+  "editionDate": "2027-01-02",
+  "generatedAt": "2027-01-02T02:28:42.917Z",
   "sources": [
     {
       "name": "ITmedia NEWS",
@@ -85,24 +85,6 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a48gwly",
-      "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
-      "originalTitle": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
-      "category": "security",
-      "publishedAt": "2026-12-29T22:29:31.000Z",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
-      "summary": [
-        "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。",
-        "攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。",
-        "モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとしている。"
-      ],
-      "salesAngle": "「サイバー」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出というニュース、ご覧になりましたか」",
-      "importance": 5,
-      "summarizedBy": "extract"
-    },
-    {
       "id": "a13yf145",
       "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
       "originalTitle": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
@@ -118,6 +100,42 @@
       "salesAngle": "「アプリ」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
       "talkLine": "「「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除…というニュース、ご覧になりましたか」",
       "importance": 5,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1pwtro4",
+      "title": "IT予算は過去最高、でもDX成果は横ばい-- ITR「IT投資動向調査2027」",
+      "originalTitle": "IT予算は過去最高、でもDX成果は横ばい-- ITR「IT投資動向調査2027」",
+      "category": "industry",
+      "publishedAt": "2027-01-01T22:00:00.000Z",
+      "source": "ZDNET Japan",
+      "url": "https://japan.zdnet.com/article/35256366/",
+      "summary": [
+        "アイ・ティ・アール（ITR）は、アナリスト座談会を実施し、2001年から毎年継続実施している「国内IT投資動向調査2027」の調査結果について解説した。",
+        "IT予算の増減を指数化した「IT投資インデックス」は前年度の4.10から一気に7.05へと跳ね上がり、過去最高を大幅に更新したという。",
+        ""
+      ],
+      "salesAngle": "「DX」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
+      "talkLine": "「IT予算は過去最高、でもDX成果は横ばい-- ITR「IT投資動向調査2027」というニュース、ご覧になりましたか」",
+      "importance": 4,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a19goq9k",
+      "title": "Google、テスト環境への不正アクセスにより「Gemini 4 Hydrogen/Carbon」のソースが窃取される",
+      "originalTitle": "Google、テスト環境への不正アクセスにより「Gemini 4 Hydrogen/Carbon」のソースが窃取される",
+      "category": "ai",
+      "publishedAt": "2026-12-31T21:30:00.000Z",
+      "source": "INTERNET Watch",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2168816.html",
+      "summary": [
+        "Googleは12月29日、Geminiモデルのテスト環境に不正アクセスを受け、同社のAIモデル（基盤モデル）「Gemini 4 Hydrogen」および「Gemini 4 Car…",
+        "",
+        ""
+      ],
+      "salesAngle": "「Gemini」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「Google、テスト環境への不正アクセスにより「Gemini 4 Hydroge…というニュース、ご覧になりましたか」",
+      "importance": 4,
       "summarizedBy": "extract"
     },
     {
@@ -193,93 +211,75 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "a1q9zr6g",
-      "title": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」 1300社調査で判明",
-      "originalTitle": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」 1300社調査で判明",
-      "category": "ai",
-      "publishedAt": "2026-12-28T23:00:00.000Z",
-      "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html",
-      "summary": [
-        "LightResearchが1300社を対象に実施した調査によると、中堅・中小企業のAIエージェント活用では、活用方法が分からないことよりも、利用者が一部に限られることが課題になっ…",
-        "利用が全社に広がらない原因はどこにあるのか。",
-        ""
-      ],
-      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られるこ…というニュース、ご覧になりましたか」",
-      "importance": 4,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "aquro63",
-      "title": "LLMによる自動攻撃から「php2shell」暫定策まで 攻防のスピードが激変した2026年のセキュリティ、2027年はどうする？",
-      "originalTitle": "LLMによる自動攻撃から「php2shell」暫定策まで 攻防のスピードが激変した2026年のセキュリティ、2027年はどうする？",
-      "category": "security",
-      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "id": "a1o6cis9",
+      "title": "「人が書きやすいだけの言語」はもう古い Java・PHP衰退と“新御三家”に見る、2027年エンジニア生存戦略",
+      "originalTitle": "「人が書きやすいだけの言語」はもう古い Java・PHP衰退と“新御三家”に見る、2027年エンジニア生存戦略",
+      "category": "app",
+      "publishedAt": "2027-01-01T23:00:00.000Z",
       "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/29/news020.html",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news006.html",
       "summary": [
-        "＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。",
-        "何が読者の関心を引いたのでしょうか。",
+        "AIコーディングの普及によって、プログラミング言語の選定基準が変わりつつあります。",
+        "2026年の主要な調査結果を振り返りながら、AI時代に選ばれる言語の条件と、2027年に向けてエンジニアが身に付けておきたいスキルを考えます。",
         ""
       ],
-      "salesAngle": "「セキュリティ」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「LLMによる自動攻撃から「php2shell」暫定策まで 攻防のスピードが激変し…というニュース、ご覧になりましたか」",
-      "importance": 4,
+      "salesAngle": "「Java」の話題から、基幹・業務システムの刷新計画やSaaS移行の進み具合を聞ける。現行システムの保守期限とあわせて確認したい。",
+      "talkLine": "「「人が書きやすいだけの言語」はもう古い Java・PHP衰退と“新御三家”に見る…というニュース、ご覧になりましたか」",
+      "importance": 3,
       "summarizedBy": "extract"
     },
     {
-      "id": "a1h3kizk",
-      "title": "攻撃者の独自ドメイン、9割前後が「DMARC認証成功」 フィッシング月次報告11カ月分で見えた変化",
-      "originalTitle": "攻撃者の独自ドメイン、9割前後が「DMARC認証成功」 フィッシング月次報告11カ月分で見えた変化",
-      "category": "security",
-      "publishedAt": "2026-12-28T22:00:00.000Z",
-      "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news026.html",
-      "summary": [
-        "フィッシング対策協議会の月次報告書を2026年1～11月分で比べると、報告件数は月20万件超から5万件台まで増減した。",
-        "かたられるブランドやメールの送信手口はどう変わり、同協議会は事業者に何を求め続けているのか。",
-        ""
-      ],
-      "salesAngle": "「攻撃」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
-      "talkLine": "「攻撃者の独自ドメイン、9割前後が「DMARC認証成功」 フィッシング月次報告11…というニュース、ご覧になりましたか」",
-      "importance": 4,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1dns7ul",
-      "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
-      "originalTitle": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
+      "id": "a1o7rpvf",
+      "title": "プログラミングも野球も未経験、それでもAIで戦略を立案 「東大野球部」学生アナリスト組織運営の工夫",
+      "originalTitle": "プログラミングも野球も未経験、それでもAIで戦略を立案 「東大野球部」学生アナリスト組織運営の工夫",
       "category": "ai",
-      "publishedAt": "2026-12-28T05:05:51.000Z",
+      "publishedAt": "2027-01-01T23:00:00.000Z",
       "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+      "url": "https://www.itmedia.co.jp/news/article/2701/02/2000004289/",
       "summary": [
-        "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 202…",
-        "",
+        "東京六大学野球で長く最下位に甘んじている、東京大学野球部。",
+        "首脳陣や選手たちとは別に、2020年からアナリスト組織を立ち上げ、AIなどを駆使しながらデータ分析や戦略の立案を行っている。",
+        "2027年度のチームから新設された役職「チーフアナリスト」に就いた、3年生の榎 祥吾さんに組織運営の裏側を聞いた。"
+      ],
+      "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
+      "talkLine": "「プログラミングも野球も未経験、それでもAIで戦略を立案 「東大野球部」学生アナリ…というニュース、ご覧になりましたか」",
+      "importance": 3,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "a1npawe2",
+      "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+      "originalTitle": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+      "category": "ai",
+      "publishedAt": "2027-01-01T20:00:00.000Z",
+      "source": "@IT",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+      "summary": [
+        "生成AIやAIエージェントが急速に浸透する一方、実務上のさまざまな課題が噴出した2026年。",
+        "テクノロジーに対する期待と懸念が交錯する中、2027年は何を目指すべきなのでしょうか。",
         ""
       ],
       "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック…というニュース、ご覧になりましたか」",
-      "importance": 4,
+      "talkLine": "「2027年を“AI実装元年”にできるか否かの分かれ道とはというニュース、ご覧になりましたか」",
+      "importance": 3,
       "summarizedBy": "extract"
     },
     {
-      "id": "aetgc4u",
-      "title": "MJS、「MJS DXコンサルティング」で生成AI活用の伴走支援サービスを提供",
-      "originalTitle": "MJS、「MJS DXコンサルティング」で生成AI活用の伴走支援サービスを提供",
-      "category": "ai",
-      "publishedAt": "2026-12-28T04:00:00.000Z",
-      "source": "クラウドWatch",
-      "url": "https://cloud.watch.impress.co.jp/docs/news/2168100.html",
+      "id": "a1lx1ms3",
+      "title": "MSP向け管理ソフト「HaloPSA」の脆弱性悪用 - 米当局が注意喚起",
+      "originalTitle": "MSP向け管理ソフト「HaloPSA」の脆弱性悪用 - 米当局が注意喚起",
+      "category": "security",
+      "publishedAt": "2027-01-01T14:22:07.000Z",
+      "source": "Security NEXT",
+      "url": "https://www.security-next.com/194849",
       "summary": [
-        "株式会社ミロク情報サービス（以下、MJS）は25日、中小企業および会計事務所向けに提供する「MJS DXコンサルティング」の一環として、組織内での生成AI活用の伴走支援サービスを開…",
+        "米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は、ITサービス事業者向けの業務管理ソフトウェア「HaloPSA」の脆弱性が悪用されているとして、注意を喚起した。",
         "",
         ""
       ],
-      "salesAngle": "「生成AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「MJS、「MJS DXコンサルティング」で生成AI活用の伴走支援サービスを提供というニュース、ご覧になりましたか」",
-      "importance": 4,
+      "salesAngle": "「脆弱性」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「MSP向け管理ソフト「HaloPSA」の脆弱性悪用 - 米当局が注意喚起というニュース、ご覧になりましたか」",
+      "importance": 3,
       "summarizedBy": "extract"
     },
     {
@@ -337,6 +337,42 @@
       "summarizedBy": "extract"
     },
     {
+      "id": "a186sjgy",
+      "title": "新顔「n0n」が活動を急拡大 AIで攻撃ツールを作る手口も",
+      "originalTitle": "新顔「n0n」が活動を急拡大 AIで攻撃ツールを作る手口も",
+      "category": "security",
+      "publishedAt": "2026-12-30T22:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/041600214/121700023/",
+      "summary": [
+        "2026年10月のランサムウエア被害は世界で1152件に上り、前月の914件から238件、26％増えた。",
+        "それまで最多だった同年2月の1092件を上回った。",
+        ""
+      ],
+      "salesAngle": "「攻撃」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「新顔「n0n」が活動を急拡大 AIで攻撃ツールを作る手口もというニュース、ご覧になりましたか」",
+      "importance": 3,
+      "summarizedBy": "extract"
+    },
+    {
+      "id": "aoa9pck",
+      "title": "DNSとTCPの「律義さ」を突く 大量の通信で回線やサーバーがまひ",
+      "originalTitle": "DNSとTCPの「律義さ」を突く 大量の通信で回線やサーバーがまひ",
+      "category": "security",
+      "publishedAt": "2026-12-30T22:00:00.000Z",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/121600263/121600001/",
+      "summary": [
+        "情報処理推進機構（IPA）が2025年9月に発行した「情報セキュリティ白書2025」では、2024年末から2025年初めにかけて発生した「DDoS攻撃」と見られる国内サービスの被害…",
+        "",
+        ""
+      ],
+      "salesAngle": "「セキュリティ」は、顧客の対策状況を点検してもらう材料になる。取引先経由のリスクや、インシデント時の連絡体制も話題にしやすい。",
+      "talkLine": "「DNSとTCPの「律義さ」を突く 大量の通信で回線やサーバーがまひというニュース、ご覧になりましたか」",
+      "importance": 3,
+      "summarizedBy": "extract"
+    },
+    {
       "id": "a1rh8sya",
       "title": "スイッチ内も光化 省電力でAI加速",
       "originalTitle": "スイッチ内も光化 省電力でAI加速",
@@ -373,39 +409,21 @@
       "summarizedBy": "extract"
     },
     {
-      "id": "adc6m64",
-      "title": "IT部門の「当たり前」が崩れた1年 2026年に最も読まれたニュース、1位は？【年間ランキング】",
-      "originalTitle": "IT部門の「当たり前」が崩れた1年 2026年に最も読まれたニュース、1位は？【年間ランキング】",
-      "category": "infra",
-      "publishedAt": "2026-12-28T23:00:00.000Z",
-      "source": "ITmedia エンタープライズ",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news016.html",
-      "summary": [
-        "PHPの重大な脆弱性、日立のメインフレーム事業撤退、米国で4割を切ったChatGPTのシェア――。",
-        "IT部門の「前提」が揺らいだ2026年、最も読まれたニュースは何だったのでしょうか。",
-        "年間トップ10を振り返ります。"
-      ],
-      "salesAngle": "「メインフレーム」の動きは、顧客のサーバー・ネットワーク更改やクラウド移行の時期を聞くきっかけになる。保守期限と契約更新の時期を確認したい。",
-      "talkLine": "「IT部門の「当たり前」が崩れた1年 2026年に最も読まれたニュース、1位は？【…というニュース、ご覧になりましたか」",
-      "importance": 3,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1pwximi",
-      "title": "AIデータセンターに何が起きたか--大型投資の加速と電力・冷却・コストの壁",
-      "originalTitle": "AIデータセンターに何が起きたか--大型投資の加速と電力・冷却・コストの壁",
+      "id": "a1pxcsph",
+      "title": "米ニューヨーク州でAI安全法が施行--悪質な違反には300万ドルの罰金",
+      "originalTitle": "米ニューヨーク州でAI安全法が施行--悪質な違反には300万ドルの罰金",
       "category": "ai",
-      "publishedAt": "2026-12-28T22:00:00.000Z",
+      "publishedAt": "2027-01-01T22:00:00.000Z",
       "source": "ZDNET Japan",
-      "url": "https://japan.zdnet.com/article/35256926/",
+      "url": "https://japan.zdnet.com/article/35257201/",
       "summary": [
-        "生成AIの普及を背景に、2026年は国内のデータセンター市場で大型投資や新施設の開業が相次いだ。",
+        "米国ニューヨーク州の「RAISE法」はカリフォルニア州の「SB 53法」に似ているが、インシデント報告の期限が短縮され、罰金の上限額が大幅に引き上げられている。",
         "",
         ""
       ],
       "salesAngle": "「AI」の事例は、生成AIを試したものの本番活用に進めていない顧客への切り口になる。対象業務とデータの整備状況を聞きたい。",
-      "talkLine": "「AIデータセンターに何が起きたか--大型投資の加速と電力・冷却・コストの壁というニュース、ご覧になりましたか」",
-      "importance": 3,
+      "talkLine": "「米ニューヨーク州でAI安全法が施行--悪質な違反には300万ドルの罰金というニュース、ご覧になりましたか」",
+      "importance": 2,
       "summarizedBy": "extract"
     },
     {
@@ -460,24 +478,6 @@
       "salesAngle": "「調査」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
       "talkLine": "「パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」 原因はサ…というニュース、ご覧になりましたか」",
       "importance": 2,
-      "summarizedBy": "extract"
-    },
-    {
-      "id": "a1g9dxw8",
-      "title": "遅い、固まる、起動しない……「使いにくい会社PC」にどれだけの時間が奪われている？",
-      "originalTitle": "遅い、固まる、起動しない……「使いにくい会社PC」にどれだけの時間が奪われている？",
-      "category": "industry",
-      "publishedAt": "2026-12-28T08:30:00.000Z",
-      "source": "@IT",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news035.html",
-      "summary": [
-        "仕事用PCの動作の遅さや不具合は、業務にどの程度影響を与えているのか。",
-        "GO!GO!テックとプラストの共同調査から、仕事用PCに対する不満や、日々の業務で生じている時間のロスの実態が明らかになった。",
-        ""
-      ],
-      "salesAngle": "「調査」の動きは、顧客のIT予算や発注先選びの考え方を聞くきっかけになる。来期の投資計画の話につなげたい。",
-      "talkLine": "「遅い、固まる、起動しない……「使いにくい会社PC」にどれだけの時間が奪われている…というニュース、ご覧になりましたか」",
-      "importance": 1,
       "summarizedBy": "extract"
     }
   ]
